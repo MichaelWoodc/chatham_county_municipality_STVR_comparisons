@@ -9,7 +9,7 @@
 .district-border{background:#fff;border:3px solid #111}
 .streetcar{background:#70b9ae}
 .area-rate-icon.streetcar-rate span{background:#116a62;font-size:10px}
-.area-rate-icon.ward-rate span{width:34px;height:34px;background:#563282;font-size:9px;border-width:1.5px}
+.area-rate-icon.ward-rate span{width:24px;height:24px;background:#563282;font-size:8px;border-width:1.5px}
 .pulse-selection{animation:pulseSelection 1.8s ease-in-out infinite}@keyframes pulseSelection{0%,100%{opacity:.42}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.pulse-selection{animation:none}}
 .non-residential{border-color:#89918d;background:repeating-linear-gradient(45deg,transparent 0 4px,#aeb5b1 5px,transparent 6px),repeating-linear-gradient(-45deg,#e2e4e3 0 4px,#aeb5b1 5px,#e2e4e3 6px)}
 .neighborhood-table tr.selected-area td{background:#d8f0e9;box-shadow:inset 0 1px #37917e,inset 0 -1px #37917e}
@@ -31,3 +31,10 @@
 .model-line{justify-content:flex-start!important;gap:10px!important}
 
 .area-rate-icon.county-multi-rate>span{width:56px;height:56px;justify-content:center}.area-rate-icon.county-multi-rate .county-rate-label{font-size:10px;font-weight:700;white-space:nowrap}.rate-legend{background:rgba(255,255,255,.92);padding:6px 8px;border-radius:6px;font-size:11px;line-height:1.35;max-width:210px;box-shadow:0 1px 4px rgba(0,0,0,.3)}.rate-legend .rl-red{color:#b42318;font-weight:700}
+
+#share-card,#toggle-side{background:#fff;color:#174452;border:0;border-radius:5px;padding:5px 9px;cursor:pointer;margin-right:4px}.pulse-selection-red{animation:pulseSelection 1.8s ease-in-out infinite;animation-delay:-.9s}.mini-card{font-size:12px;line-height:1.4}.card-share{margin-top:6px}.more-text{margin-top:4px}.rate-legend .rl-title{cursor:pointer}.rate-legend.collapsed .rl-body{display:none}main.side-collapsed{grid-template-columns:1fr}main.side-collapsed aside{display:none}@media(max-width:780px){main.side-collapsed #map{height:100%}header>div:first-child span{display:none}}
+
+.rl-water,.rl-wet{display:inline-block;width:11px;height:11px;border:1px solid #2b8fd1;background:#7fc4f0;vertical-align:-1px}.rl-wet{border-color:#7ab8a4;background:#cdeadf}
+
+.addr-label span{display:inline-block;transform:translate(-50%,-50%);background:rgba(255,255,255,.82);border:1px solid #9fb3b6;border-radius:3px;padding:0 3px;font:600 10px/14px system-ui;color:#12303a;white-space:nowrap;pointer-events:auto;cursor:pointer}
+.addr-big>span{display:inline-block;transform:translate(-50%,-50%);color:rgba(18,48,58,.3);font:800 40px/1 system-ui;white-space:nowrap;pointer-events:none}
