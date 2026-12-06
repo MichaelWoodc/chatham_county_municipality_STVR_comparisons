@@ -1,0 +1,7 @@
+﻿jurisdiction,source_rows,matched_rows,ambiguous_rows,distinct_matched_residential_parcels,residential_parcel_records,matched_parcel_share_pct,note
+city_of_savannah,1683,1317,0,982,50805,1.933,"Conservative exact matches; street-only matches do not establish unit coverage; unresolved rows excluded. Classified residential parcel records, not homes."
+tybee_island,1423,645,635,573,3628,15.794,"Conservative exact matches; street-only matches do not establish unit coverage; unresolved rows excluded. Classified residential parcel records, not homes."
+pooler,65,53,0,53,12153,0.436,"Conservative exact matches; street-only matches do not establish unit coverage; unresolved rows excluded. Classified residential parcel records, not homes."
+garden_city,15,10,0,10,2272,0.44,"Conservative exact matches; street-only matches do not establish unit coverage; unresolved rows excluded. Classified residential parcel records, not homes."
+thunderbolt,72,44,4,44,1044,4.215,"Conservative exact matches; street-only matches do not establish unit coverage; unresolved rows excluded. Classified residential parcel records, not homes."
+unincorporated,387,384,0,384,35462,1.083,"Conservative exact matches; street-only matches do not establish unit coverage; unresolved rows excluded. Classified residential parcel records, not homes."
