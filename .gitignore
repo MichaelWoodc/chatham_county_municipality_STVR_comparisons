@@ -1,0 +1,22 @@
+# Local browser state, caches and temporary downloads
+**/browser_profile/
+**/__pycache__/
+**/.ipynb_checkpoints/
+*.pyc
+*.log
+*.tmp
+*.lock
+
+# Large reproducible research archives stay local; selected STVR excerpts are shared
+/combined_bookmarked_documents/*.pdf
+/hba_publications/*.pdf
+/hba_publications/search_index/
+/meeting minutes/packets/
+/meeting minutes/minutes/
+/meeting minutes/search_packets/highlighted_pdfs/
+/meeting minutes/search_minutes/highlighted_pdfs/
+/KEY_PDFS/03_2026-09-25_packet_5_percent_and_Elwood_email.pdf
+
+# Partial county download from a failed test
+/unincorporated/county_stvr_downloads/2026-12-06_13-44-53_357771/
+Download_HBA_Publications.ipynb

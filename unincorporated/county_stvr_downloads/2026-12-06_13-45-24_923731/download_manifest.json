@@ -1,0 +1,19 @@
+{
+  "downloaded_at": "2026-12-06T13:45:30.685709-05:00",
+  "service_url": "https://services5.arcgis.com/CEpuXecVrKGiDoOH/ArcGIS/rest/services/STR_Map_and_Parcel_WFL1/FeatureServer",
+  "layers": {
+    "0": {
+      "file_prefix": "county_stvr_map",
+      "count": 462
+    },
+    "5": {
+      "file_prefix": "related_rentalscape_table",
+      "count": 488
+    },
+    "9": {
+      "file_prefix": "related_str_status_table",
+      "count": 462
+    }
+  },
+  "note": "Object IDs were checked for completeness against the IDs returned at the start of each layer download. The live service may change during a run."
+}

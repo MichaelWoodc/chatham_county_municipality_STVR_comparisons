@@ -1,0 +1,7 @@
+{
+  "state": "complete",
+  "phase": "finished",
+  "detail": "{\"meeting_minutes\": {\"documents\": 14, \"source_pages\": 962, \"index_pages\": 23, \"matching_pages\": 658, \"matches\": 5696, \"output\": \"Chatham_minutes_investigation_indexed.pdf\"}, \"meeting_packets\": {\"documents\": 16, \"source_pages\": 4152, \"index_pages\": 31, \"matching_pages\": 872, \"matches\": 2196, \"output\": \"Chatham_packets_investigation_indexed.pdf\"}}",
+  "pid": 39644,
+  "updated_local": "2026-12-06 03:48:06"
+}

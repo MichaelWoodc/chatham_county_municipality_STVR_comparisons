@@ -1,0 +1,61 @@
+{
+  "service": "https://pub.sagis.org/arcgis/rest/services/Savannah/SAVEnergov_Data/MapServer/8",
+  "downloaded_at": "2026-12-06T14:16:20.146123-05:00",
+  "fields": [
+    "OBJECTID",
+    "PIN",
+    "PropAddress_Full",
+    "PropAddress_UnitNum",
+    "PropAddress_City",
+    "PropAddress_State",
+    "PropAddress_Zip",
+    "Municipality",
+    "Property_Use",
+    "Acres",
+    "YearBuilt",
+    "Land_Use_1",
+    "Date_Updated"
+  ],
+  "expected_count": 127033,
+  "downloaded_count": 127033,
+  "max_part_bytes": 20000000,
+  "parts": [
+    {
+      "file": "parcels_0001.geojson",
+      "features": 19355,
+      "bytes": 19999531,
+      "sha256": "685ef84d68eaab6b1ade23ee7668a7ae3f582fe448f7569988fee3af830ddc2b"
+    },
+    {
+      "file": "parcels_0002.geojson",
+      "features": 21292,
+      "bytes": 19999459,
+      "sha256": "e0ae5efb70af3a044485e1ba9728bf2d181ba32bcd58858b23be80f8d3312310"
+    },
+    {
+      "file": "parcels_0003.geojson",
+      "features": 31559,
+      "bytes": 19992549,
+      "sha256": "9c109c9203dd04b589b804791f009ec49d00f3d8cac4b0240110d23d641d5348"
+    },
+    {
+      "file": "parcels_0004.geojson",
+      "features": 25501,
+      "bytes": 19999748,
+      "sha256": "4041111ff6ef36c9a14e39db1852c73a1ce0a56b72cb2994d60a9bd19863814b"
+    },
+    {
+      "file": "parcels_0005.geojson",
+      "features": 19817,
+      "bytes": 19999758,
+      "sha256": "1224b13eaf9df2b12309560228fc5a04bf3cf16fb9a0b97a6ec64dc1739a297f"
+    },
+    {
+      "file": "parcels_0006.geojson",
+      "features": 9509,
+      "bytes": 9764214,
+      "sha256": "006cfa80c81546ce53963201ffd23bf566b6f9c98e1c9ed490ccc62aa5cb9886"
+    }
+  ],
+  "note": "The live service may change during the download. ID checks cannot detect attribute or geometry edits during a run."
+}

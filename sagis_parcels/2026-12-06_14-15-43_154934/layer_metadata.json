@@ -1,0 +1,635 @@
+{
+  "currentVersion": 11.5,
+  "cimVersion": "3.5.0",
+  "id": 8,
+  "name": "Annual Parcel Digest ",
+  "type": "Feature Layer",
+  "description": "",
+  "geometryType": "esriGeometryPolygon",
+  "sourceSpatialReference": {
+    "wkid": 102666,
+    "latestWkid": 2239,
+    "xyTolerance": 0.003280833333333333,
+    "zTolerance": 2,
+    "mTolerance": 2,
+    "falseX": -17790500,
+    "falseY": -43703500,
+    "xyUnits": 3048.0060960121928,
+    "falseZ": 0,
+    "zUnits": 1,
+    "falseM": 0,
+    "mUnits": 1
+  },
+  "spatialReference": {
+    "wkid": 102666,
+    "latestWkid": 2239,
+    "xyTolerance": 0.0003632158046074433,
+    "zTolerance": 2,
+    "mTolerance": 2,
+    "falseX": -19635149.430146065,
+    "falseY": -46984667.41843954,
+    "xyUnits": 124778194.98721418,
+    "falseZ": 0,
+    "zUnits": 1,
+    "falseM": -100000,
+    "mUnits": 10000
+  },
+  "copyrightText": "",
+  "parentLayer": null,
+  "subLayers": [],
+  "minScale": 15000,
+  "maxScale": 0,
+  "referenceScale": 0.0,
+  "drawingInfo": {
+    "renderer": {
+      "type": "simple",
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSDash",
+          "color": [
+            230,
+            152,
+            0,
+            255
+          ],
+          "width": 1
+        }
+      }
+    },
+    "scaleSymbols": true,
+    "transparency": 0,
+    "labelingInfo": null
+  },
+  "defaultVisibility": false,
+  "extent": {
+    "xmin": 896230.6641935781,
+    "ymin": 630000.7494878247,
+    "xmax": 1067437.0983548276,
+    "ymax": 815255.9006303251,
+    "spatialReference": {
+      "wkid": 102666,
+      "latestWkid": 2239,
+      "xyTolerance": 0.0003632158046074433,
+      "zTolerance": 2,
+      "mTolerance": 2,
+      "falseX": -19635149.430146065,
+      "falseY": -46984667.41843954,
+      "xyUnits": 124778194.98721418,
+      "falseZ": 0,
+      "zUnits": 1,
+      "falseM": -100000,
+      "mUnits": 10000
+    }
+  },
+  "hasAttachments": false,
+  "htmlPopupType": "esriServerHTMLPopupTypeNone",
+  "displayField": "PropAddress_StreetName",
+  "typeIdField": null,
+  "subtypeFieldName": null,
+  "subtypeField": null,
+  "defaultSubtypeCode": null,
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID",
+      "domain": null
+    },
+    {
+      "name": "PIN",
+      "type": "esriFieldTypeString",
+      "alias": "PIN",
+      "length": 15,
+      "domain": null
+    },
+    {
+      "name": "Sale_Price",
+      "type": "esriFieldTypeInteger",
+      "alias": "SALE_PRICE",
+      "domain": null
+    },
+    {
+      "name": "Sale_YY",
+      "type": "esriFieldTypeSmallInteger",
+      "alias": "SALE_YY",
+      "domain": null
+    },
+    {
+      "name": "Sale_MM",
+      "type": "esriFieldTypeSmallInteger",
+      "alias": "SALE_MM",
+      "domain": null
+    },
+    {
+      "name": "Sale_DD",
+      "type": "esriFieldTypeSmallInteger",
+      "alias": "SALE_DD",
+      "domain": null
+    },
+    {
+      "name": "Total_Assessment",
+      "type": "esriFieldTypeInteger",
+      "alias": "TOTAL_ASSESSMENT",
+      "domain": null
+    },
+    {
+      "name": "SHAPE",
+      "type": "esriFieldTypeGeometry",
+      "alias": "Shape",
+      "domain": null
+    },
+    {
+      "name": "SHAPE.STArea()",
+      "type": "esriFieldTypeDouble",
+      "alias": "Shape.STArea()",
+      "domain": null
+    },
+    {
+      "name": "SHAPE.STLength()",
+      "type": "esriFieldTypeDouble",
+      "alias": "Shape.STLength()",
+      "domain": null
+    },
+    {
+      "name": "Owner",
+      "type": "esriFieldTypeString",
+      "alias": "Owner",
+      "length": 50,
+      "domain": null
+    },
+    {
+      "name": "Owner2",
+      "type": "esriFieldTypeString",
+      "alias": "Owner2",
+      "length": 50,
+      "domain": null
+    },
+    {
+      "name": "Mailing_Address",
+      "type": "esriFieldTypeString",
+      "alias": "Mailing_Address",
+      "length": 50,
+      "domain": null
+    },
+    {
+      "name": "Mailing_City",
+      "type": "esriFieldTypeString",
+      "alias": "Mailing_City",
+      "length": 50,
+      "domain": null
+    },
+    {
+      "name": "Mailing_State",
+      "type": "esriFieldTypeString",
+      "alias": "Mailing_State",
+      "length": 20,
+      "domain": null
+    },
+    {
+      "name": "Mailing_Zip",
+      "type": "esriFieldTypeString",
+      "alias": "Mailing_Zip",
+      "length": 12,
+      "domain": null
+    },
+    {
+      "name": "PropAddress_Num",
+      "type": "esriFieldTypeString",
+      "alias": "PropAddress_Num",
+      "length": 20,
+      "domain": null
+    },
+    {
+      "name": "PropAddress_PreDir",
+      "type": "esriFieldTypeString",
+      "alias": "PropAddress_PreDir",
+      "length": 6,
+      "domain": null
+    },
+    {
+      "name": "PropAddress_StreetName",
+      "type": "esriFieldTypeString",
+      "alias": "PropAddress_StreetName",
+      "length": 100,
+      "domain": null
+    },
+    {
+      "name": "PropAddress_StreetType",
+      "type": "esriFieldTypeString",
+      "alias": "PropAddress_StreetType",
+      "length": 12,
+      "domain": null
+    },
+    {
+      "name": "PropAddress_PostDir",
+      "type": "esriFieldTypeString",
+      "alias": "PropAddress_PostDir",
+      "length": 6,
+      "domain": null
+    },
+    {
+      "name": "PropAddress_UnitType",
+      "type": "esriFieldTypeString",
+      "alias": "PropAddress_UnitType",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "PropAddress_UnitNum",
+      "type": "esriFieldTypeString",
+      "alias": "PropAddress_UnitNum",
+      "length": 20,
+      "domain": null
+    },
+    {
+      "name": "PropAddress_City",
+      "type": "esriFieldTypeString",
+      "alias": "PropAddress_City",
+      "length": 50,
+      "domain": null
+    },
+    {
+      "name": "PropAddress_State",
+      "type": "esriFieldTypeString",
+      "alias": "PropAddress_State",
+      "length": 50,
+      "domain": null
+    },
+    {
+      "name": "PropAddress_Zip",
+      "type": "esriFieldTypeString",
+      "alias": "PropAddress_Zip",
+      "length": 12,
+      "domain": null
+    },
+    {
+      "name": "PropAddress_Full",
+      "type": "esriFieldTypeString",
+      "alias": "PropAddress_Full",
+      "length": 150,
+      "domain": null
+    },
+    {
+      "name": "Municipality",
+      "type": "esriFieldTypeString",
+      "alias": "Municipality",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "Nbhd_Code_BOA",
+      "type": "esriFieldTypeString",
+      "alias": "Nbhd_Code_BOA",
+      "length": 20,
+      "domain": null
+    },
+    {
+      "name": "FairMarketValue",
+      "type": "esriFieldTypeInteger",
+      "alias": "FairMarketValue",
+      "domain": null
+    },
+    {
+      "name": "FMV_Land",
+      "type": "esriFieldTypeInteger",
+      "alias": "FMV_Land",
+      "domain": null
+    },
+    {
+      "name": "FMV_Building",
+      "type": "esriFieldTypeInteger",
+      "alias": "FMV_Building",
+      "domain": null
+    },
+    {
+      "name": "Property_Use",
+      "type": "esriFieldTypeString",
+      "alias": "Property_Use",
+      "length": 6,
+      "domain": null
+    },
+    {
+      "name": "Acres",
+      "type": "esriFieldTypeDouble",
+      "alias": "Acres",
+      "domain": null
+    },
+    {
+      "name": "YearBuilt",
+      "type": "esriFieldTypeSmallInteger",
+      "alias": "YearBuilt",
+      "domain": null
+    },
+    {
+      "name": "Effective_YB",
+      "type": "esriFieldTypeSmallInteger",
+      "alias": "Effective_YB",
+      "domain": null
+    },
+    {
+      "name": "Sale_Quality",
+      "type": "esriFieldTypeString",
+      "alias": "Sale_Quality",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "Commercial_Cat",
+      "type": "esriFieldTypeString",
+      "alias": "Commercial_Cat",
+      "length": 50,
+      "domain": null
+    },
+    {
+      "name": "Legal_Description",
+      "type": "esriFieldTypeString",
+      "alias": "Legal_Description",
+      "length": 150,
+      "domain": null
+    },
+    {
+      "name": "Sale_Book",
+      "type": "esriFieldTypeString",
+      "alias": "Sale_Book",
+      "length": 20,
+      "domain": null
+    },
+    {
+      "name": "Sale_Page",
+      "type": "esriFieldTypeString",
+      "alias": "Sale_Page",
+      "length": 20,
+      "domain": null
+    },
+    {
+      "name": "StephensDay_BYV",
+      "type": "esriFieldTypeInteger",
+      "alias": "StephensDay_BYV",
+      "domain": null
+    },
+    {
+      "name": "StephensDay_BYV_CPI",
+      "type": "esriFieldTypeInteger",
+      "alias": "StephensDay_BYV_CPI",
+      "domain": null
+    },
+    {
+      "name": "District_Lighting",
+      "type": "esriFieldTypeString",
+      "alias": "District_Lighting",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "District_Transit",
+      "type": "esriFieldTypeString",
+      "alias": "District_Transit",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "District_DryTrash",
+      "type": "esriFieldTypeString",
+      "alias": "District_DryTrash",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "District_EnterpriseZone",
+      "type": "esriFieldTypeString",
+      "alias": "District_EnterpriseZone",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "District_TAD",
+      "type": "esriFieldTypeString",
+      "alias": "District_TAD",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "Land_Use_1",
+      "type": "esriFieldTypeString",
+      "alias": "Land_Use_1",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "Land_Use_2",
+      "type": "esriFieldTypeString",
+      "alias": "Land_Use_2",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "Land_Use_3",
+      "type": "esriFieldTypeString",
+      "alias": "Land_Use_3",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "Land_Use_4",
+      "type": "esriFieldTypeString",
+      "alias": "Land_Use_4",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "Land_Frontage_1",
+      "type": "esriFieldTypeSmallInteger",
+      "alias": "Land_Frontage_1",
+      "domain": null
+    },
+    {
+      "name": "Land_Frontage_2",
+      "type": "esriFieldTypeSmallInteger",
+      "alias": "Land_Frontage_2",
+      "domain": null
+    },
+    {
+      "name": "Land_Frontage_3",
+      "type": "esriFieldTypeSmallInteger",
+      "alias": "Land_Frontage_3",
+      "domain": null
+    },
+    {
+      "name": "Land_Frontage_4",
+      "type": "esriFieldTypeSmallInteger",
+      "alias": "Land_Frontage_4",
+      "domain": null
+    },
+    {
+      "name": "Land_Units_1",
+      "type": "esriFieldTypeDouble",
+      "alias": "Land_Units_1",
+      "domain": null
+    },
+    {
+      "name": "Land_Units_2",
+      "type": "esriFieldTypeDouble",
+      "alias": "Land_Units_2",
+      "domain": null
+    },
+    {
+      "name": "Land_Units_3",
+      "type": "esriFieldTypeDouble",
+      "alias": "Land_Units_3",
+      "domain": null
+    },
+    {
+      "name": "Land_Units_4",
+      "type": "esriFieldTypeDouble",
+      "alias": "Land_Units_4",
+      "domain": null
+    },
+    {
+      "name": "Land_Type_1",
+      "type": "esriFieldTypeString",
+      "alias": "Land_Type_1",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "Land_Type_2",
+      "type": "esriFieldTypeString",
+      "alias": "Land_Type_2",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "Land_Type_3",
+      "type": "esriFieldTypeString",
+      "alias": "Land_Type_3",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "Land_Type_4",
+      "type": "esriFieldTypeString",
+      "alias": "Land_Type_4",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "Date_Updated",
+      "type": "esriFieldTypeDate",
+      "alias": "Date_Updated",
+      "length": 8,
+      "domain": null
+    }
+  ],
+  "geometryField": {
+    "name": "SHAPE",
+    "type": "esriFieldTypeGeometry",
+    "alias": "Shape"
+  },
+  "indexes": [
+    {
+      "name": "R1672_pk",
+      "fields": "OBJECTID",
+      "isAscending": true,
+      "isUnique": true,
+      "description": ""
+    },
+    {
+      "name": "S1303_idx",
+      "fields": "SHAPE",
+      "isAscending": true,
+      "isUnique": true,
+      "description": ""
+    }
+  ],
+  "subtypes": [],
+  "relationships": [],
+  "canModifyLayer": true,
+  "canScaleSymbols": false,
+  "hasLabels": false,
+  "capabilities": "Query,Map,Data",
+  "maxRecordCount": 2000,
+  "maxSelectionCount": 2000,
+  "supportsStatistics": true,
+  "supportsExceedsLimitStatistics": true,
+  "supportsAdvancedQueries": true,
+  "supportedQueryFormats": "JSON, geoJSON, PBF",
+  "isDataVersioned": false,
+  "ownershipBasedAccessControlForFeatures": {
+    "allowOthersToQuery": true
+  },
+  "useStandardizedQueries": true,
+  "supportedSpatialRelationships": [
+    "esriSpatialRelIntersects",
+    "esriSpatialRelContains",
+    "esriSpatialRelCrosses",
+    "esriSpatialRelEnvelopeIntersects",
+    "esriSpatialRelIndexIntersects",
+    "esriSpatialRelOverlaps",
+    "esriSpatialRelTouches",
+    "esriSpatialRelWithin",
+    "esriSpatialRelRelation"
+  ],
+  "advancedQueryCapabilities": {
+    "useStandardizedQueries": true,
+    "supportsStatistics": true,
+    "supportsPercentileStatistics": true,
+    "supportsHavingClause": true,
+    "supportsOrderBy": true,
+    "supportsDistinct": true,
+    "supportsCountDistinct": true,
+    "supportsAdvancedQueryRelated": true,
+    "supportsQueryRelatedPagination": true,
+    "supportsPagination": true,
+    "supportsLod": false,
+    "supportsQueryWithLodSR": false,
+    "supportsTrueCurve": true,
+    "supportsQueryWithDatumTransformation": true,
+    "supportsReturningQueryExtent": true,
+    "supportsQueryWithDistance": true,
+    "supportsSqlExpression": true,
+    "supportsTimeRelation": true,
+    "supportsSqlFormat": false,
+    "supportsQueryAnalytic": true,
+    "supportsCurrentUserQueries": true
+  },
+  "supportsDatumTransformation": true,
+  "advancedQueryAnalyticCapabilities": {
+    "supportsLinearRegression": true,
+    "supportsAsync": false,
+    "supportsPercentileAnalytic": true
+  },
+  "dateFieldsTimeReference": {
+    "timeZone": "Eastern Standard Time",
+    "timeZoneIANA": "Etc/GMT+5",
+    "respectsDaylightSaving": false
+  },
+  "preferredTimeReference": null,
+  "datesInUnknownTimezone": false,
+  "hasGeometryProperties": true,
+  "geometryProperties": {
+    "shapeAreaFieldName": "SHAPE.STArea()",
+    "shapeLengthFieldName": "SHAPE.STLength()",
+    "units": "esriFeet",
+    "mapUnits": {
+      "uwkid": 9003
+    }
+  },
+  "hasMetadata": true,
+  "isDataArchived": false,
+  "archivingInfo": {
+    "supportsQueryWithHistoricMoment": false,
+    "startArchivingMoment": -1
+  },
+  "supportsCoordinatesQuantization": true,
+  "supportsDynamicLegends": true,
+  "serviceItemId": "869d463f95fa46fb81d1ed358694f1e6"
+}

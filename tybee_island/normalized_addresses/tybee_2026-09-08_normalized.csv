@@ -1,0 +1,1424 @@
+﻿source_row,STR #,street_number,street_name,unit,Owner,original_address_for_normalization,original_unit_for_normalization,normalized_address_line_1,normalized_address_line_2,normalized_city,normalized_state,normalized_zip,normalization_status,normalization_note
+2,2025-0001,404,Butler Avenue,112,Michael Calacino,404 Butler Avenue,112,404 BUTLER AVE,112,,,,review,Unit copied from separate source field; review its type
+3,2025-0002,12,Village Place ,B,Christopher Parrot,12 Village Place,B,12 VILLAGE PL,B,,,,review,Unit copied from separate source field; review its type
+4,2025-0003,105,S. Campbell ,A,Thomas Smith,105 S. Campbell,A,105 S CAMPBELL,A,,,,review,Unit copied from separate source field; review its type
+5,2025-0004,1229,US HWY 80,B,Christopher Spitler,1229 US HWY 80,B,1229 US HWY 80,B,,,,review,Unit copied from separate source field; review its type
+6,2025-0005,5,17th Place ,3B,Thomas Montgomery,5 17th Place,3B,5 17TH PL,3B,,,,review,Unit copied from separate source field; review its type
+7,2025-0006,301,1st Street,A,Liran Portal,301 1st Street,A,301 1ST ST,A,,,,review,Unit copied from separate source field; review its type
+8,2025-0007,12,Naylor Avenue,,Donald & Michele Blajda,12 Naylor Avenue,,12 NAYLOR AVE,,,,,normalized,
+9,2025-0008,10,Naylor Avenue,,Donald & Michele Blajda,10 Naylor Avenue,,10 NAYLOR AVE,,,,,normalized,
+10,2025-0009,1217,Bay Street,103C,Amber Montgomery & Todd Jeffcoat,1217 Bay Street,103C,1217 BAY ST,103C,,,,review,Unit copied from separate source field; review its type
+11,2025-0010,5,17th Place ,4B,Amber Montgomery,5 17th Place,4B,5 17TH PL,4B,,,,review,Unit copied from separate source field; review its type
+12,2025-0011,1415,Butler Avenue,16,KB Properties Tybee LLC,1415 Butler Avenue,16,1415 BUTLER AVE,16,,,,review,Unit copied from separate source field; review its type
+13,2025-0012,3,15th Street,110,Daniel Foley & Brendan T. Foley,3 15th Street,110,3 15TH ST,110,,,,review,Unit copied from separate source field; review its type
+14,2025-0013,1217,Bay Street,305A,Jared Mock,1217 Bay Street,305A,1217 BAY ST,305A,,,,review,Unit copied from separate source field; review its type
+15,2025-0014,1217,Bay Street,220B,Jared Mock,1217 Bay Street,220B,1217 BAY ST,220B,,,,review,Unit copied from separate source field; review its type
+16,2025-0015,1006,Laurel Avenue,B,Paul &Tracy Seeley,1006 Laurel Avenue,B,1006 LAUREL AVE,B,,,,review,Unit copied from separate source field; review its type
+17,2025-0016,85,Van Horn,24C,Stacia Keith,85 Van Horn,24C,85 VAN HORN,24C,,,,review,Unit copied from separate source field; review its type
+18,2025-0017,2,2nd Terrace,B,Tracy Fraizer-Davidson & David Davidson,2 2nd Terrace,B,2 2ND TER,B,,,,review,Unit copied from separate source field; review its type
+19,2025-0018,1217,Bay Street,322A,Sula Gower,1217 Bay Street,322A,1217 BAY ST,322A,,,,review,Unit copied from separate source field; review its type
+20,2025-0019,1217,Bay Street,306A,John Pulte,1217 Bay Street,306A,1217 BAY ST,306A,,,,review,Unit copied from separate source field; review its type
+21,2025-0020,1230,Solomon Avenue,A,Melanie Williams,1230 Solomon Avenue,A,1230 SOLOMON AVE,A,,,,review,Unit copied from separate source field; review its type
+22,2025-0021,1006,Jones Avenue,,Douglas & Catherine Mortimore,1006 Jones Avenue,,1006 JONES AVE,,,,,normalized,
+23,2025-0022,8,18th Terrace,B,George Jones,8 18th Terrace,B,8 18TH TER,B,,,,review,Unit copied from separate source field; review its type
+24,2025-0023,1217,Bay Street,120B,Greg & Rainbow Poole,1217 Bay Street,120B,1217 BAY ST,120B,,,,review,Unit copied from separate source field; review its type
+25,2025-0024,16,Atlantic Avenue,1,David & Nicole Crow,16 Atlantic Avenue,1,16 ATLANTIC AVE,1,,,,review,Unit copied from separate source field; review its type
+26,2025-0025,506,Butler Avenue,,Sherry Wiscombe,506 Butler Avenue,,506 BUTLER AVE,,,,,normalized,
+27,2025-0026,1,Oceanview Court,B,Pine Grove Partners Investments LLC,1 Oceanview Court,B,1 OCEANVIEW CT,B,,,,review,Unit copied from separate source field; review its type
+28,2025-0027,1,Oceanview Court,A,Pine Grove Partners Investments LLC,1 Oceanview Court,A,1 OCEANVIEW CT,A,,,,review,Unit copied from separate source field; review its type
+29,2025-0028,1607,Chatham Avenue,D,Brenda Speegle,1607 Chatham Avenue,D,1607 CHATHAM AVE,D,,,,review,Unit copied from separate source field; review its type
+30,2025-0029,38,Solomon Avenue,,38 Solomon LLC,38 Solomon Avenue,,38 SOLOMON AVE,,,,,normalized,
+31,2025-0030,3,Officers Row,,3 Officers Row LLC,3 Officers Row,,3 OFFICERS ROW,,,,,normalized,
+32,2025-0031,1230,Solomon Avenue,B,"4&7 Tybee Ventures, LLC-Jennifer Christy",1230 Solomon Avenue,B,1230 SOLOMON AVE,B,,,,review,Unit copied from separate source field; review its type
+33,2025-0032,1615,Strand Avenue,7,Paul Gilker,1615 Strand Avenue,7,1615 STRAND AVE,7,,,,review,Unit copied from separate source field; review its type
+34,2025-0033,5,Fleetwood Court,,Ann G. Carroll,5 Fleetwood Court,,5 FLEETWOOD CT,,,,,normalized,
+35,2025-0034,1207,Estill Avenue,,Sheredith Rogalski,1207 Estill Avenue,,1207 ESTILL AVE,,,,,normalized,
+36,2025-0035,3,3rd Street,513,Andrea Buchanan,3 3rd Street,513,3 3RD ST,513,,,,review,Unit copied from separate source field; review its type
+37,2025-0036,1,3rd Street,8,Donna Rumsey,1 3rd Street,8,1 3RD ST,8,,,,review,Unit copied from separate source field; review its type
+38,2025-0037,1509,Lovell Avenue,,The Marks Family Living Trust,1509 Lovell Avenue,,1509 LOVELL AVE,,,,,normalized,
+39,2025-0038,1,Lighthouse Lane,,Viktor Banks Sasser,1 Lighthouse Lane,,1 LIGHTHOUSE LN,,,,,normalized,
+40,2025-0039,1405,Solomon Avenue,,Anthony Ploughe,1405 Solomon Avenue,,1405 SOLOMON AVE,,,,,normalized,
+41,2025-0040,1403,Solomon Avenue,,Anthony Ploughe,1403 Solomon Avenue,,1403 SOLOMON AVE,,,,,normalized,
+42,2025-0041,5,Sanctuary Place,,Anthony Martin Ploughe,5 Sanctuary Place,,5 SANCTUARY PL,,,,,normalized,
+43,2025-0042,5,Shipwatch Lane,,Cory Byrer,5 Shipwatch Lane,,5 SHIPWATCH LN,,,,,normalized,
+44,2025-0043,14,18th Lane,A,Ole Smokey LLC,14 18th Lane,A,14 18TH LN,A,,,,review,Unit copied from separate source field; review its type
+45,2025-0044,9,Linton Street,,Nine Linton LLC,9 Linton Street,,9 LINTON ST,,,,,normalized,
+46,2025-0045,5,17th Place ,2B,James Anderson/Carol Anderson,5 17th Place,2B,5 17TH PL,2B,,,,review,Unit copied from separate source field; review its type
+47,2025-0046,302,8th Street,,Christopher Wyczalkowski,302 8th Street,,302 8TH ST,,,,,normalized,
+48,2025-0047,301,8th Street,,301 8th Investements LLC,301 8th Street,,301 8TH ST,,,,,normalized,
+49,2025-0048,1617,Chatham Avenue,,Susan Wylly,1617 Chatham Avenue,,1617 CHATHAM AVE,,,,,normalized,
+50,2025-0049,604,13th Street,,Eric & Emily Glick,604 13th Street,,604 13TH ST,,,,,normalized,
+51,2025-0050,1302,6th Avenue,,Eric & Emily Glick,1302 6th Avenue,,1302 6TH AVE,,,,,normalized,
+52,2025-0051,1309,Strand Avenue,A,Susan Sciullo,1309 Strand Avenue,A,1309 STRAND AVE,A,,,,review,Unit copied from separate source field; review its type
+53,2025-0052,1510,Jones Avenue,,"Sand Lily Tybee, LLC",1510 Jones Avenue,,1510 JONES AVE,,,,,normalized,
+54,2025-0053,10,13th Lane,,John Floyd III & Kimberly Floyd,10 13th Lane,,10 13TH LN,,,,,normalized,
+55,2025-0054,111,2nd Avenue,,Darci & Stephen Parken,111 2nd Avenue,,111 2ND AVE,,,,,normalized,
+56,2025-0055,2,Village Place ,B,Ryan Goodman,2 Village Place,B,2 VILLAGE PL,B,,,,review,Unit copied from separate source field; review its type
+57,2025-0056,607,Miller Avenue,,Kelly Smith & Josh Smith,607 Miller Avenue,,607 MILLER AVE,,,,,normalized,
+58,2025-0057,1217,Bay Street,328A,James & Joan Trempe,1217 Bay Street,328A,1217 BAY ST,328A,,,,review,Unit copied from separate source field; review its type
+59,2025-0058,85,Van Horn,34C,Edward Silverbush,85 Van Horn,34C,85 VAN HORN,34C,,,,review,Unit copied from separate source field; review its type
+60,2025-0059,7,Veterans Drive,,7 Veterans Trust,7 Veterans Drive,,7 VETERANS DR,,,,,normalized,
+61,2025-0060,1,Billfish Lane,,JL Holdings South LLC,1 Billfish Lane,,1 BILLFISH LN,,,,,normalized,
+62,2025-0061,5,Ocean View Court,B,Eduardo Vasquez & Kristen R Vasquez & Cheryl Lynn Vasquez,5 Ocean View Court,B,5 OCEAN VIEW CT,B,,,,review,Unit copied from separate source field; review its type
+63,2025-0062,208,Lovell Avenue,,Edward & Patricia Witemyre,208 Lovell Avenue,,208 LOVELL AVE,,,,,normalized,
+64,2025-0063,5,Jones Avenue,,Paul Donovan & Janine K Donovan,5 Jones Avenue,,5 JONES AVE,,,,,normalized,
+65,2025-0064,149,South Campbell Avenue,B,Tiffany Wolfe,149 South Campbell Avenue,B,149 S CAMPBELL AVE,B,,,,review,Unit copied from separate source field; review its type
+66,2025-0065,7,Sandlewood Court,,Paul & Miranda Murach,7 Sandlewood Court,,7 SANDLEWOOD CT,,,,,normalized,
+67,2025-0066,3,Cedarwood Drive,,Kevin Buelterman & Jennifer Buelterman,3 Cedarwood Drive,,3 CEDARWOOD DR,,,,,normalized,
+68,2025-0067,63,Solomon Avenue,1,Greg & RainbowPoole,63 Solomon Avenue,1,63 SOLOMON AVE,1,,,,review,Unit copied from separate source field; review its type
+69,2025-0068,63,Solomon Avenue,2,Greg & Rainbow Poole,63 Solomon Avenue,2,63 SOLOMON AVE,2,,,,review,Unit copied from separate source field; review its type
+70,2025-0069,15,Meddin Drive ,1,Cabretta Historic Tybee Barracks LLC,15 Meddin Drive,1,15 MEDDIN DR,1,,,,review,Unit copied from separate source field; review its type
+71,2025-0070,15,Meddin Drive ,2,Cabretta Historic Tybee Barracks LLC,15 Meddin Drive,2,15 MEDDIN DR,2,,,,review,Unit copied from separate source field; review its type
+72,2025-0071,15,Meddin Drive ,3,Cabretta Historic Tybee Barracks LLC,15 Meddin Drive,3,15 MEDDIN DR,3,,,,review,Unit copied from separate source field; review its type
+73,2025-0072,15,Meddin Drive ,4,Cabretta Historic Tybee Barracks LLC,15 Meddin Drive,4,15 MEDDIN DR,4,,,,review,Unit copied from separate source field; review its type
+74,2025-0073,15,Meddin Drive ,5,Cabretta Historic Tybee Barracks LLC,15 Meddin Drive,5,15 MEDDIN DR,5,,,,review,Unit copied from separate source field; review its type
+75,2025-0074,15,Meddin Drive ,6,Cabretta Historic Tybee Barracks LLC,15 Meddin Drive,6,15 MEDDIN DR,6,,,,review,Unit copied from separate source field; review its type
+76,2025-0075,15,Meddin Drive ,7,Cabretta Historic Tybee Barracks LLC,15 Meddin Drive,7,15 MEDDIN DR,7,,,,review,Unit copied from separate source field; review its type
+77,2025-0076,408,Tybrisa Street,,"KAB Tybee, LLC",408 Tybrisa Street,,408 TYBRISA ST,,,,,normalized,
+78,2025-0077,109,Lovell Avenue,,Tracy & Monte Osborn,109 Lovell Avenue,,109 LOVELL AVE,,,,,normalized,
+79,2025-0078,1214,Lovell Avenue,,Justin & Amy Jones,1214 Lovell Avenue,,1214 LOVELL AVE,,,,,normalized,
+80,2025-0079,1709,Strand Avenue,C,Elena Shiopu,1709 Strand Avenue,C,1709 STRAND AVE,C,,,,review,Unit copied from separate source field; review its type
+81,2025-0080,1702,Lovell Avenue,,Joseph Myers III & Kelly Myers,1702 Lovell Avenue,,1702 LOVELL AVE,,,,,normalized,
+82,2025-0081,1707,Strand Avenue,3,TB1707 Unit 3 LLC,1707 Strand Avenue,3,1707 STRAND AVE,3,,,,review,Unit copied from separate source field; review its type
+83,2025-0082,1415,Butler Avenue,3,James Poole III & Jill Poole,1415 Butler Avenue,3,1415 BUTLER AVE,3,,,,review,Unit copied from separate source field; review its type
+84,2025-0083,12,Silver Avenue,101,Christian & Ann Reitter,12 Silver Avenue,101,12 SILVER AVE,101,,,,review,Unit copied from separate source field; review its type
+85,2025-0084,17,Izlar Avenue,B,Amelia Marks,17 Izlar Avenue,B,17 IZLAR AVE,B,,,,review,Unit copied from separate source field; review its type
+86,2025-0085,12,Silver Avenue,201,Judy Brazell & Sereta Muse,12 Silver Avenue,201,12 SILVER AVE,201,,,,review,Unit copied from separate source field; review its type
+87,2025-0086,12,Silver Avenue,103,Justin Meier,12 Silver Avenue,103,12 SILVER AVE,103,,,,review,Unit copied from separate source field; review its type
+88,2025-0087,14,17th Place ,1,Mitchel Building Partnership LLC,14 17th Place,1,14 17TH PL,1,,,,review,Unit copied from separate source field; review its type
+89,2025-0088,14,17th Place ,2,Mitchel Building Partnership LLC,14 17th Place,2,14 17TH PL,2,,,,review,Unit copied from separate source field; review its type
+90,2025-0089,14,17th Place ,3,Mitchel Building Partnership LLC,14 17th Place,3,14 17TH PL,3,,,,review,Unit copied from separate source field; review its type
+91,2025-0090,16,Atlantic Avenue,5,Natasha Ryan,16 Atlantic Avenue,5,16 ATLANTIC AVE,5,,,,review,Unit copied from separate source field; review its type
+92,2025-0091,17,Izlar Avenue,A,Ashleigh & Lindsey Stallkamp,17 Izlar Avenue,A,17 IZLAR AVE,A,,,,review,Unit copied from separate source field; review its type
+93,2025-0092,17,Izlar Avenue,C,G2TSR LLC,17 Izlar Avenue,C,17 IZLAR AVE,C,,,,review,Unit copied from separate source field; review its type
+94,2025-0093,1704,Lovell Avenue,,Kim Trevisan & Timothy Curtin,1704 Lovell Avenue,,1704 LOVELL AVE,,,,,normalized,
+95,2025-0094,1707,Strand Avenue,1,"TB1707, LLC",1707 Strand Avenue,1,1707 STRAND AVE,1,,,,review,Unit copied from separate source field; review its type
+96,2025-0095,1710,Butler Avenue,102,Declan Matthias LLC,1710 Butler Avenue,102,1710 BUTLER AVE,102,,,,review,Unit copied from separate source field; review its type
+97,2025-0096,1710,Butler Avenue,101,Charles Drayton II,1710 Butler Avenue,101,1710 BUTLER AVE,101,,,,review,Unit copied from separate source field; review its type
+98,2025-0097,18,Silver Avenue,10,Tracy Osborn,18 Silver Avenue,10,18 SILVER AVE,10,,,,review,Unit copied from separate source field; review its type
+99,2025-0098,214,Butler Avenue,108,Kurt Frey,214 Butler Avenue,108,214 BUTLER AVE,108,,,,review,Unit copied from separate source field; review its type
+100,2025-0099,214,Butler Avenue,101,Bruce & Maria Thomas,214 Butler Avenue,101,214 BUTLER AVE,101,,,,review,Unit copied from separate source field; review its type
+101,2025-0100,1615,Strand Street,10,Lauren & Nathan Mansperger,1615 Strand Street,10,1615 STRAND ST,10,,,,review,Unit copied from separate source field; review its type
+102,2025-0101,12,Silver Avenue,202,BSB Enterprise LLC,12 Silver Avenue,202,12 SILVER AVE,202,,,,review,Unit copied from separate source field; review its type
+103,2025-0102,1609,Strand Avenue,201,"J. Mcalliste, as Trustee of the Ridegmill Land Trust",1609 Strand Avenue,201,1609 STRAND AVE,201,,,,review,Unit copied from separate source field; review its type
+104,2025-0103,18,Silver Avenue,6,Grand Tybee LLC,18 Silver Avenue,6,18 SILVER AVE,6,,,,review,Unit copied from separate source field; review its type
+105,2025-0104,404,Butler Avenue,324,TB404 LLC,404 Butler Avenue,324,404 BUTLER AVE,324,,,,review,Unit copied from separate source field; review its type
+106,2025-0105,18,Silver Avenue,8,Thomas & Terrance Ellis,18 Silver Avenue,8,18 SILVER AVE,8,,,,review,Unit copied from separate source field; review its type
+107,2025-0106,3,3rd Street,515,Decarlo Hawker Properties LLC,3 3rd Street,515,3 3RD ST,515,,,,review,Unit copied from separate source field; review its type
+108,2025-0107,1609,Strand Avenue,202,Jonathon Edwards,1609 Strand Avenue,202,1609 STRAND AVE,202,,,,review,Unit copied from separate source field; review its type
+109,2025-0108,70,Solomon Avenue,,John & Lori Bloess,70 Solomon Avenue,,70 SOLOMON AVE,,,,,normalized,
+110,2025-0109,7,Center Place,A,ABAC Holdings LLC,7 Center Place,A,7 CENTER PL,A,,,,review,Unit copied from separate source field; review its type
+111,2025-0110,9,17th Place ,5B,Patrick Kilduff,9 17th Place,5B,9 17TH PL,5B,,,,review,Unit copied from separate source field; review its type
+112,2025-0111,15,Lighthouse Lane,,Maria Dixon,15 Lighthouse Lane,,15 LIGHTHOUSE LN,,,,,normalized,
+113,2025-0112,16,13th Street,,"VFH GA1, LLC",16 13th Street,,16 13TH ST,,,,,normalized,
+114,2025-0113,1,2nd Avenue,A,PFH Propco Ali LLC,1 2nd Avenue,A,1 2ND AVE,A,,,,review,Unit copied from separate source field; review its type
+115,2025-0114,1,2nd Avenue,B,PFH Propco Ali LLC,1 2nd Avenue,B,1 2ND AVE,B,,,,review,Unit copied from separate source field; review its type
+116,2025-0115,1,2nd Avenue,C,PFH Propco Ali LLC,1 2nd Avenue,C,1 2ND AVE,C,,,,review,Unit copied from separate source field; review its type
+117,2025-0116,1217,Bay Street,306B,Life's A Beach Investments,1217 Bay Street,306B,1217 BAY ST,306B,,,,review,Unit copied from separate source field; review its type
+118,2025-0117,1007,2nd Avenue,,Currie Heinze Elizabeth Spencer as IND & As T,1007 2nd Avenue,,1007 2ND AVE,,,,,normalized,
+119,2025-0118,13,Naylor Avenue,,"13 Naylor Avenue, LLC",13 Naylor Avenue,,13 NAYLOR AVE,,,,,normalized,
+120,2025-0119,128,Lewis Avenue,,"MDJW, LLC",128 Lewis Avenue,,128 LEWIS AVE,,,,,normalized,
+121,2025-0120,12,Meddin Lane,,Theodore Walker,12 Meddin Lane,,12 MEDDIN LN,,,,,normalized,
+122,2025-0121,1504,Jones Avenue,,Trisha Cook,1504 Jones Avenue,,1504 JONES AVE,,,,,normalized,
+123,2025-0122,605,Lovell Avenue,,"605 Lovell, LLC",605 Lovell Avenue,,605 LOVELL AVE,,,,,normalized,
+124,2025-0123,605,6th Street,A,Ronen Navon,605 6th Street,A,605 6TH ST,A,,,,review,Unit copied from separate source field; review its type
+125,2025-0124,104,18th Street,B,"104 18th Street, LLC",104 18th Street,B,104 18TH ST,B,,,,review,Unit copied from separate source field; review its type
+126,2025-0125,104,18th Street,A,"104 18th Street, LLC",104 18th Street,A,104 18TH ST,A,,,,review,Unit copied from separate source field; review its type
+127,2025-0126,1305,5th Avenue,A,"5th Avenue Rental, LLC",1305 5th Avenue,A,1305 5TH AVE,A,,,,review,Unit copied from separate source field; review its type
+128,2025-0127,15,15th Street,,"15 15th Street, LLC",15 15th Street,,15 15TH ST,,,,,normalized,
+129,2025-0128,10,17th Place ,,"Davis 222, LLC",10 17th Place,,10 17TH PL,,,,,normalized,
+130,2025-0129,103,Lewis Avenue,,"Southeast Marketing, LLC",103 Lewis Avenue,,103 LEWIS AVE,,,,,normalized,
+131,2025-0130,605,6th Street,B,Gil Navon,605 6th Street,B,605 6TH ST,B,,,,review,Unit copied from separate source field; review its type
+132,2025-0131,3,Silver Avenue,4,Jennifer Orr,3 Silver Avenue,4,3 SILVER AVE,4,,,,review,Unit copied from separate source field; review its type
+133,2025-0132,3,Silver Avenue,3,Jennifer Orr,3 Silver Avenue,3,3 SILVER AVE,3,,,,review,Unit copied from separate source field; review its type
+134,2025-0133,3,Silver Avenue,2,Jennifer Orr,3 Silver Avenue,2,3 SILVER AVE,2,,,,review,Unit copied from separate source field; review its type
+135,2025-0134,3,Silver Avenue,1,Jennifer Orr,3 Silver Avenue,1,3 SILVER AVE,1,,,,review,Unit copied from separate source field; review its type
+136,2025-0135,85,Van Horn,18B,Lisa Wilson,85 Van Horn,18B,85 VAN HORN,18B,,,,review,Unit copied from separate source field; review its type
+137,2025-0136,4,8th Place,,Lyons Tybee House LLC,4 8th Place,,4 8TH PL,,,,,normalized,
+138,2025-0137,1312,Butler Avenue,1,"Coastal Keys, LLC",1312 Butler Avenue,1,1312 BUTLER AVE,1,,,,review,Unit copied from separate source field; review its type
+139,2025-0138,1312,Butler Avenue,2,"Coastal Keys, LLC",1312 Butler Avenue,2,1312 BUTLER AVE,2,,,,review,Unit copied from separate source field; review its type
+140,2025-0139,1312,Butler Avenue,3,"Coastal Keys, LLC",1312 Butler Avenue,3,1312 BUTLER AVE,3,,,,review,Unit copied from separate source field; review its type
+141,2025-0140,1312,Butler Avenue,4,"Coastal Keys, LLC",1312 Butler Avenue,4,1312 BUTLER AVE,4,,,,review,Unit copied from separate source field; review its type
+142,2025-0141,1312,Butler Avenue,5,"Coastal Keys, LLC",1312 Butler Avenue,5,1312 BUTLER AVE,5,,,,review,Unit copied from separate source field; review its type
+143,2025-0142,1312,Butler Avenue,6,"Coastal Keys, LLC",1312 Butler Avenue,6,1312 BUTLER AVE,6,,,,review,Unit copied from separate source field; review its type
+144,2025-0143,1312,Butler Avenue,7,"Coastal Keys, LLC",1312 Butler Avenue,7,1312 BUTLER AVE,7,,,,review,Unit copied from separate source field; review its type
+145,2025-0144,1312,Butler Avenue,8,"Coastal Keys, LLC",1312 Butler Avenue,8,1312 BUTLER AVE,8,,,,review,Unit copied from separate source field; review its type
+146,2025-0145,1514,Lovell Avenue,,James A & Judy R Hughes,1514 Lovell Avenue,,1514 LOVELL AVE,,,,,normalized,
+147,2025-0146,1315,2nd Avenue,,John & Julia Wylly,1315 2nd Avenue,,1315 2ND AVE,,,,,normalized,
+148,2025-0147,61,Captains View,,"Faithpromise, Inc",61 Captains View,,61 CAPTAINS VW,,,,,normalized,
+149,2025-0148,1217,Bay Street,129A,Alexis & Edward Johnson,1217 Bay Street,129A,1217 BAY ST,129A,,,,review,Unit copied from separate source field; review its type
+150,2025-0149,1225,E US Highway 80,,Marty Propst/ David Griggs,1225 E US Highway 80,,1225 E US HWY 80,,,,,normalized,
+151,2025-0150,5,Center Place,B,Dorothy Jones,5 Center Place,B,5 CENTER PL,B,,,,review,Unit copied from separate source field; review its type
+152,2025-0151,1202,6th Avenue,,"Time To Coast, LLC",1202 6th Avenue,,1202 6TH AVE,,,,,normalized,
+153,2025-0152,6,18th Terrace,,Megan Greene,6 18th Terrace,,6 18TH TER,,,,,normalized,
+154,2025-0153,1216,Miller Avenue,,Tide Pool Ventures LLC,1216 Miller Avenue,,1216 MILLER AVE,,,,,normalized,
+155,2025-0154,1412,Miller Avenue,,"1412 Miller Avenue, LLC",1412 Miller Avenue,,1412 MILLER AVE,,,,,normalized,
+156,2025-0155,3,11th Street ,,"Wattthevonfulchi, LLC",3 11th Street,,3 11TH ST,,,,,normalized,
+157,2025-0156,1310,2nd Avenue,,The Philips Family Trust Agreement,1310 2nd Avenue,,1310 2ND AVE,,,,,normalized,
+158,2025-0157,1307,Strand Avenue,B,Gayle Valbuena,1307 Strand Avenue,B,1307 STRAND AVE,B,,,,review,Unit copied from separate source field; review its type
+159,2025-0158,1608,Jones Avenue,7,Gary Shelby & Robert Fogle As Trustees,1608 Jones Avenue,7,1608 JONES AVE,7,,,,review,Unit copied from separate source field; review its type
+160,2025-0159,6,Lullwater Road,,Gregory & Rainbow Poole,6 Lullwater Road,,6 LULLWATER RD,,,,,normalized,
+161,2025-0160,17,Lighthouse Lane,,Angela Lightsey,17 Lighthouse Lane,,17 LIGHTHOUSE LN,,,,,normalized,
+162,2025-0161,1212,Miller Avenue,,Thomas & Sandra Bigwood,1212 Miller Avenue,,1212 MILLER AVE,,,,,normalized,
+163,2025-0162,1010,Lovell Avenue,,"1010 Lovell, LLC",1010 Lovell Avenue,,1010 LOVELL AVE,,,,,normalized,
+164,2025-0163,913,Lovell Avenue,,Donald Callahan,913 Lovell Avenue,,913 LOVELL AVE,,,,,normalized,
+165,2025-0164,10,TS CHU Terrace,201,"201 Duneside Terrace, LLC",10 TS CHU Terrace,201,10 TS CHU TER,201,,,,review,Unit copied from separate source field; review its type
+166,2025-0165,1217,Bay Street,315B,Paula Borges,1217 Bay Street,315B,1217 BAY ST,315B,,,,review,Unit copied from separate source field; review its type
+167,2025-0166,1217,Bay Street,107A,Paula Borges,1217 Bay Street,107A,1217 BAY ST,107A,,,,review,Unit copied from separate source field; review its type
+168,2025-0167,507,Miller Avenue,,Jason & Melisa Woolf,507 Miller Avenue,,507 MILLER AVE,,,,,normalized,
+169,2025-0168,28,Solomon Avenue,,Jason & Melisa Woolf,28 Solomon Avenue,,28 SOLOMON AVE,,,,,normalized,
+170,2025-0169,2,Lighthouse Lane,,Jason & Melissa Woolf,2 Lighthouse Lane,,2 LIGHTHOUSE LN,,,,,normalized,
+171,2025-0170,166,South Campbell Avenue,,Jason & Melisa Woolf,166 South Campbell Avenue,,166 S CAMPBELL AVE,,,,,normalized,
+172,2025-0171,404,Tybrisa Street,,Teresa Strojny & Greg Schmitz,404 Tybrisa Street,,404 TYBRISA ST,,,,,normalized,
+173,2025-0172,407,1st Street,,"RNR Real Estate Investments, LLC",407 1st Street,,407 1ST ST,,,,,normalized,
+174,2025-0173,1307,Jones Avenue,,Stephen & Mary Ross,1307 Jones Avenue,,1307 JONES AVE,,,,,normalized,
+175,2025-0174,708,2nd Avenue,,Paul & Janine Donovan,708 2nd Avenue,,708 2ND AVE,,,,,normalized,
+176,2025-0175,10,Fishermans Walk,,"Baywatch Tybee, LLC",10 Fishermans Walk,,10 FISHERMANS WALK,,,,,normalized,
+177,2025-0176,30,Solomon Avenue,LOWER,Vaishnavi Khare,30 Solomon Avenue,LOWER,30 SOLOMON AVE,LOWER,,,,review,Unit copied from separate source field; review its type
+178,2025-0177,30,Solomon Avenue,UPPER,Vaishnavi Khare,30 Solomon Avenue,UPPER,30 SOLOMON AVE,UPPER,,,,review,Unit copied from separate source field; review its type
+179,2025-0178,7,Dogwood Avenue,,Paul Weber III & Connie Weber,7 Dogwood Avenue,,7 DOGWOOD AVE,,,,,normalized,
+180,2025-0179,403,Miller Avenue,,Jamie & Michael Jackson,403 Miller Avenue,,403 MILLER AVE,,,,,normalized,
+181,2025-0180,112,2nd Avenue,A,Greg & Rainbow Poole,112 2nd Avenue,A,112 2ND AVE,A,,,,review,Unit copied from separate source field; review its type
+182,2025-0181,112,2nd Avenue,B,Greg & Rainbow Poole,112 2nd Avenue,B,112 2ND AVE,B,,,,review,Unit copied from separate source field; review its type
+183,2025-0182,112,2nd Avenue,C,Greg & Rainbow Poole,112 2nd Avenue,C,112 2ND AVE,C,,,,review,Unit copied from separate source field; review its type
+184,2025-0183,1429,Estill Avenue,D,Kenneth & Caroline Williams Co-Trustees,1429 Estill Avenue,D,1429 ESTILL AVE,D,,,,review,Unit copied from separate source field; review its type
+185,2025-0184,16,Bright Street,,Susan Kelleher,16 Bright Street,,16 BRIGHT ST,,,,,normalized,
+186,2025-0185,4,18th Street,,Mark & Kimberly E Albee,4 18th Street,,4 18TH ST,,,,,normalized,
+187,2025-0186,11,TS CHU Terrace,,Robert Lee Crowe,11 TS CHU Terrace,,11 TS CHU TER,,,,,normalized,
+188,2025-0187,18,18th Street,,Pete Brumfield,18 18th Street,,18 18TH ST,,,,,normalized,
+189,2025-0188,10,18th Street,,"Frank E Jenkins, III &Vicki C. Jenkins, Trustees of the Frank E Jenkins, II",10 18th Street,,10 18TH ST,,,,,normalized,
+190,2025-0189,215,Lovell Avenue,,Mary Ann Bramble,215 Lovell Avenue,,215 LOVELL AVE,,,,,normalized,
+191,2025-0190,6,Hosti Street,,Madison & Terrero Ashleigh R & Matthew A,6 Hosti Street,,6 HOSTI ST,,,,,normalized,
+192,2025-0191,1611,Inlet Avenue,,Thomas L Vaughn,1611 Inlet Avenue,,1611 INLET AVE,,,,,normalized,
+193,2025-0192,46,Van Horn,,Knight Joseph Arlan,46 Van Horn,,46 VAN HORN,,,,,normalized,
+194,2025-0193,57,Captains View,,Diana Given,57 Captains View,,57 CAPTAINS VW,,,,,normalized,
+195,2025-0194,1206,2nd Avenue,A,Cathy J Sakas,1206 2nd Avenue,A,1206 2ND AVE,A,,,,review,Unit copied from separate source field; review its type
+196,2025-0195,1206,2nd Avenue,B,Cathy J Sakas,1206 2nd Avenue,B,1206 2ND AVE,B,,,,review,Unit copied from separate source field; review its type
+197,2025-0196,3,18th Street,,Andris Tybee LLC,3 18th Street,,3 18TH ST,,,,,normalized,
+198,2025-0197,12,6th Avenue,,Lori Haynes Etal*,12 6th Avenue,,12 6TH AVE,,,,,normalized,
+199,2025-0198,1316,Bay Street,,Jacquelyn Edenfield,1316 Bay Street,,1316 BAY ST,,,,,normalized,
+200,2025-0199,113,South Campbell Avenue,A,Lori & James Smith,113 South Campbell Avenue,A,113 S CAMPBELL AVE,A,,,,review,Unit copied from separate source field; review its type
+201,2025-0200,113,South Campbell Avenue,B,Lori & James Smith,113 South Campbell Avenue,B,113 S CAMPBELL AVE,B,,,,review,Unit copied from separate source field; review its type
+202,2025-0201,3,Bryan Avenue,,Wendy & Timothy Daniels,3 Bryan Avenue,,3 BRYAN AVE,,,,,normalized,
+203,2025-0202,304,13th Street,A,Jesse & Emily Cole,304 13th Street,A,304 13TH ST,A,,,,review,Unit copied from separate source field; review its type
+204,2025-0203,304,13th Street,B,Jesse & Emily Cole,304 13th Street,B,304 13TH ST,B,,,,review,Unit copied from separate source field; review its type
+205,2025-0204,1212,2nd Avenue,,Jesse & Emily Cole,1212 2nd Avenue,,1212 2ND AVE,,,,,normalized,
+206,2025-0205,29,Taylor Street,,Jesse & Emily Cole,29 Taylor Street,,29 TAYLOR ST,,,,,normalized,
+207,2025-0206,109,South Campbell Avenue,,Rhett & Jenny Brenner,109 South Campbell Avenue,,109 S CAMPBELL AVE,,,,,normalized,
+208,2025-0207,8,18th Terrace,A,Persad Maharaj Suresh L/T & PE,8 18th Terrace,A,8 18TH TER,A,,,,review,Unit copied from separate source field; review its type
+209,2025-0208,1,Robinson Avenue,,Kevin Redmon As Trustee*,1 Robinson Avenue,,1 ROBINSON AVE,,,,,normalized,
+210,2025-0209,206,5th Avenue,B,Betty Rule,206 5th Avenue,B,206 5TH AVE,B,,,,review,Unit copied from separate source field; review its type
+211,2025-0210,3,Sandlewood Court,,D'Mitri Sofianos & Erin Sofianos,3 Sandlewood Court,,3 SANDLEWOOD CT,,,,,normalized,
+212,2025-0211,2,7th Street,A,"CJJA 7th St, LLC",2 7th Street,A,2 7TH ST,A,,,,review,Unit copied from separate source field; review its type
+213,2025-0212,1414,2nd Avenue,,"Eilerman Enterprises, LLC",1414 2nd Avenue,,1414 2ND AVE,,,,,normalized,
+214,2025-0213,14,Bright Street,,"Company is Coming, LLC",14 Bright Street,,14 BRIGHT ST,,,,,normalized,
+215,2025-0214,1609,Strand Avenue,208,Barbara Metts,1609 Strand Avenue,208,1609 STRAND AVE,208,,,,review,Unit copied from separate source field; review its type
+216,2025-0215,110,Butler Avenue,B,Joan Gnall,110 Butler Avenue,B,110 BUTLER AVE,B,,,,review,Unit copied from separate source field; review its type
+217,2025-0216,18,Silver Avenue,1,Brian & Jamie Heighington,18 Silver Avenue,1,18 SILVER AVE,1,,,,review,Unit copied from separate source field; review its type
+218,2025-0217,9,Tybrisa Street,11,James Hartz,9 Tybrisa Street,11,9 TYBRISA ST,11,,,,review,Unit copied from separate source field; review its type
+219,2025-0218,10,Izlar Avenue,A,James Hartz,10 Izlar Avenue,A,10 IZLAR AVE,A,,,,review,Unit copied from separate source field; review its type
+220,2025-0219,9,Tybrisa Street,13,James Hartz,9 Tybrisa Street,13,9 TYBRISA ST,13,,,,review,Unit copied from separate source field; review its type
+221,2025-0220,18,Brewers Landing,,"18 Brewers Landing, LLC",18 Brewers Landing,,18 BREWERS LNDG,,,,,normalized,
+222,2025-0221,10,TS CHU Terrace,101,"Wealth Buidling And Management, LLC",10 TS CHU Terrace,101,10 TS CHU TER,101,,,,review,Unit copied from separate source field; review its type
+223,2025-0222,1612,Chatham Avenue,,Kurt & Amy Waldner As Trustees,1612 Chatham Avenue,,1612 CHATHAM AVE,,,,,normalized,
+224,2025-0223,1705,Strand Avenue,1,"Strand 1 LLC, A Georgia Limited Liability Company",1705 Strand Avenue,1,1705 STRAND AVE,1,,,,review,Unit copied from separate source field; review its type
+225,2025-0224,108,Butler Avenue,108C,Arundhati Pitts & Lucas Pitts,108 Butler Avenue,108C,108 BUTLER AVE,108C,,,,review,Unit copied from separate source field; review its type
+226,2025-0225,17,North Campbell Avenue,,Martin & Lisa Koontz,17 North Campbell Avenue,,17 N CAMPBELL AVE,,,,,normalized,
+227,2025-0226,5,Cedarwood Drive,,"5 Cedarwood, LLC",5 Cedarwood Drive,,5 CEDARWOOD DR,,,,,normalized,
+228,2025-0227,5,Meddin Drive,,"Cabretta 5 Meddin, LLC",5 Meddin Drive,,5 MEDDIN DR,,,,,normalized,
+229,2025-0228,7,6th Terrace,,"Chatham 6th Terrace, LLC",7 6th Terrace,,7 6TH TER,,,,,normalized,
+230,2025-0229,214,Eagles Nest Lane,B,Joshua Hadden,214 Eagles Nest Lane,B,214 EAGLES NEST LN,B,,,,review,Unit copied from separate source field; review its type
+231,2025-0230,1217,Bay Street,302A,Carol Kaminsky,1217 Bay Street,302A,1217 BAY ST,302A,,,,review,Unit copied from separate source field; review its type
+232,2025-0231,85,Van Horn,8A,"Spoonbill Beach Properties, LLC",85 Van Horn,8A,85 VAN HORN,8A,,,,review,Unit copied from separate source field; review its type
+233,2025-0232,1108,Laurel Avenue,,Rachel Raymond,1108 Laurel Avenue,,1108 LAUREL AVE,,,,,normalized,
+234,2025-0233,1705,Strand Avenue,2,Roberto Denis,1705 Strand Avenue,2,1705 STRAND AVE,2,,,,review,Unit copied from separate source field; review its type
+235,2025-0234,1006,US Highway 80,1,"Southern Belle Rentals, LLC",1006 US Highway 80,1,1006 US HWY 80,1,,,,review,Unit copied from separate source field; review its type
+236,2025-0235,1006,US Highway 80,3,"Southern Belle Rentals, LLC",1006 US Highway 80,3,1006 US HWY 80,3,,,,review,Unit copied from separate source field; review its type
+237,2025-0236,10,Lighthouse Lane,C,Donna Phillips,10 Lighthouse Lane,C,10 LIGHTHOUSE LN,C,,,,review,Unit copied from separate source field; review its type
+238,2025-0237,20,Meddin Drive,A,Johnson & Affiliates LLC,20 Meddin Drive,A,20 MEDDIN DR,A,,,,review,Unit copied from separate source field; review its type
+239,2025-0238,20,Meddin Drive,B,Johnson & Affiliates LLC,20 Meddin Drive,B,20 MEDDIN DR,B,,,,review,Unit copied from separate source field; review its type
+240,2025-0239,20,Meddin Drive,C,Johnson & Affiliates LLC,20 Meddin Drive,C,20 MEDDIN DR,C,,,,review,Unit copied from separate source field; review its type
+241,2025-0240,1217,Bay Street,101A,Ryan & Misty Chancey,1217 Bay Street,101A,1217 BAY ST,101A,,,,review,Unit copied from separate source field; review its type
+242,2025-0241,14,10th Street,,Ted & Buff Boyd,14 10th Street,,14 10TH ST,,,,,normalized,
+243,2025-0242,9,17th Place ,1A,Rebekah Tessitore,9 17th Place,1A,9 17TH PL,1A,,,,review,Unit copied from separate source field; review its type
+244,2025-0243,9,17th Place ,2A,Ryan Harwig,9 17th Place,2A,9 17TH PL,2A,,,,review,Unit copied from separate source field; review its type
+245,2025-0244,12,18th Terrace,,Michael Polak & Holly Lanford,12 18th Terrace,,12 18TH TER,,,,,normalized,
+246,2025-0245,1126,US Highway 80,80,Michael Polak,1126 US Highway 80,80,1126 US HWY 80,80,,,,review,Unit copied from separate source field; review its type
+247,2025-0246,1101,Butler Avenue,,Becric LLC,1101 Butler Avenue,,1101 BUTLER AVE,,,,,normalized,
+248,2025-0247,1217,Bay Street,211B,Carolyn Eskandari,1217 Bay Street,211B,1217 BAY ST,211B,,,,review,Unit copied from separate source field; review its type
+249,2025-0248,1217,Bay Street,212B,Douglas & Mary Hall,1217 Bay Street,212B,1217 BAY ST,212B,,,,review,Unit copied from separate source field; review its type
+250,2025-0249,210,Jones Avenue,,Keith & Christine Jones,210 Jones Avenue,,210 JONES AVE,,,,,normalized,
+251,2025-0250,85,Van Horn,6A,Marvin Fralish,85 Van Horn,6A,85 VAN HORN,6A,,,,review,Unit copied from separate source field; review its type
+252,2025-0251,1217,Bay Street,206B,Terrell Owens,1217 Bay Street,206B,1217 BAY ST,206B,,,,review,Unit copied from separate source field; review its type
+253,2025-0252,1217,Bay Street,104B,Ken & Ann Smith,1217 Bay Street,104B,1217 BAY ST,104B,,,,review,Unit copied from separate source field; review its type
+254,2025-0253,907,Lovell Avenue,,Kieran Taylor,907 Lovell Avenue,,907 LOVELL AVE,,,,,normalized,
+255,2025-0254,85,Van Horn,34A,James Maxwell,85 Van Horn,34A,85 VAN HORN,34A,,,,review,Unit copied from separate source field; review its type
+256,2025-0255,808,2nd Avenue,A,Elizabeth Wolfe,808 2nd Avenue,A,808 2ND AVE,A,,,,review,Unit copied from separate source field; review its type
+257,2025-0256,85,Van Horn,21B,Thomas Hails,85 Van Horn,21B,85 VAN HORN,21B,,,,review,Unit copied from separate source field; review its type
+258,2025-0257,85,Van Horn,35C,Bruce & Betty Huckaby,85 Van Horn,35C,85 VAN HORN,35C,,,,review,Unit copied from separate source field; review its type
+259,2025-0258,85,Van Horn,3B,Mary Bowman,85 Van Horn,3B,85 VAN HORN,3B,,,,review,Unit copied from separate source field; review its type
+260,2025-0259,1,Center Street,3,Kornfield Holdings. LLC,1 Center Street,3,1 CENTER ST,3,,,,review,Unit copied from separate source field; review its type
+261,2025-0260,1217,Bay Street,311A,Donald Mees,1217 Bay Street,311A,1217 BAY ST,311A,,,,review,Unit copied from separate source field; review its type
+262,2025-0261,1217,Bay Street,217B,Douglas & Mary Hall,1217 Bay Street,217B,1217 BAY ST,217B,,,,review,Unit copied from separate source field; review its type
+263,2025-0262,1217,Bay Street,314A,Douglas & Mary Hall,1217 Bay Street,314A,1217 BAY ST,314A,,,,review,Unit copied from separate source field; review its type
+264,2025-0263,85,Van Horn,1C,Douglas & Mary Hall,85 Van Horn,1C,85 VAN HORN,1C,,,,review,Unit copied from separate source field; review its type
+265,2025-0264,1217,Bay Street,324A,Douglas & Mary Hall,1217 Bay Street,324A,1217 BAY ST,324A,,,,review,Unit copied from separate source field; review its type
+266,2025-0265,101,Butler Avenue,E,Joseph & Marion Gonzalez,101 Butler Avenue,E,101 BUTLER AVE,E,,,,review,Unit copied from separate source field; review its type
+267,2025-0266,85,Van Horn,36C,Linda Wright & Dave Lake,85 Van Horn,36C,85 VAN HORN,36C,,,,review,Unit copied from separate source field; review its type
+268,2025-0267,85,Van Horn,8B,Douglas & Mary Hall,85 Van Horn,8B,85 VAN HORN,8B,,,,review,Unit copied from separate source field; review its type
+269,2025-0268,85,Van Horn,35A,Douglas & Mary Hall,85 Van Horn,35A,85 VAN HORN,35A,,,,review,Unit copied from separate source field; review its type
+270,2025-0269,85,Van Horn,2C,Douglas & Mary Hall,85 Van Horn,2C,85 VAN HORN,2C,,,,review,Unit copied from separate source field; review its type
+271,2025-0270,214,Butler Avenue,303,Douglas & Mary Hall,214 Butler Avenue,303,214 BUTLER AVE,303,,,,review,Unit copied from separate source field; review its type
+272,2025-0271,85,Van Horn,23C,Stephen & Josh Gravely,85 Van Horn,23C,85 VAN HORN,23C,,,,review,Unit copied from separate source field; review its type
+273,2025-0272,85,Van Horn,32A,Douglas & Mary Hall,85 Van Horn,32A,85 VAN HORN,32A,,,,review,Unit copied from separate source field; review its type
+274,2025-0273,1217,Bay Street,303A,Thomas Valentino,1217 Bay Street,303A,1217 BAY ST,303A,,,,review,Unit copied from separate source field; review its type
+275,2025-0274,101,Butler Avenue,D,Douglas & Mary Hall,101 Butler Avenue,D,101 BUTLER AVE,D,,,,review,Unit copied from separate source field; review its type
+276,2025-0275,9,Logan Street,,Anthony Abbott,9 Logan Street,,9 LOGAN ST,,,,,normalized,
+277,2025-0276,85,Van Horn,27A,Joseph & Marion Gonzalez,85 Van Horn,27A,85 VAN HORN,27A,,,,review,Unit copied from separate source field; review its type
+278,2025-0277,3,15th Street,204,Jonathon Wiley,3 15th Street,204,3 15TH ST,204,,,,review,Unit copied from separate source field; review its type
+279,2025-0278,3,15th Street,212,Colonial Courts Inc,3 15th Street,212,3 15TH ST,212,,,,review,Unit copied from separate source field; review its type
+280,2025-0279,85,Van Horn,37B,Smartvest LLC,85 Van Horn,37B,85 VAN HORN,37B,,,,review,Unit copied from separate source field; review its type
+281,2025-0280,85,Van Horn,20C,Douglas & Mary Hall,85 Van Horn,20C,85 VAN HORN,20C,,,,review,Unit copied from separate source field; review its type
+282,2025-0281,1003,Laurel Avenue,,Sweet Spot Condominium LLC,1003 Laurel Avenue,,1003 LAUREL AVE,,,,,normalized,
+283,2025-0282,202,Butler Avenue,1,LSDNJ Investment Properties LLC,202 Butler Avenue,1,202 BUTLER AVE,1,,,,review,Unit copied from separate source field; review its type
+284,2025-0283,202,Butler Avenue,2,LSDNJ Investment Properties LLC,202 Butler Avenue,2,202 BUTLER AVE,2,,,,review,Unit copied from separate source field; review its type
+285,2025-0284,202,Butler Avenue,3,LSDNJ Investment Properties LLC,202 Butler Avenue,3,202 BUTLER AVE,3,,,,review,Unit copied from separate source field; review its type
+286,2025-0285,101,1st Street,2,LSDNJ Investment Properties LLC,101 1st Street,2,101 1ST ST,2,,,,review,Unit copied from separate source field; review its type
+287,2025-0286,101,1st Street,3,LSDNJ Investment Properties LLC,101 1st Street,3,101 1ST ST,3,,,,review,Unit copied from separate source field; review its type
+288,2025-0287,1508,2nd Avenue,A,Roy & Carolyn Evans,1508 2nd Avenue,A,1508 2ND AVE,A,,,,review,Unit copied from separate source field; review its type
+289,2025-0288,1508,2nd Avenue,B,Roy & Carolyn Evans,1508 2nd Avenue,B,1508 2ND AVE,B,,,,review,Unit copied from separate source field; review its type
+290,2025-0289,14,Logan Street,B,Sharon & Sridhar Kamma,14 Logan Street,B,14 LOGAN ST,B,,,,review,Unit copied from separate source field; review its type
+291,2025-0290,14,Logan Street,A,Sharon & Sridhar Kamma,14 Logan Street,A,14 LOGAN ST,A,,,,review,Unit copied from separate source field; review its type
+292,2025-0291,3,15th Street,112,"Kearson Investments, LLC",3 15th Street,112,3 15TH ST,112,,,,review,Unit copied from separate source field; review its type
+293,2025-0292,9,TS CHU Terrace,Lower,"Dellaposta Properties, LLC",9 TS CHU Terrace,Lower,9 TS CHU TER,LOWER,,,,review,Unit copied from separate source field; review its type
+294,2025-0293,1010,Laurel Avenue,,"Corridor Properties Of Georgia, LLC",1010 Laurel Avenue,,1010 LAUREL AVE,,,,,normalized,
+295,2025-0294,1217,Bay Street,229A,Calderon & Orozco Sergio & Cinthia,1217 Bay Street,229A,1217 BAY ST,229A,,,,review,Unit copied from separate source field; review its type
+296,2025-0295,26,Atlantic Avenue,103,"Figgy, LLC",26 Atlantic Avenue,103,26 ATLANTIC AVE,103,,,,review,Unit copied from separate source field; review its type
+297,2025-0296,85,Van Horn,24B,Patricio Delarosa,85 Van Horn,24B,85 VAN HORN,24B,,,,review,Unit copied from separate source field; review its type
+298,2025-0297,3,Driftwood Court,,The Entrust Group Inc,3 Driftwood Court,,3 DRIFTWOOD CT,,,,,normalized,
+299,2025-0298,9,TS CHU Terrace,Upper,"Dellaposta Properties, LLC",9 TS CHU Terrace,Upper,9 TS CHU TER,UPPER,,,,review,Unit copied from separate source field; review its type
+300,2025-0299,1404,Solomon Avenue,,Milton Feng Jr. & Lauren Feng,1404 Solomon Avenue,,1404 SOLOMON AVE,,,,,normalized,
+301,2025-0300,85,Van Horn,32B,"Jack The Sparrow, LLC",85 Van Horn,32B,85 VAN HORN,32B,,,,review,Unit copied from separate source field; review its type
+302,2025-0301,9,17th Place ,1B,"Tybee Beach Trees, LLC",9 17th Place,1B,9 17TH PL,1B,,,,review,Unit copied from separate source field; review its type
+303,2025-0302,7,14th Street,C,Steve & Jennifer Ours,7 14th Street,C,7 14TH ST,C,,,,review,Unit copied from separate source field; review its type
+304,2025-0303,404,Butler Avenue,124,"Claddagh Condos, LLC",404 Butler Avenue,124,404 BUTLER AVE,124,,,,review,Unit copied from separate source field; review its type
+305,2025-0304,1609,Strand Avenue,102,Beachside Cloud LLC,1609 Strand Avenue,102,1609 STRAND AVE,102,,,,review,Unit copied from separate source field; review its type
+306,2025-0305,1315,Jones Avenue,,Moby 014 Realty LLC,1315 Jones Avenue,,1315 JONES AVE,,,,,normalized,
+307,2025-0306,1508,5th Avenue,A,"1508 5th Avenue Unit A, LLC",1508 5th Avenue,A,1508 5TH AVE,A,,,,review,Unit copied from separate source field; review its type
+308,2025-0307,1217,Bay Street,303B,Wendy Nelson,1217 Bay Street,303B,1217 BAY ST,303B,,,,review,Unit copied from separate source field; review its type
+309,2025-0308,1812,Chatham Avenue,,Michelle & Lamar Fields,1812 Chatham Avenue,,1812 CHATHAM AVE,,,,,normalized,
+310,2025-0309,8,18th Street,,Christopher & Byron Mclean,8 18th Street,,8 18TH ST,,,,,normalized,
+311,2025-0310,90,Van Horn Street,,Rita's Van Horne LLC,90 Van Horn Street,,90 VAN HORN ST,,,,,normalized,
+312,2025-0311,1709,Inlet Avenue,,Algin Properties LLC,1709 Inlet Avenue,,1709 INLET AVE,,,,,normalized,
+313,2025-0312,16,Teresa Lane,,Marisa Pope,16 Teresa Lane,,16 TERESA LN,,,,,normalized,
+314,2025-0313,16,Ocean View Court,,Charles & Mickey Conaway,16 Ocean View Court,,16 OCEAN VIEW CT,,,,,normalized,
+315,2025-0314,20,Captains View,,Stephen & Julie Zenger,20 Captains View,,20 CAPTAINS VW,,,,,normalized,
+316,2025-0315,1313,Miller Avenue,B,1313 Miller Ave B LLC,1313 Miller Avenue,B,1313 MILLER AVE,B,,,,review,Unit copied from separate source field; review its type
+317,2025-0316,916,Miller Avenue,,Gulfstream Marketing Inc,916 Miller Avenue,,916 MILLER AVE,,,,,normalized,
+318,2025-0317,501,Miller Lane,C,William & Patricia Engel,501 Miller Lane,C,501 MILLER LN,C,,,,review,Unit copied from separate source field; review its type
+319,2025-0318,9,10th Street,,Georgia Confluence Properties LLC,9 10th Street,,9 10TH ST,,,,,normalized,
+320,2025-0319,12,13th Lane,,"Alcova, LLC",12 13th Lane,,12 13TH LN,,,,,normalized,
+321,2025-0320,1210,Bay Street,,"Ariel Assets, LLC",1210 Bay Street,,1210 BAY ST,,,,,normalized,
+322,2025-0321,1306,Bay Street,,Green Rental Management LLC,1306 Bay Street,,1306 BAY ST,,,,,normalized,
+323,2025-0322,1304,2nd Avenue,,Kelly Riedlinger,1304 2nd Avenue,,1304 2ND AVE,,,,,normalized,
+324,2025-0323,12,Sanctuary Place,,B Bop's Beach House LLC,12 Sanctuary Place,,12 SANCTUARY PL,,,,,normalized,
+325,2025-0324,1103,2nd Avenue,,Other Shore LLC,1103 2nd Avenue,,1103 2ND AVE,,,,,normalized,
+326,2025-0325,8,8th Terrace,,"Hoopman & Co. Savannah, LLC",8 8th Terrace,,8 8TH TER,,,,,normalized,
+327,2025-0326,204,Jones Avenue,,Mock Joel E Mock Dondi I,204 Jones Avenue,,204 JONES AVE,,,,,normalized,
+328,2025-0327,1511,Jones Avenue,,"Lorelei, LLC",1511 Jones Avenue,,1511 JONES AVE,,,,,normalized,
+329,2025-0328,1429,Estill Avenue,A,William & Deidre Thomas,1429 Estill Avenue,A,1429 ESTILL AVE,A,,,,review,Unit copied from separate source field; review its type
+330,2025-0329,1011,Lovell Avenue,,Eileen Ball,1011 Lovell Avenue,,1011 LOVELL AVE,,,,,normalized,
+331,2025-0330,107,Gen George Marshall Blvd,,Mid City Tybee LLC,107 Gen George Marshall Blvd,,107 GEN GEORGE MARSHALL BLVD,,,,,normalized,
+332,2025-0331,1403,5th Avenue,,Twin 029 Realty LLC,1403 5th Avenue,,1403 5TH AVE,,,,,normalized,
+333,2025-0332,1801,Chatham Avenue,B,Walter & Summer Freeman,1801 Chatham Avenue,B,1801 CHATHAM AVE,B,,,,review,Unit copied from separate source field; review its type
+334,2025-0333,1801,Chatham Avenue,C,Walter & Summer Freeman,1801 Chatham Avenue,C,1801 CHATHAM AVE,C,,,,review,Unit copied from separate source field; review its type
+335,2025-0334,7,Ocean View Court,301,Robert & Nancy Fountain Etal,7 Ocean View Court,301,7 OCEAN VIEW CT,301,,,,review,Unit copied from separate source field; review its type
+336,2025-0335,20,Ocean View Court,,"Roos Holdings, LLC",20 Ocean View Court,,20 OCEAN VIEW CT,,,,,normalized,
+337,2025-0336,2,13th Place,,John Benton Jr & Joann Benton,2 13th Place,,2 13TH PL,,,,,normalized,
+338,2025-0337,209,Miller Avenue,B,Joseph Spinelli Jr. & Katharine Cichonski,209 Miller Avenue,B,209 MILLER AVE,B,,,,review,Unit copied from separate source field; review its type
+339,2025-0338,1309,Miller Avenue,,Jason & Valerie Brown,1309 Miller Avenue,,1309 MILLER AVE,,,,,normalized,
+340,2025-0339,1510,Miller Avenue,,"My Blue Haven, LLC & 1510 Miller Ave., LLC",1510 Miller Avenue,,1510 MILLER AVE,,,,,normalized,
+341,2025-0340,1205,Lovell Avenue,,1205 Lovell LLC,1205 Lovell Avenue,,1205 LOVELL AVE,,,,,normalized,
+342,2025-0341,4,7th Street,B,"Seaside On 7th, LLC",4 7th Street,B,4 7TH ST,B,,,,review,Unit copied from separate source field; review its type
+343,2025-0342,1807,Butler Avenue,A,TB1807 LLC,1807 Butler Avenue,A,1807 BUTLER AVE,A,,,,review,Unit copied from separate source field; review its type
+344,2025-0343,1807,Butler Avenue,B,TB1807 LLC,1807 Butler Avenue,B,1807 BUTLER AVE,B,,,,review,Unit copied from separate source field; review its type
+345,2025-0344,3,Teresa Lane,,"Spiaggia Tybee, LLC",3 Teresa Lane,,3 TERESA LN,,,,,normalized,
+346,2025-0345,6,13th Place,,Allison Isaacs & Tristan Al-Haddad,6 13th Place,,6 13TH PL,,,,,normalized,
+347,2025-0346,9,17th Place ,4B,BJB Real Estate Rentals LLC,9 17th Place,4B,9 17TH PL,4B,,,,review,Unit copied from separate source field; review its type
+348,2025-0347,9,17th Place ,4A,David & Nicole Greenfield,9 17th Place,4A,9 17TH PL,4A,,,,review,Unit copied from separate source field; review its type
+349,2025-0348,9,17th Place ,6B,Jon & Sonya Pancione,9 17th Place,6B,9 17TH PL,6B,,,,review,Unit copied from separate source field; review its type
+350,2025-0349,85,Van Horn,25B,Tracey & Kelley Britt,85 Van Horn,25B,85 VAN HORN,25B,,,,review,Unit copied from separate source field; review its type
+351,2025-0350,8,Silver Avenue,8,Luke & Diana Grahame,8 Silver Avenue,8,8 SILVER AVE,8,,,,review,Unit copied from separate source field; review its type
+352,2025-0351,85,Van Horn,26B,Jared Mock,85 Van Horn,26B,85 VAN HORN,26B,,,,review,Unit copied from separate source field; review its type
+353,2025-0352,404,Butler Avenue,123,"123 Tybee, LLC",404 Butler Avenue,123,404 BUTLER AVE,123,,,,review,Unit copied from separate source field; review its type
+354,2025-0353,1217,Bay Street,210B,Natalie Sealover & Bridgette Bennett,1217 Bay Street,210B,1217 BAY ST,210B,,,,review,Unit copied from separate source field; review its type
+355,2025-0354,1217,Bay Street,317A,William & Laura Smith,1217 Bay Street,317A,1217 BAY ST,317A,,,,review,Unit copied from separate source field; review its type
+356,2025-0355,1217,Bay Street,111B,Deborah Moylan Revocable Trust,1217 Bay Street,111B,1217 BAY ST,111B,,,,review,Unit copied from separate source field; review its type
+357,2025-0356,10,Lighthouse Lane,B,"Green Skyhawk, LLC",10 Lighthouse Lane,B,10 LIGHTHOUSE LN,B,,,,review,Unit copied from separate source field; review its type
+358,2025-0357,214,Butler Avenue,204,"Georgia Rentals, LLC",214 Butler Avenue,204,214 BUTLER AVE,204,,,,review,Unit copied from separate source field; review its type
+359,2025-0358,300,2nd Avenue,,Woodlock Colin James & Alger Stephanie Rachel,300 2nd Avenue,,300 2ND AVE,,,,,normalized,
+360,2025-0359,302,2nd Avenue,A,Woodlock Colin James & Alger Stephanie Rachel,302 2nd Avenue,A,302 2ND AVE,A,,,,review,Unit copied from separate source field; review its type
+361,2025-0360,300,2nd Avenue,B,Woodlock Colin James & Alger Stephanie Rachel,300 2nd Avenue,B,300 2ND AVE,B,,,,review,Unit copied from separate source field; review its type
+362,2025-0361,302,2nd Avenue,4,Woodlock Colin James & Alger Stephanie Rachel,302 2nd Avenue,4,302 2ND AVE,4,,,,review,Unit copied from separate source field; review its type
+363,2025-0362,10,14th Street,2,"Southern Belle Rentals, LLC",10 14th Street,2,10 14TH ST,2,,,,review,Unit copied from separate source field; review its type
+364,2025-0363,1006,US Highway 80,2,"Southern Belle Rentals, LLC",1006 US Highway 80,2,1006 US HWY 80,2,,,,review,Unit copied from separate source field; review its type
+365,2025-0364,1217,Bay Street,331A,Hutson Jon Frances Hamlet-Hutson Jillian Linington,1217 Bay Street,331A,1217 BAY ST,331A,,,,review,Unit copied from separate source field; review its type
+366,2025-0365,404,Butler Avenue,613,B3 Rental Properties LLC,404 Butler Avenue,613,404 BUTLER AVE,613,,,,review,Unit copied from separate source field; review its type
+367,2025-0366,8,Silver Avenue,9,Ledoux Kenneth,8 Silver Avenue,9,8 SILVER AVE,9,,,,review,Unit copied from separate source field; review its type
+368,2025-0367,3,15th Street,113,The Kathy Sharpe Family Living Trust,3 15th Street,113,3 15TH ST,113,,,,review,Unit copied from separate source field; review its type
+369,2025-0368,2,17th Street,8,J Clayton As Trustee Of The Number 8 Trust,2 17th Street,8,2 17TH ST,8,,,,review,Unit copied from separate source field; review its type
+370,2025-0369,8,17th Place ,,Equity Holdings LLC,8 17th Place,,8 17TH PL,,,,,normalized,
+371,2025-0370,1801,Chatham Avenue,A,Walter & Summer Freeman,1801 Chatham Avenue,A,1801 CHATHAM AVE,A,,,,review,Unit copied from separate source field; review its type
+372,2025-0371,10,13th Place,,"BNCA, LLC",10 13th Place,,10 13TH PL,,,,,normalized,
+373,2025-0372,12,17th Place ,B,Lisa Butler,12 17th Place,B,12 17TH PL,B,,,,review,Unit copied from separate source field; review its type
+374,2025-0373,9,17th Place ,3B,Jerry Cain,9 17th Place,3B,9 17TH PL,3B,,,,review,Unit copied from separate source field; review its type
+375,2025-0374,607,Lovell Avenue,A,John & Patricia Mauro,607 Lovell Avenue,A,607 LOVELL AVE,A,,,,review,Unit copied from separate source field; review its type
+376,2025-0375,607,Lovell Avenue,B,John & Patricia Mauro,607 Lovell Avenue,B,607 LOVELL AVE,B,,,,review,Unit copied from separate source field; review its type
+377,2025-0376,1402,6th Avenue,,Walter Freeman,1402 6th Avenue,,1402 6TH AVE,,,,,normalized,
+378,2025-0377,1515,Miller Avenue,,Mcateer Kevin Shane & Susan Stovall As Truste,1515 Miller Avenue,,1515 MILLER AVE,,,,,normalized,
+379,2025-0378,1511,Chatham Avenue,A,Mint Julep House LLC,1511 Chatham Avenue,A,1511 CHATHAM AVE,A,,,,review,Unit copied from separate source field; review its type
+380,2025-0379,1511,Chatham Avenue,B,Mint Julep House LLC,1511 Chatham Avenue,B,1511 CHATHAM AVE,B,,,,review,Unit copied from separate source field; review its type
+381,2025-0380,1304,Lovell Avenue,,Todd & Susan Hutto,1304 Lovell Avenue,,1304 LOVELL AVE,,,,,normalized,
+382,2025-0381,10,2nd Avenue,,Hynes Maleki Johanna M As TRSTE,10 2nd Avenue,,10 2ND AVE,,,,,normalized,
+383,2025-0382,10,14th Street,4,"Southern Belle Rentals, LLC",10 14th Street,4,10 14TH ST,4,,,,review,Unit copied from separate source field; review its type
+384,2025-0383,26,Atlantic Avenue,205,"LKHM Partners, LLC",26 Atlantic Avenue,205,26 ATLANTIC AVE,205,,,,review,Unit copied from separate source field; review its type
+385,2025-0384,1217,Bay Street,217A,"James M. Poole, Jr & Betty D. Poole Trust",1217 Bay Street,217A,1217 BAY ST,217A,,,,review,Unit copied from separate source field; review its type
+386,2025-0385,1217,Bay Street,208B,Rex & Jennifer Hagemeyer,1217 Bay Street,208B,1217 BAY ST,208B,,,,review,Unit copied from separate source field; review its type
+387,2025-0386,10,14th Street,3,"Southern Belle Rentals, LLC",10 14th Street,3,10 14TH ST,3,,,,review,Unit copied from separate source field; review its type
+388,2025-0387,10,14th Street,5,"Southern Belle Rentals, LLC",10 14th Street,5,10 14TH ST,5,,,,review,Unit copied from separate source field; review its type
+389,2025-0388,10,14th Street,1,"Southern Belle Rentals, LLC",10 14th Street,1,10 14TH ST,1,,,,review,Unit copied from separate source field; review its type
+390,2025-0389,26,Atlantic Avenue,202,Wakefield & Francek Bradley J & Meredith,26 Atlantic Avenue,202,26 ATLANTIC AVE,202,,,,review,Unit copied from separate source field; review its type
+391,2025-0390,2,17th Street,A,Joan Gnall,2 17th Street,A,2 17TH ST,A,,,,review,Unit copied from separate source field; review its type
+392,2025-0391,1503,Jones Avenue,,Bob & Janice Shelnutt,1503 Jones Avenue,,1503 JONES AVE,,,,,normalized,
+393,2025-0392,1415,Butler Avenue,10,Tracy Arsenault,1415 Butler Avenue,10,1415 BUTLER AVE,10,,,,review,Unit copied from separate source field; review its type
+394,2025-0393,1217,Bay Street,232A,Mercedes Tibett,1217 Bay Street,232A,1217 BAY ST,232A,,,,review,Unit copied from separate source field; review its type
+395,2025-0394,1405,Jones Avenue,A,Peter & Laurie Gulbronson,1405 Jones Avenue,A,1405 JONES AVE,A,,,,review,Unit copied from separate source field; review its type
+396,2025-0395,1102,Lovell Avenue,,Cynthia & Kyle Hockman,1102 Lovell Avenue,,1102 LOVELL AVE,,,,,normalized,
+397,2025-0396,1508,Butler Avenue,215,Wingo Gresham Krasle Properties LLC,1508 Butler Avenue,215,1508 BUTLER AVE,215,,,,review,Unit copied from separate source field; review its type
+398,2025-0397,10,TS CHU Terrace,202,DTM Enterprises LLC,10 TS CHU Terrace,202,10 TS CHU TER,202,,,,review,Unit copied from separate source field; review its type
+399,2025-0398,3,17th Street,7,DTM Enterprises LLC,3 17th Street,7,3 17TH ST,7,,,,review,Unit copied from separate source field; review its type
+400,2025-0399,1602,2nd Avenue,,"Tybee DTM, LLC",1602 2nd Avenue,,1602 2ND AVE,,,,,normalized,
+401,2025-0400,1604,2nd Avenue,,DTM Enterprises LLC,1604 2nd Avenue,,1604 2ND AVE,,,,,normalized,
+402,2025-0401,1411,2nd Avenue,1,DTM Enterprises LLC,1411 2nd Avenue,1,1411 2ND AVE,1,,,,review,Unit copied from separate source field; review its type
+403,2025-0402,1411,2nd Avenue,2,DTM Enterprises LLC,1411 2nd Avenue,2,1411 2ND AVE,2,,,,review,Unit copied from separate source field; review its type
+404,2025-0403,1411,2nd Avenue,3,DTM Enterprises LLC,1411 2nd Avenue,3,1411 2ND AVE,3,,,,review,Unit copied from separate source field; review its type
+405,2025-0404,1411,2nd Avenue,4,DTM Enterprises LLC,1411 2nd Avenue,4,1411 2ND AVE,4,,,,review,Unit copied from separate source field; review its type
+406,2025-0405,1411,2nd Avenue,5,DTM Enterprises LLC,1411 2nd Avenue,5,1411 2ND AVE,5,,,,review,Unit copied from separate source field; review its type
+407,2025-0406,1411,2nd Avenue,6,DTM Enterprises LLC,1411 2nd Avenue,6,1411 2ND AVE,6,,,,review,Unit copied from separate source field; review its type
+408,2025-0407,1411,2nd Avenue,7,DTM Enterprises LLC,1411 2nd Avenue,7,1411 2ND AVE,7,,,,review,Unit copied from separate source field; review its type
+409,2025-0408,107,2nd Avenue,,"RH Investment Properties, LLC",107 2nd Avenue,,107 2ND AVE,,,,,normalized,
+410,2025-0409,1615,Chatham Avenue,,Stephen & Dusti Carroll,1615 Chatham Avenue,,1615 CHATHAM AVE,,,,,normalized,
+411,2025-0410,1605,Chatham Avenue,E,Christopher & Sarah Koncul,1605 Chatham Avenue,E,1605 CHATHAM AVE,E,,,,review,Unit copied from separate source field; review its type
+412,2025-0411,708,Butler Avenue,,"CFK Properties, LLC",708 Butler Avenue,,708 BUTLER AVE,,,,,normalized,
+413,2025-0412,1229,US Highway 80,A,Christopher Koncul/Tybee Investment Properties,1229 US Highway 80,A,1229 US HWY 80,A,,,,review,Unit copied from separate source field; review its type
+414,2025-0413,3,15th Street,309,Bradley Catron,3 15th Street,309,3 15TH ST,309,,,,review,Unit copied from separate source field; review its type
+415,2025-0414,1403,Miller Avenue,B,Pamela & Patrick Lovato,1403 Miller Avenue,B,1403 MILLER AVE,B,,,,review,Unit copied from separate source field; review its type
+416,2025-0415,14,Meddin Lane,,Matthew Schreiber & Nicholas Appice,14 Meddin Lane,,14 MEDDIN LN,,,,,normalized,
+417,2025-0416,1210,Lovell Avenue,,Cara & Christopher Cole,1210 Lovell Avenue,,1210 LOVELL AVE,,,,,normalized,
+418,2025-0417,5,10th Street,,Edgar Niebla,5 10th Street,,5 10TH ST,,,,,normalized,
+419,2025-0418,1318,Bay Street,,Terri Doyle As Trustee,1318 Bay Street,,1318 BAY ST,,,,,normalized,
+420,2025-0419,509,Jones Avenue,,William & Regina Bryan,509 Jones Avenue,,509 JONES AVE,,,,,normalized,
+421,2025-0420,5,Silver Avenue,,Jennifer Orr,5 Silver Avenue,,5 SILVER AVE,,,,,normalized,
+422,2025-0421,404,Butler Avenue,127,Carolyn Green,404 Butler Avenue,127,404 BUTLER AVE,127,,,,review,Unit copied from separate source field; review its type
+423,2025-0422,1217,Bay Street,102A,Harry & Bianca Drummond,1217 Bay Street,102A,1217 BAY ST,102A,,,,review,Unit copied from separate source field; review its type
+424,2025-0423,2,17th Street,F,Deborah Padilla,2 17th Street,F,2 17TH ST,F,,,,review,Unit copied from separate source field; review its type
+425,2025-0424,6,15th Street,A,Deborah Padilla,6 15th Street,A,6 15TH ST,A,,,,review,Unit copied from separate source field; review its type
+426,2025-0425,214,Butler Avenue,104,Deborah Padilla,214 Butler Avenue,104,214 BUTLER AVE,104,,,,review,Unit copied from separate source field; review its type
+427,2025-0426,703,US Highway 80,C,Deborah Padilla,703 US Highway 80,C,703 US HWY 80,C,,,,review,Unit copied from separate source field; review its type
+428,2025-0427,404,Butler Avenue,625,Marilyn Woods,404 Butler Avenue,625,404 BUTLER AVE,625,,,,review,Unit copied from separate source field; review its type
+429,2025-0428,409,Jones Avenue,B,"Silverhill Group, LLC",409 Jones Avenue,B,409 JONES AVE,B,,,,review,Unit copied from separate source field; review its type
+430,2025-0429,1409,2nd Avenue,,1409 2nd Ave LLC,1409 2nd Avenue,,1409 2ND AVE,,,,,normalized,
+431,2025-0430,1502,6th Avenue,,Malinda & Frederick Urvant,1502 6th Avenue,,1502 6TH AVE,,,,,normalized,
+432,2025-0431,1075,Bay Street,,Judith Beaman,1075 Bay Street,,1075 BAY ST,,,,,normalized,
+433,2025-0432,7,10th Street,B,"Seven Tenth Street Tybee, LLC",7 10th Street,B,7 10TH ST,B,,,,review,Unit copied from separate source field; review its type
+434,2025-0433,404,Butler Avenue,222,Las Partners LLC,404 Butler Avenue,222,404 BUTLER AVE,222,,,,review,Unit copied from separate source field; review its type
+435,2025-0434,404,Butler Avenue,232,Clayton Louden,404 Butler Avenue,232,404 BUTLER AVE,232,,,,review,Unit copied from separate source field; review its type
+436,2025-0435,404,Butler Avenue,313,Lynda English,404 Butler Avenue,313,404 BUTLER AVE,313,,,,review,Unit copied from separate source field; review its type
+437,2025-0436,3,3rd Street,517,David Moore,3 3rd Street,517,3 3RD ST,517,,,,review,Unit copied from separate source field; review its type
+438,2025-0437,404,Butler Avenue,621,Tracey's Sweet Caroline LLC,404 Butler Avenue,621,404 BUTLER AVE,621,,,,review,Unit copied from separate source field; review its type
+439,2025-0438,404,Butler Avenue,611,Patrick Brown,404 Butler Avenue,611,404 BUTLER AVE,611,,,,review,Unit copied from separate source field; review its type
+440,2025-0439,404,Butler Avenue,624,Sid & Pat Smith,404 Butler Avenue,624,404 BUTLER AVE,624,,,,review,Unit copied from separate source field; review its type
+441,2025-0440,404,Butler Avenue,111,Corby Stickelman,404 Butler Avenue,111,404 BUTLER AVE,111,,,,review,Unit copied from separate source field; review its type
+442,2025-0441,404,Butler Avenue,114,Ravichandran Ramaswamy,404 Butler Avenue,114,404 BUTLER AVE,114,,,,review,Unit copied from separate source field; review its type
+443,2025-0442,404,Butler Avenue,116,"Vacation Investments, LLC",404 Butler Avenue,116,404 BUTLER AVE,116,,,,review,Unit copied from separate source field; review its type
+444,2025-0443,404,Butler Avenue,117,"FRCWTC, LLC",404 Butler Avenue,117,404 BUTLER AVE,117,,,,review,Unit copied from separate source field; review its type
+445,2025-0444,404,Butler Avenue,135,Greg Muir,404 Butler Avenue,135,404 BUTLER AVE,135,,,,review,Unit copied from separate source field; review its type
+446,2025-0445,404,Butler Avenue,411,Connie Veal,404 Butler Avenue,411,404 BUTLER AVE,411,,,,review,Unit copied from separate source field; review its type
+447,2025-0446,404,Butler Avenue,412,James Waters,404 Butler Avenue,412,404 BUTLER AVE,412,,,,review,Unit copied from separate source field; review its type
+448,2025-0447,404,Butler Avenue,422,Gary Abel,404 Butler Avenue,422,404 BUTLER AVE,422,,,,review,Unit copied from separate source field; review its type
+449,2025-0448,404,Butler Avenue,423,"Cardinal Max, LLC",404 Butler Avenue,423,404 BUTLER AVE,423,,,,review,Unit copied from separate source field; review its type
+450,2025-0449,404,Butler Avenue,434,"LJ & D, LLC",404 Butler Avenue,434,404 BUTLER AVE,434,,,,review,Unit copied from separate source field; review its type
+451,2025-0450,404,Butler Avenue,443,Sammy Campbell,404 Butler Avenue,443,404 BUTLER AVE,443,,,,review,Unit copied from separate source field; review its type
+452,2025-0451,11,Fleetwood Court,,Cynthia Hudgins,11 Fleetwood Court,,11 FLEETWOOD CT,,,,,normalized,
+453,2025-0452,11,5th Avenue,,Trina Brown,11 5th Avenue,,11 5TH AVE,,,,,normalized,
+454,2025-0453,8,Silver Avenue,3,Jordan Jr David & M Jordan Elizabeth H,8 Silver Avenue,3,8 SILVER AVE,3,,,,review,Unit copied from separate source field; review its type
+455,2025-0454,112,Miller Avenue,A,"Skeeter Property Investment, LLC",112 Miller Avenue,A,112 MILLER AVE,A,,,,review,Unit copied from separate source field; review its type
+456,2025-0455,112,Miller Avenue,B,"Skeeter Property Investment, LLC",112 Miller Avenue,B,112 MILLER AVE,B,,,,review,Unit copied from separate source field; review its type
+457,2025-0456,8,Silver Avenue,5,Murphy Denmark Belinda Denmark Lawrence,8 Silver Avenue,5,8 SILVER AVE,5,,,,review,Unit copied from separate source field; review its type
+458,2025-0457,404,Butler Avenue,702,Kenneth Rule & Barnard Portman,404 Butler Avenue,702,404 BUTLER AVE,702,,,,review,Unit copied from separate source field; review its type
+459,2025-0458,1801,Strand Avenue,A,Selina Solitario,1801 Strand Avenue,A,1801 STRAND AVE,A,,,,review,Unit copied from separate source field; review its type
+460,2025-0459,111,Lewis Avenue,,William Navon,111 Lewis Avenue,,111 LEWIS AVE,,,,,normalized,
+461,2025-0460,1217,Bay Street,325A,Lakhan Khushalani,1217 Bay Street,325A,1217 BAY ST,325A,,,,review,Unit copied from separate source field; review its type
+462,2025-0461,3,3rd Street,533,Melissa & John Earley,3 3rd Street,533,3 3RD ST,533,,,,review,Unit copied from separate source field; review its type
+463,2025-0462,404,Butler Avenue,636,Michael Ridgway,404 Butler Avenue,636,404 BUTLER AVE,636,,,,review,Unit copied from separate source field; review its type
+464,2025-0463,30,Naylor Avenue,B,Robert Bailey & Kristen Bailey,30 Naylor Avenue,B,30 NAYLOR AVE,B,,,,review,Unit copied from separate source field; review its type
+465,2025-0464,18,Silver Avenue,9,Robert Crowe,18 Silver Avenue,9,18 SILVER AVE,9,,,,review,Unit copied from separate source field; review its type
+466,2025-0465,17,15th Street,,Alicja Patel,17 15th Street,,17 15TH ST,,,,,normalized,
+467,2025-0466,1312,Jones Avenue,A,Karen Sporer,1312 Jones Avenue,A,1312 JONES AVE,A,,,,review,Unit copied from separate source field; review its type
+468,2025-0467,1312,Jones Avenue,B,Karen Sporer,1312 Jones Avenue,B,1312 JONES AVE,B,,,,review,Unit copied from separate source field; review its type
+469,2025-0468,1401,2nd Avenue,,Carolee Shackelford,1401 2nd Avenue,,1401 2ND AVE,,,,,normalized,
+470,2025-0469,5,Hodges Street,,Chad & Alana Feuerhahn,5 Hodges Street,,5 HODGES ST,,,,,normalized,
+471,2025-0470,404,Butler Avenue,131,Klaudiusz Jankowski,404 Butler Avenue,131,404 BUTLER AVE,131,,,,review,Unit copied from separate source field; review its type
+472,2025-0471,404,Butler Avenue,133,Klaudiusz Jankowski,404 Butler Avenue,133,404 BUTLER AVE,133,,,,review,Unit copied from separate source field; review its type
+473,2025-0472,404,Butler Avenue,414,Rhonda Boyd,404 Butler Avenue,414,404 BUTLER AVE,414,,,,review,Unit copied from separate source field; review its type
+474,2025-0473,3,3rd Street,532,Rhonda Boyd,3 3rd Street,532,3 3RD ST,532,,,,review,Unit copied from separate source field; review its type
+475,2025-0474,85,Van Horn,34B,Scott & Erica Turner,85 Van Horn,34B,85 VAN HORN,34B,,,,review,Unit copied from separate source field; review its type
+476,2025-0475,1207,5th Avenue,,Joseph Moran & Holly Halls,1207 5th Avenue,,1207 5TH AVE,,,,,normalized,
+477,2025-0476,9,17th Place ,7B,Benjamin Griffith,9 17th Place,7B,9 17TH PL,7B,,,,review,Unit copied from separate source field; review its type
+478,2025-0477,7,Wilson Avenue,,Sarah Schumm,7 Wilson Avenue,,7 WILSON AVE,,,,,normalized,
+479,2025-0478,1217,Bay Street,118A,Kellie Jabalee,1217 Bay Street,118A,1217 BAY ST,118A,,,,review,Unit copied from separate source field; review its type
+480,2025-0479,1113,Lovell Avenue,,April Parker,1113 Lovell Avenue,,1113 LOVELL AVE,,,,,normalized,
+481,2025-0480,104,Butler Avenue,B,Brenda Koncul,104 Butler Avenue,B,104 BUTLER AVE,B,,,,review,Unit copied from separate source field; review its type
+482,2025-0481,1217,Bay Street,113A,Roshan Khushalani,1217 Bay Street,113A,1217 BAY ST,113A,,,,review,Unit copied from separate source field; review its type
+483,2025-0482,8,Rosewood Avenue,,The Elizabeth Bundy Bacon Rev,8 Rosewood Avenue,,8 ROSEWOOD AVE,,,,,normalized,
+484,2025-0483,1217,Bay Street,103B,Roshan Khushalani,1217 Bay Street,103B,1217 BAY ST,103B,,,,review,Unit copied from separate source field; review its type
+485,2025-0484,1217,Bay Street,112B,"KCPG Holdings, LLC",1217 Bay Street,112B,1217 BAY ST,112B,,,,review,Unit copied from separate source field; review its type
+486,2025-0485,1217,Bay Street,109C,Savannah Beach Condo LLC,1217 Bay Street,109C,1217 BAY ST,109C,,,,review,Unit copied from separate source field; review its type
+487,2025-0486,9,17th Place ,7A,Rhonda Netherton,9 17th Place,7A,9 17TH PL,7A,,,,review,Unit copied from separate source field; review its type
+488,2025-0487,1217,Bay Street,201B,Susan & Robert Cox,1217 Bay Street,201B,1217 BAY ST,201B,,,,review,Unit copied from separate source field; review its type
+489,2025-0488,8,17th Street,,Betsy Fischer,8 17th Street,,8 17TH ST,,,,,normalized,
+490,2025-0489,1217,Bay Street,115B,Debra Adkins,1217 Bay Street,115B,1217 BAY ST,115B,,,,review,Unit copied from separate source field; review its type
+491,2025-0490,1217,Bay Street,310B,Roger Adkins,1217 Bay Street,310B,1217 BAY ST,310B,,,,review,Unit copied from separate source field; review its type
+492,2025-0491,404,Butler Avenue,445,Lorrie Snodgrass & Janelle Schmidt,404 Butler Avenue,445,404 BUTLER AVE,445,,,,review,Unit copied from separate source field; review its type
+493,2025-0492,404,Butler Avenue,431,John Wilkerson Jr.,404 Butler Avenue,431,404 BUTLER AVE,431,,,,review,Unit copied from separate source field; review its type
+494,2025-0493,404,Butler Avenue,223,Thomas Scofield,404 Butler Avenue,223,404 BUTLER AVE,223,,,,review,Unit copied from separate source field; review its type
+495,2025-0494,14,11th Street ,,Cynthia Dewick & David Gerber,14 11th Street,,14 11TH ST,,,,,normalized,
+496,2025-0495,1102,Butler Avenue,,Tracy Eckard & Debra Gibson,1102 Butler Avenue,,1102 BUTLER AVE,,,,,normalized,
+497,2025-0496,1227,US Highway 80,B,Shelley & Kevin Thompson,1227 US Highway 80,B,1227 US HWY 80,B,,,,review,Unit copied from separate source field; review its type
+498,2025-0497,9,6th Street,B,Somboune Soukhamneut,9 6th Street,B,9 6TH ST,B,,,,review,Unit copied from separate source field; review its type
+499,2025-0498,1217,Bay Street,106C,Sheorline Rentals LLC,1217 Bay Street,106C,1217 BAY ST,106C,,,,review,Unit copied from separate source field; review its type
+500,2025-0499,1217,Bay Street,117A,"LLC, Coastal Groovers",1217 Bay Street,117A,1217 BAY ST,117A,,,,review,Unit copied from separate source field; review its type
+501,2025-0500,116,2nd Avenue,,Susan Newman,116 2nd Avenue,,116 2ND AVE,,,,,normalized,
+502,2025-0501,11,Cedarwood Drive,A,Evelyn Kelly,11 Cedarwood Drive,A,11 CEDARWOOD DR,A,,,,review,Unit copied from separate source field; review its type
+503,2025-0502,1106,Laurel Avenue,,Valentin Latorre,1106 Laurel Avenue,,1106 LAUREL AVE,,,,,normalized,
+504,2025-0503,1217,Bay Street,218A,Toby Myers,1217 Bay Street,218A,1217 BAY ST,218A,,,,review,Unit copied from separate source field; review its type
+505,2025-0504,1415,Butler Avenue,9,Thomas Stolz,1415 Butler Avenue,9,1415 BUTLER AVE,9,,,,review,Unit copied from separate source field; review its type
+506,2025-0505,1217,Bay Street,105C,Margaret Lundquist,1217 Bay Street,105C,1217 BAY ST,105C,,,,review,Unit copied from separate source field; review its type
+507,2025-0506,404,Butler Avenue,635,James Lopes,404 Butler Avenue,635,404 BUTLER AVE,635,,,,review,Unit copied from separate source field; review its type
+508,2025-0507,85,Van Horn,15A,Diane Monroe,85 Van Horn,15A,85 VAN HORN,15A,,,,review,Unit copied from separate source field; review its type
+509,2025-0508,85,Van Horn,20A,Tracey Axnick,85 Van Horn,20A,85 VAN HORN,20A,,,,review,Unit copied from separate source field; review its type
+510,2025-0509,1217,Bay Street,126A,"Rand Condo, LLC",1217 Bay Street,126A,1217 BAY ST,126A,,,,review,Unit copied from separate source field; review its type
+511,2025-0510,404,Butler Avenue,626,Marile Astary,404 Butler Avenue,626,404 BUTLER AVE,626,,,,review,Unit copied from separate source field; review its type
+512,2025-0511,1217,Bay Street,107C,Sheorline Rentals LLC,1217 Bay Street,107C,1217 BAY ST,107C,,,,review,Unit copied from separate source field; review its type
+513,2025-0512,3,15th Street,106,Nick & James Ferrone,3 15th Street,106,3 15TH ST,106,,,,review,Unit copied from separate source field; review its type
+514,2025-0513,3,15th Street,206,Timothy & Lauren Mescon,3 15th Street,206,3 15TH ST,206,,,,review,Unit copied from separate source field; review its type
+515,2025-0514,1217,Bay Street,304B,"Southern Partners, LLC",1217 Bay Street,304B,1217 BAY ST,304B,,,,review,Unit copied from separate source field; review its type
+516,2025-0515,3,15th Street,303,Carrie Stillwagon,3 15th Street,303,3 15TH ST,303,,,,review,Unit copied from separate source field; review its type
+517,2025-0516,12,Village Place ,A,"EOS Nova, LLC",12 Village Place,A,12 VILLAGE PL,A,,,,review,Unit copied from separate source field; review its type
+518,2025-0517,1609,Strand Avenue,106,"Sandpiper 106, LLC",1609 Strand Avenue,106,1609 STRAND AVE,106,,,,review,Unit copied from separate source field; review its type
+519,2025-0518,404,Butler Avenue,433,Kent & JacquelinePetty,404 Butler Avenue,433,404 BUTLER AVE,433,,,,review,Unit copied from separate source field; review its type
+520,2025-0519,404,Butler Avenue,312,Kent & JacquelinePetty,404 Butler Avenue,312,404 BUTLER AVE,312,,,,review,Unit copied from separate source field; review its type
+521,2025-0520,203,11th Street ,,Julianne Gee,203 11th Street,,203 11TH ST,,,,,normalized,
+522,2025-0521,3,15th Street,104,Stephen Banks/Farm Hill LLC,3 15th Street,104,3 15TH ST,104,,,,review,Unit copied from separate source field; review its type
+523,2025-0522,4,Dogwood Avenue,,Stone Hill Industries,4 Dogwood Avenue,,4 DOGWOOD AVE,,,,,normalized,
+524,2025-0523,15,17th Place ,1,"17 Tybee Retreat, LLC",15 17th Place,1,15 17TH PL,1,,,,review,Unit copied from separate source field; review its type
+525,2025-0524,15,17th Place ,2,"17 Tybee Retreat, LLC",15 17th Place,2,15 17TH PL,2,,,,review,Unit copied from separate source field; review its type
+526,2025-0525,15,17th Place ,3,"17 Tybee Retreat, LLC",15 17th Place,3,15 17TH PL,3,,,,review,Unit copied from separate source field; review its type
+527,2025-0526,15,17th Place ,4,"17 Tybee Retreat, LLC",15 17th Place,4,15 17TH PL,4,,,,review,Unit copied from separate source field; review its type
+528,2025-0527,1003,Lovell Avenue,A,Lauren Davis,1003 Lovell Avenue,A,1003 LOVELL AVE,A,,,,review,Unit copied from separate source field; review its type
+529,2025-0528,108,Butler Avenue,A,Lauren Davis,108 Butler Avenue,A,108 BUTLER AVE,A,,,,review,Unit copied from separate source field; review its type
+530,2025-0529,1217,Bay Street,116B,Robert & Karen Rice,1217 Bay Street,116B,1217 BAY ST,116B,,,,review,Unit copied from separate source field; review its type
+531,2025-0530,1217,Bay Street,320B,James & Debra Carlisle,1217 Bay Street,320B,1217 BAY ST,320B,,,,review,Unit copied from separate source field; review its type
+532,2025-0531,1217,Bay Street,204A,Jonathan & Robbin Sloan,1217 Bay Street,204A,1217 BAY ST,204A,,,,review,Unit copied from separate source field; review its type
+533,2025-0532,1217,Bay Street,112A,Jennifer Crumbley-Dodson,1217 Bay Street,112A,1217 BAY ST,112A,,,,review,Unit copied from separate source field; review its type
+534,2025-0533,1217,Bay Street,123A,Timothy Ramaker,1217 Bay Street,123A,1217 BAY ST,123A,,,,review,Unit copied from separate source field; review its type
+535,2025-0534,1217,Bay Street,316A,John Monahan,1217 Bay Street,316A,1217 BAY ST,316A,,,,review,Unit copied from separate source field; review its type
+536,2025-0535,1217,Bay Street,323A,Eileen Maguire,1217 Bay Street,323A,1217 BAY ST,323A,,,,review,Unit copied from separate source field; review its type
+537,2025-0536,1217,Bay Street,113B,Nancy Bain,1217 Bay Street,113B,1217 BAY ST,113B,,,,review,Unit copied from separate source field; review its type
+538,2025-0537,1217,Bay Street,313B,Earl & Melba Judd,1217 Bay Street,313B,1217 BAY ST,313B,,,,review,Unit copied from separate source field; review its type
+539,2025-0538,1217,Bay Street,314B,James Arpin,1217 Bay Street,314B,1217 BAY ST,314B,,,,review,Unit copied from separate source field; review its type
+540,2025-0539,106,Butler Avenue,C,Agnes Porterfield/Diana Anderson P.O.A,106 Butler Avenue,C,106 BUTLER AVE,C,,,,review,Unit copied from separate source field; review its type
+541,2025-0540,1217,Bay Street,309A,William & CatherineGutman,1217 Bay Street,309A,1217 BAY ST,309A,,,,review,Unit copied from separate source field; review its type
+542,2025-0541,8,Sandlewood Court,,Richard Smurawski,8 Sandlewood Court,,8 SANDLEWOOD CT,,,,,normalized,
+543,2025-0542,7,Palmwood Court,,Thomas Calender,7 Palmwood Court,,7 PALMWOOD CT,,,,,normalized,
+544,2025-0543,3,3rd Street,523,Dennis DeNobile,3 3rd Street,523,3 3RD ST,523,,,,review,Unit copied from separate source field; review its type
+545,2025-0544,1615,Strand Avenue,4,Denise Atkinson,1615 Strand Avenue,4,1615 STRAND AVE,4,,,,review,Unit copied from separate source field; review its type
+546,2025-0545,102,Butler Avenue,B,Vicky Tomberlin,102 Butler Avenue,B,102 BUTLER AVE,B,,,,review,Unit copied from separate source field; review its type
+547,2025-0546,10,Village Place ,A,Thomas Liggins,10 Village Place,A,10 VILLAGE PL,A,,,,review,Unit copied from separate source field; review its type
+548,2025-0547,102,Butler Avenue,A,Carter Clements,102 Butler Avenue,A,102 BUTLER AVE,A,,,,review,Unit copied from separate source field; review its type
+549,2025-0548,1701,Strand Avenue,2,Mary Miner,1701 Strand Avenue,2,1701 STRAND AVE,2,,,,review,Unit copied from separate source field; review its type
+550,2025-0549,404,Butler Avenue,704,Margaret Huber,404 Butler Avenue,704,404 BUTLER AVE,704,,,,review,Unit copied from separate source field; review its type
+551,2025-0550,13,Silver Avenue,A,Lee Sikes,13 Silver Avenue,A,13 SILVER AVE,A,,,,review,Unit copied from separate source field; review its type
+552,2025-0551,13,Silver Avenue,B,Lee Sikes,13 Silver Avenue,B,13 SILVER AVE,B,,,,review,Unit copied from separate source field; review its type
+553,2025-0552,1217,Bay Street,108C,1217 Bay Street 108C LLC,1217 Bay Street,108C,1217 BAY ST,108C,,,,review,Unit copied from separate source field; review its type
+554,2025-0553,5,17th Place ,1B,5 17th Place 1B LLC,5 17th Place,1B,5 17TH PL,1B,,,,review,Unit copied from separate source field; review its type
+555,2025-0554,1014,Bay Street,,James Seaver,1014 Bay Street,,1014 BAY ST,,,,,normalized,
+556,2025-0555,1217,Bay Street,227A,Laura Blackshire,1217 Bay Street,227A,1217 BAY ST,227A,,,,review,Unit copied from separate source field; review its type
+557,2025-0556,1217,Bay Street,334A,Rosanne Hearn,1217 Bay Street,334A,1217 BAY ST,334A,,,,review,Unit copied from separate source field; review its type
+558,2025-0557,1,3rd Street,4,Tammy Long,1 3rd Street,4,1 3RD ST,4,,,,review,Unit copied from separate source field; review its type
+559,2025-0558,1,Jones Avenue,,401 Montgomery Crossroads LLC,1 Jones Avenue,,1 JONES AVE,,,,,normalized,
+560,2025-0559,3,17th Place ,301,Jimmy Morris & Robin Dermer,3 17th Place,301,3 17TH PL,301,,,,review,Unit copied from separate source field; review its type
+561,2025-0560,3,17th Place ,302,Jimmy Morris & Robin Dermer,3 17th Place,302,3 17TH PL,302,,,,review,Unit copied from separate source field; review its type
+562,2025-0561,116,Butler Avenue,B,Roberto & Heidi Denis,116 Butler Avenue,B,116 BUTLER AVE,B,,,,review,Unit copied from separate source field; review its type
+563,2025-0562,1217,Bay Street,307A,"1217 Bay Street Unit 307A, LLC",1217 Bay Street,307A,1217 BAY ST,307A,,,,review,Unit copied from separate source field; review its type
+564,2025-0563,103,14th Street,,"Raymond J. Rogers, Jr. & Raymond J. Rogers, III",103 14th Street,,103 14TH ST,,,,,normalized,
+565,2025-0564,204,15th Street,,Old Magnolia Place LLC,204 15th Street,,204 15TH ST,,,,,normalized,
+566,2025-0565,3,17th Street,5,Nancy Arteberry,3 17th Street,5,3 17TH ST,5,,,,review,Unit copied from separate source field; review its type
+567,2025-0566,1217,Bay Street,312A,Elizabeth Kustin,1217 Bay Street,312A,1217 BAY ST,312A,,,,review,Unit copied from separate source field; review its type
+568,2025-0567,1217,Bay Street,108B,Robert & Joy Broderick,1217 Bay Street,108B,1217 BAY ST,108B,,,,review,Unit copied from separate source field; review its type
+569,2025-0568,1217,Bay Street,209B,Robert H Smith Family Trust,1217 Bay Street,209B,1217 BAY ST,209B,,,,review,Unit copied from separate source field; review its type
+570,2025-0569,1217,Bay Street,309B,Bernie & Connie Drew,1217 Bay Street,309B,1217 BAY ST,309B,,,,review,Unit copied from separate source field; review its type
+571,2025-0570,1217,Bay Street,308C,Mary Lousie Johnson,1217 Bay Street,308C,1217 BAY ST,308C,,,,review,Unit copied from separate source field; review its type
+572,2025-0571,1217,Bay Street,202C,Bader & Sons Co. St Louis Properties LLC,1217 Bay Street,202C,1217 BAY ST,202C,,,,review,Unit copied from separate source field; review its type
+573,2025-0572,1616,Jones Avenue,,Allan & Teresa Weber,1616 Jones Avenue,,1616 JONES AVE,,,,,normalized,
+574,2025-0573,214,Butler Avenue,105,Jeanette & Edward Bird ,214 Butler Avenue,105,214 BUTLER AVE,105,,,,review,Unit copied from separate source field; review its type
+575,2025-0574,85,Van Horn,5B,"William Ricord, III",85 Van Horn,5B,85 VAN HORN,5B,,,,review,Unit copied from separate source field; review its type
+576,2025-0575,10,TS CHU Terrace,302,Sheila Burks,10 TS CHU Terrace,302,10 TS CHU TER,302,,,,review,Unit copied from separate source field; review its type
+577,2025-0576,85,Van Horn,31B,Cheryl Bedwell,85 Van Horn,31B,85 VAN HORN,31B,,,,review,Unit copied from separate source field; review its type
+578,2025-0577,85,Van Horn,14C,Sharon & Brandon Hollingshead,85 Van Horn,14C,85 VAN HORN,14C,,,,review,Unit copied from separate source field; review its type
+579,2025-0578,85,Van Horn,11A,Rudy & Alicia Stine,85 Van Horn,11A,85 VAN HORN,11A,,,,review,Unit copied from separate source field; review its type
+580,2025-0579,404,Butler Avenue,334,Richard & Mary Frame,404 Butler Avenue,334,404 BUTLER AVE,334,,,,review,Unit copied from separate source field; review its type
+581,2025-0580,1705,Strand Avenue,3,Denise Lynch,1705 Strand Avenue,3,1705 STRAND AVE,3,,,,review,Unit copied from separate source field; review its type
+582,2025-0581,6,15th Street,C,Jack & Katherine Simmons,6 15th Street,C,6 15TH ST,C,,,,review,Unit copied from separate source field; review its type
+583,2025-0582,85,Van Horn,25C,Elizabeth Kustin,85 Van Horn,25C,85 VAN HORN,25C,,,,review,Unit copied from separate source field; review its type
+584,2025-0583,1801,Strand Avenue,B,Susan Adams,1801 Strand Avenue,B,1801 STRAND AVE,B,,,,review,Unit copied from separate source field; review its type
+585,2025-0584,2,17th Street,4,Melanie & Nathan Lindblade,2 17th Street,4,2 17TH ST,4,,,,review,Unit copied from separate source field; review its type
+586,2025-0585,2,17th Street,2,Stacy Smith,2 17th Street,2,2 17TH ST,2,,,,review,Unit copied from separate source field; review its type
+587,2025-0586,1701,Strand Avenue,1,Richard Porter,1701 Strand Avenue,1,1701 STRAND AVE,1,,,,review,Unit copied from separate source field; review its type
+588,2025-0587,85,Van Horn,39B,Barney Epstein,85 Van Horn,39B,85 VAN HORN,39B,,,,review,Unit copied from separate source field; review its type
+589,2025-0588,5,17th Place ,2A,Samuel Boyle,5 17th Place,2A,5 17TH PL,2A,,,,review,Unit copied from separate source field; review its type
+590,2025-0589,1609,Strand,206,Sherwood & Roswitha Sparks,1609 Strand,206,1609 STRAND,206,,,,review,Unit copied from separate source field; review its type
+591,2025-0590,214,Butler Avenue,201,Lorene Brazell,214 Butler Avenue,201,214 BUTLER AVE,201,,,,review,Unit copied from separate source field; review its type
+592,2025-0591,214,Butler Avenue,205,Leslie Cheryl Glover,214 Butler Avenue,205,214 BUTLER AVE,205,,,,review,Unit copied from separate source field; review its type
+593,2025-0592,214,Butler Avenue,304,Puhala Properties LLC,214 Butler Avenue,304,214 BUTLER AVE,304,,,,review,Unit copied from separate source field; review its type
+594,2025-0593,214,Butler Avenue,307,Charles B Kellam,214 Butler Avenue,307,214 BUTLER AVE,307,,,,review,Unit copied from separate source field; review its type
+595,2025-0594,404,Butler Avenue,444,Hal & Glenda Sims,404 Butler Avenue,444,404 BUTLER AVE,444,,,,review,Unit copied from separate source field; review its type
+596,2025-0595,1415,Butler Avenue,19,Joan Jones,1415 Butler Avenue,19,1415 BUTLER AVE,19,,,,review,Unit copied from separate source field; review its type
+597,2025-0596,1217,Bay Street,204C,"Savwaves, LLC",1217 Bay Street,204C,1217 BAY ST,204C,,,,review,Unit copied from separate source field; review its type
+598,2025-0597,1217,Bay Street,303C,Clive Hale,1217 Bay Street,303C,1217 BAY ST,303C,,,,review,Unit copied from separate source field; review its type
+599,2025-0598,1609,Strand Avenue,306,Sherwood & Roswitha Sparks,1609 Strand Avenue,306,1609 STRAND AVE,306,,,,review,Unit copied from separate source field; review its type
+600,2025-0599,1205,Butler Avenue,,"Town & Coastal, LLC",1205 Butler Avenue,,1205 BUTLER AVE,,,,,normalized,
+601,2025-0600,1201,Lovell Avenue,,"KMX Two, LLC",1201 Lovell Avenue,,1201 LOVELL AVE,,,,,normalized,
+602,2025-0601,203,Byers Street,,Kenny & Karen Hodges,203 Byers Street,,203 BYERS ST,,,,,normalized,
+603,2025-0602,712,2nd Avenue,,"Lamb Tybee, LLC",712 2nd Avenue,,712 2ND AVE,,,,,normalized,
+604,2025-0603,3,10th Place,,"B2LT , LLC",3 10th Place,,3 10TH PL,,,,,normalized,
+605,2025-0604,8,13th Lane,,"Timothy Six Nineteen, LLC",8 13th Lane,,8 13TH LN,,,,,normalized,
+606,2025-0605,1217,Bay Street,301A,"Southern Partners, LLC",1217 Bay Street,301A,1217 BAY ST,301A,,,,review,Unit copied from separate source field; review its type
+607,2025-0606,85,Van Horn,9C,Tom & Sharon Keedy,85 Van Horn,9C,85 VAN HORN,9C,,,,review,Unit copied from separate source field; review its type
+608,2025-0607,1701,Strand Avenue,7,Burl Claborn Jr,1701 Strand Avenue,7,1701 STRAND AVE,7,,,,review,Unit copied from separate source field; review its type
+609,2025-0608,1217,Bay Street,133A,Teresa & Rick Kinney,1217 Bay Street,133A,1217 BAY ST,133A,,,,review,Unit copied from separate source field; review its type
+610,2025-0609,1,3rd Street,2,Scott Michaelis,1 3rd Street,2,1 3RD ST,2,,,,review,Unit copied from separate source field; review its type
+611,2025-0610,85,Van Horn,25A,Jacob & Megan Lane,85 Van Horn,25A,85 VAN HORN,25A,,,,review,Unit copied from separate source field; review its type
+612,2025-0611,14,11th Place,,John Walsh,14 11th Place,,14 11TH PL,,,,,normalized,
+613,2025-0612,1217,Bay Street,220A,Peter Burns,1217 Bay Street,220A,1217 BAY ST,220A,,,,review,Unit copied from separate source field; review its type
+614,2025-0613,110,Butler Avenue,C,Craig & Faye Austin,110 Butler Avenue,C,110 BUTLER AVE,C,,,,review,Unit copied from separate source field; review its type
+615,2025-0614,114,Butler Avenue,C,Elaine Hickey,114 Butler Avenue,C,114 BUTLER AVE,C,,,,review,Unit copied from separate source field; review its type
+616,2025-0615,112,Butler Avenue,B,Elaine Hickey,112 Butler Avenue,B,112 BUTLER AVE,B,,,,review,Unit copied from separate source field; review its type
+617,2025-0616,1217,Bay Street,321A,Cathy Cleland,1217 Bay Street,321A,1217 BAY ST,321A,,,,review,Unit copied from separate source field; review its type
+618,2025-0617,404,Butler Avenue,415,"415 Tybee Condo, LLC",404 Butler Avenue,415,404 BUTLER AVE,415,,,,review,Unit copied from separate source field; review its type
+619,2025-0618,3,15th Street,316,Jeff Chu,3 15th Street,316,3 15TH ST,316,,,,review,Unit copied from separate source field; review its type
+620,2025-0619,1217,Bay Street,219B,ETC FBO 200371038 G.E. Martin,1217 Bay Street,219B,1217 BAY ST,219B,,,,review,Unit copied from separate source field; review its type
+621,2025-0620,906,2nd Avenue,,Thomas & KathleenTrocheck,906 2nd Avenue,,906 2ND AVE,,,,,normalized,
+622,2025-0621,4,12th Place,1,Susan Weston,4 12th Place,1,4 12TH PL,1,,,,review,Unit copied from separate source field; review its type
+623,2025-0622,4,Van Horn,,"Breezy Weezy, LLC",4 Van Horn,,4 VAN HORN,,,,,normalized,
+624,2025-0623,3,15th Street,318,Tina & Robert Ivey,3 15th Street,318,3 15TH ST,318,,,,review,Unit copied from separate source field; review its type
+625,2025-0624,3,15th Street,311,"Lawes, Mike & Brook Living Trust",3 15th Street,311,3 15TH ST,311,,,,review,Unit copied from separate source field; review its type
+626,2025-0625,24,Pulaski Street,,Joshua Navon,24 Pulaski Street,,24 PULASKI ST,,,,,normalized,
+627,2025-0626,1217,Bay Street,221A,"Southern Partners, LLC",1217 Bay Street,221A,1217 BAY ST,221A,,,,review,Unit copied from separate source field; review its type
+628,2025-0627,1609,Strand Avenue,107,"Sandpiper 107, LLC",1609 Strand Avenue,107,1609 STRAND AVE,107,,,,review,Unit copied from separate source field; review its type
+629,2025-0628,85,Van Horn,13B,Wayne & Phyllis Lowery,85 Van Horn,13B,85 VAN HORN,13B,,,,review,Unit copied from separate source field; review its type
+630,2025-0629,85,Van Horn,15C,Jennifer & Aaron Wilner,85 Van Horn,15C,85 VAN HORN,15C,,,,review,Unit copied from separate source field; review its type
+631,2025-0630,1508,Butler Avenue,220,Debbie Johns & Joy Hall,1508 Butler Avenue,220,1508 BUTLER AVE,220,,,,review,Unit copied from separate source field; review its type
+632,2025-0631,18,Van Horn,,Roger & Tanya Huff,18 Van Horn,,18 VAN HORN,,,,,normalized,
+633,2025-0632,52,Captains View,B,Roger & Tanya Huff,52 Captains View,B,52 CAPTAINS VW,B,,,,review,Unit copied from separate source field; review its type
+634,2025-0633,3,15th Street,210,"Nathan Cartwright, NRC Property Holding, LLC",3 15th Street,210,3 15TH ST,210,,,,review,Unit copied from separate source field; review its type
+635,2025-0634,1,3rd Street,11,Dana Brooks,1 3rd Street,11,1 3RD ST,11,,,,review,Unit copied from separate source field; review its type
+636,2025-0635,404,Butler Avenue,703,Barbara & Robert Kyle,404 Butler Avenue,703,404 BUTLER AVE,703,,,,review,Unit copied from separate source field; review its type
+637,2025-0636,3,3rd Street,528,"Lola Rentals, LLC",3 3rd Street,528,3 3RD ST,528,,,,review,Unit copied from separate source field; review its type
+638,2025-0637,85,Van Horn,29B,David & Lisa Marvil,85 Van Horn,29B,85 VAN HORN,29B,,,,review,Unit copied from separate source field; review its type
+639,2025-0638,8,6th Avenue,,Carl McCloy,8 6th Avenue,,8 6TH AVE,,,,,normalized,
+640,2025-0639,85,Van Horn,18C,Shelly Paul,85 Van Horn,18C,85 VAN HORN,18C,,,,review,Unit copied from separate source field; review its type
+641,2025-0640,1608,Jones Avenue,2,Karen & Jerry Reary,1608 Jones Avenue,2,1608 JONES AVE,2,,,,review,Unit copied from separate source field; review its type
+642,2025-0641,1,9th Street,,Thomas & Kathleen Trocheck,1 9th Street,,1 9TH ST,,,,,normalized,
+643,2025-0642,1405,5th Avenue,,"The Barger Group, LLC",1405 5th Avenue,,1405 5TH AVE,,,,,normalized,
+644,2025-0643,85,Van Horn,6C,Clark Weaver,85 Van Horn,6C,85 VAN HORN,6C,,,,review,Unit copied from separate source field; review its type
+645,2025-0644,404,Butler Avenue,633,"SAI Sunrise Properties, LLC",404 Butler Avenue,633,404 BUTLER AVE,633,,,,review,Unit copied from separate source field; review its type
+646,2025-0645,85,Van Horn,11C,Larry Goolsby & Debby Wells,85 Van Horn,11C,85 VAN HORN,11C,,,,review,Unit copied from separate source field; review its type
+647,2025-0646,404,Butler Avenue,321,Dana Brooks,404 Butler Avenue,321,404 BUTLER AVE,321,,,,review,Unit copied from separate source field; review its type
+648,2025-0647,12,Van Horn,D,Nicholas Anderson,12 Van Horn,D,12 VAN HORN,D,,,,review,Unit copied from separate source field; review its type
+649,2025-0648,1701,Strand Avenue,4,Brooke & Mike Lawes,1701 Strand Avenue,4,1701 STRAND AVE,4,,,,review,Unit copied from separate source field; review its type
+650,2025-0649,1217,Bay Street,311B,"Southern Partners, LLC",1217 Bay Street,311B,1217 BAY ST,311B,,,,review,Unit copied from separate source field; review its type
+651,2025-0650,1214,Bay Street,,"MNRC Holdings, LLC",1214 Bay Street,,1214 BAY ST,,,,,normalized,
+652,2025-0651,101,Butler Avenue,G,Erin & Keith Cowan,101 Butler Avenue,G,101 BUTLER AVE,G,,,,review,Unit copied from separate source field; review its type
+653,2025-0652,404,Butler Avenue,332,Scott Michaelis,404 Butler Avenue,332,404 BUTLER AVE,332,,,,review,Unit copied from separate source field; review its type
+654,2025-0653,1701,Strand Avenue,6,"Tybee Island Dolphin Watch, LLC",1701 Strand Avenue,6,1701 STRAND AVE,6,,,,review,Unit copied from separate source field; review its type
+655,2025-0654,1217,Bay Street,105B,Bridget Chiuchiolo,1217 Bay Street,105B,1217 BAY ST,105B,,,,review,Unit copied from separate source field; review its type
+656,2025-0655,3,8th Street,,"Briarfield East, LLC",3 8th Street,,3 8TH ST,,,,,normalized,
+657,2025-0656,13,17th Street,,Janice Lee,13 17th Street,,13 17TH ST,,,,,normalized,
+658,2025-0657,14,13th Lane,,"Mitchell Building Partnership, LLC- Mike & Donna Berg",14 13th Lane,,14 13TH LN,,,,,normalized,
+659,2025-0658,9,2nd Avenue,7,Christopher Solomon/Patricia Solomon,9 2nd Avenue,7,9 2ND AVE,7,,,,review,Unit copied from separate source field; review its type
+660,2025-0659,9,2nd Avenue,7A,Christopher Solomon/Patricia Solomon,9 2nd Avenue,7A,9 2ND AVE,7A,,,,review,Unit copied from separate source field; review its type
+661,2025-0660,9,2nd Avenue,9,Christopher Solomon/Patricia Solomon,9 2nd Avenue,9,9 2ND AVE,9,,,,review,Unit copied from separate source field; review its type
+662,2025-0661,9,2nd Avenue,9A,Christopher Solomon/Patricia Solomon,9 2nd Avenue,9A,9 2ND AVE,9A,,,,review,Unit copied from separate source field; review its type
+663,2025-0662,9,2nd Avenue,9B,Christopher Solomon/Patricia Solomon,9 2nd Avenue,9B,9 2ND AVE,9B,,,,review,Unit copied from separate source field; review its type
+664,2025-0663,9,2nd Avenue,9C,Christopher Solomon/Patricia Solomon,9 2nd Avenue,9C,9 2ND AVE,9C,,,,review,Unit copied from separate source field; review its type
+665,2025-0664,3,15th Street,107,"Mary Miltiades, Mary Parks",3 15th Street,107,3 15TH ST,107,,,,review,Unit copied from separate source field; review its type
+666,2025-0665,3,15th Street,114,"Mary Miltiades, Mary Parks",3 15th Street,114,3 15TH ST,114,,,,review,Unit copied from separate source field; review its type
+667,2025-0666,102,Byers Street,,"Serenity by The Sea, LLC",102 Byers Street,,102 BYERS ST,,,,,normalized,
+668,2025-0667,16,13th Lane,,Guy Hanna,16 13th Lane,,16 13TH LN,,,,,normalized,
+669,2025-0668,3,15th Street,203,"Fabre Holdings, LLC",3 15th Street,203,3 15TH ST,203,,,,review,Unit copied from separate source field; review its type
+670,2025-0669,404,Butler Avenue,137,Karen Barger,404 Butler Avenue,137,404 BUTLER AVE,137,,,,review,Unit copied from separate source field; review its type
+671,2025-0670,176,South Campbell Avenue,,Dana & Josh Smith,176 South Campbell Avenue,,176 S CAMPBELL AVE,,,,,normalized,
+672,2025-0671,1806,Butler Avenue,,Scott Center,1806 Butler Avenue,,1806 BUTLER AVE,,,,,normalized,
+673,2025-0672,109,Lewis Avenue,,Rachel & Tyler Lenn,109 Lewis Avenue,,109 LEWIS AVE,,,,,normalized,
+674,2025-0673,404,Butler Avenue,413,"Shafer Investments, LLC",404 Butler Avenue,413,404 BUTLER AVE,413,,,,review,Unit copied from separate source field; review its type
+675,2025-0674,12,10th Street,,"RoyJeanne, LLC",12 10th Street,,12 10TH ST,,,,,normalized,
+676,2025-0675,204,14th Street,A,"Bumble Crossing Properties, LLC",204 14th Street,A,204 14TH ST,A,,,,review,Unit copied from separate source field; review its type
+677,2025-0676,204,14th Street,B,"Bumble Crossing Properties, LLC",204 14th Street,B,204 14TH ST,B,,,,review,Unit copied from separate source field; review its type
+678,2025-0677,204,14th Street,C,"Bumble Crossing Properties, LLC",204 14th Street,C,204 14TH ST,C,,,,review,Unit copied from separate source field; review its type
+679,2025-0678,204,14th Street,D,"Bumble Crossing Properties, LLC",204 14th Street,D,204 14TH ST,D,,,,review,Unit copied from separate source field; review its type
+680,2025-0679,404,Butler Avenue,121,Tracy & David DeVore,404 Butler Avenue,121,404 BUTLER AVE,121,,,,review,Unit copied from separate source field; review its type
+681,2025-0680,214,Butler Avenue,106,Thomas & Pamela Houston,214 Butler Avenue,106,214 BUTLER AVE,106,,,,review,Unit copied from separate source field; review its type
+682,2025-0681,11,10th Street,A,Will & Adrienne Lynch,11 10th Street,A,11 10TH ST,A,,,,review,Unit copied from separate source field; review its type
+683,2025-0682,1015,US Highway 80,,Margaret Blount,1015 US Highway 80,,1015 US HWY 80,,,,,normalized,
+684,2025-0683,404,Butler Avenue,622,Leslie Shinn,404 Butler Avenue,622,404 BUTLER AVE,622,,,,review,Unit copied from separate source field; review its type
+685,2025-0684,16,Logan Street,,Leonora Davis,16 Logan Street,,16 LOGAN ST,,,,,normalized,
+686,2025-0685,1217,Bay Street,108A,Cheryl Fortson & Bryan Shaw,1217 Bay Street,108A,1217 BAY ST,108A,,,,review,Unit copied from separate source field; review its type
+687,2025-0686,3,11th Terrace,,"Eleventh Terrace, LLC",3 11th Terrace,,3 11TH TER,,,,,normalized,
+688,2025-0687,103,Jones Avenue,A,"Sea Of Sunshine, LLC",103 Jones Avenue,A,103 JONES AVE,A,,,,review,Unit copied from separate source field; review its type
+689,2025-0688,103,Jones Avenue,C,"Sea Of Sunshine, LLC",103 Jones Avenue,C,103 JONES AVE,C,,,,review,Unit copied from separate source field; review its type
+690,2025-0689,103,Jones Avenue,D,"Sea Of Sunshine, LLC",103 Jones Avenue,D,103 JONES AVE,D,,,,review,Unit copied from separate source field; review its type
+691,2025-0690,12,Van Horn,E,Ashley & Tristan Sevdy,12 Van Horn,E,12 VAN HORN,E,,,,review,Unit copied from separate source field; review its type
+692,2025-0691,3,15th Street,314,BR314 LLC,3 15th Street,314,3 15TH ST,314,,,,review,Unit copied from separate source field; review its type
+693,2025-0692,1124,E US Highway 80,,Mary Caldwell,1124 E US Highway 80,,1124 E US HWY 80,,,,,normalized,
+694,2025-0693,13,Lovell Avenue,,"13 Lovell Ave, LLC",13 Lovell Avenue,,13 LOVELL AVE,,,,,normalized,
+695,2025-0694,301,Butler Avenue,A,Alicia Barrow,301 Butler Avenue,A,301 BUTLER AVE,A,,,,review,Unit copied from separate source field; review its type
+696,2025-0695,26,Atlantic Avenue,105,Karen White,26 Atlantic Avenue,105,26 ATLANTIC AVE,105,,,,review,Unit copied from separate source field; review its type
+697,2025-0696,9,Officers Row,,9 Officers Row LLC,9 Officers Row,,9 OFFICERS ROW,,,,,normalized,
+698,2025-0697,515,Butler Avenue,,James Palmer,515 Butler Avenue,,515 BUTLER AVE,,,,,normalized,
+699,2025-0698,203,5th Avenue,A,Cynthia McCorthy & Michael McLaughlin,203 5th Avenue,A,203 5TH AVE,A,,,,review,Unit copied from separate source field; review its type
+700,2025-0699,607,Jones Avenue,,Kristin Swanson,607 Jones Avenue,,607 JONES AVE,,,,,normalized,
+701,2025-0700,85,Van Horn,7A,Drew Jackson,85 Van Horn,7A,85 VAN HORN,7A,,,,review,Unit copied from separate source field; review its type
+702,2025-0701,1313,Miller Avenue,A,Rodney Moncrief,1313 Miller Avenue,A,1313 MILLER AVE,A,,,,review,Unit copied from separate source field; review its type
+703,2025-0702,5,8th Place,,Amelia Bostwick & Daniel Bostwick,5 8th Place,,5 8TH PL,,,,,normalized,
+704,2025-0703,16,Tybrisa Street,201,Katelynn Ellis,16 Tybrisa Street,201,16 TYBRISA ST,201,,,,review,Unit copied from separate source field; review its type
+705,2025-0704,6,6th Avenue,,John & Dana Danielson,6 6th Avenue,,6 6TH AVE,,,,,normalized,
+706,2025-0705,5,19th Street,,Jimmy Morris & Robin Dermer,5 19th Street,,5 19TH ST,,,,,normalized,
+707,2025-0706,1106,Butler Avenue,,Tybee Pink House LLC,1106 Butler Avenue,,1106 BUTLER AVE,,,,,normalized,
+708,2025-0707,85,Van Horn,4C,Jae & Kale Gosney,85 Van Horn,4C,85 VAN HORN,4C,,,,review,Unit copied from separate source field; review its type
+709,2025-0708,7,Fishermans Walk,,Gary & Julie Sullivan,7 Fishermans Walk,,7 FISHERMANS WALK,,,,,normalized,
+710,2025-0709,3,15th Street,214,Stephen Street,3 15th Street,214,3 15TH ST,214,,,,review,Unit copied from separate source field; review its type
+711,2025-0710,1317,7th Avenue,,Daniel Reed,1317 7th Avenue,,1317 7TH AVE,,,,,normalized,
+712,2025-0711,85,Van Horn,17C,"Pats Porch, LLC",85 Van Horn,17C,85 VAN HORN,17C,,,,review,Unit copied from separate source field; review its type
+713,2025-0712,3,Shipwatch Lane,,Olea Holdings LLC,3 Shipwatch Lane,,3 SHIPWATCH LN,,,,,normalized,
+714,2025-0713,1217,Bay Street,302B,Estoria Maddux,1217 Bay Street,302B,1217 BAY ST,302B,,,,review,Unit copied from separate source field; review its type
+715,2025-0714,135,Lewis Avenue,,Rick Cavendish,135 Lewis Avenue,,135 LEWIS AVE,,,,,normalized,
+716,2025-0715,507,Jones Avenue,,Glenn Baumgartner,507 Jones Avenue,,507 JONES AVE,,,,,normalized,
+717,2025-0716,7,18th Street,1,Tybee Sea View LLC,7 18th Street,1,7 18TH ST,1,,,,review,Unit copied from separate source field; review its type
+718,2025-0717,7,18th Street,2,Tybee Sea View LLC,7 18th Street,2,7 18TH ST,2,,,,review,Unit copied from separate source field; review its type
+719,2025-0718,7,18th Street,3,Tybee Sea View LLC,7 18th Street,3,7 18TH ST,3,,,,review,Unit copied from separate source field; review its type
+720,2025-0719,7,18th Street,4,Tybee Sea View LLC,7 18th Street,4,7 18TH ST,4,,,,review,Unit copied from separate source field; review its type
+721,2025-0720,906,Jones Avenue,,Glenda & Darryl Joost,906 Jones Avenue,,906 JONES AVE,,,,,normalized,
+722,2025-0721,1217,Bay Street,101C,"HM Speir Residential Porperties, LLC",1217 Bay Street,101C,1217 BAY ST,101C,,,,review,Unit copied from separate source field; review its type
+723,2025-0722,7,9th Terrace,,"Wingfield Real Estate, LLC",7 9th Terrace,,7 9TH TER,,,,,normalized,
+724,2025-0723,1217,Bay Street,202B,503 Properties LLC,1217 Bay Street,202B,1217 BAY ST,202B,,,,review,Unit copied from separate source field; review its type
+725,2025-0724,1700,Inlet Avenue,,Kerry & Marshall Surface,1700 Inlet Avenue,,1700 INLET AVE,,,,,normalized,
+726,2025-0725,3,15th Street,307,Karen Fugate,3 15th Street,307,3 15TH ST,307,,,,review,Unit copied from separate source field; review its type
+727,2025-0726,26,Atlantic Avenue,101,Eric & Nancy Wojdacz,26 Atlantic Avenue,101,26 ATLANTIC AVE,101,,,,review,Unit copied from separate source field; review its type
+728,2025-0727,14,12th Terrace,,"Blue Skies Tybee, LLC",14 12th Terrace,,14 12TH TER,,,,,normalized,
+729,2025-0728,1210,5th Avenue,,Randall Walters & Jeffrey Craft,1210 5th Avenue,,1210 5TH AVE,,,,,normalized,
+730,2025-0729,213,Jones Avenue,,Linda & Emily Williams,213 Jones Avenue,,213 JONES AVE,,,,,normalized,
+731,2025-0730,802,14th Street,,Mary Feuger,802 14th Street,,802 14TH ST,,,,,normalized,
+732,2025-0731,1012,Jones Avenue,,Marya Phillips,1012 Jones Avenue,,1012 JONES AVE,,,,,normalized,
+733,2025-0732,5, Campbell Avenue,,Robert Helbush Jr.,5 Campbell Avenue,,5 CAMPBELL AVE,,,,,normalized,
+734,2025-0733,1608,Chatham Avenue,,Ann Sanford & Kevin Veach,1608 Chatham Avenue,,1608 CHATHAM AVE,,,,,normalized,
+735,2025-0734,1505,5th Avenue,,Denise Baughn,1505 5th Avenue,,1505 5TH AVE,,,,,normalized,
+736,2025-0735,1407,Miller Avenue,,"Tybee Daze, LLC",1407 Miller Avenue,,1407 MILLER AVE,,,,,normalized,
+737,2025-0736,1212,Venetian Drive,,Mary & James Michaud,1212 Venetian Drive,,1212 VENETIAN DR,,,,,normalized,
+738,2025-0737,124,Lewis Avenue,,"124 Lewis, LLC",124 Lewis Avenue,,124 LEWIS AVE,,,,,normalized,
+739,2025-0738,1610,Jones Avenue,,Patricia Mathis,1610 Jones Avenue,,1610 JONES AVE,,,,,normalized,
+740,2025-0739,15,18th Terrace,,"Sandpiper Property Holdings, LLC",15 18th Terrace,,15 18TH TER,,,,,normalized,
+741,2025-0740,17,18th Terrace,,"17 18th Terrace, LLC",17 18th Terrace,,17 18TH TER,,,,,normalized,
+742,2025-0741,13,10th Court,,"Island Dog Cottage, LLC",13 10th Court,,13 10TH CT,,,,,normalized,
+743,2025-0742,6,17th Street,,Phil Grier,6 17th Street,,6 17TH ST,,,,,normalized,
+744,2025-0743,302,10th Street,,Anthony Russo,302 10th Street,,302 10TH ST,,,,,normalized,
+745,2025-0744,1211,2nd Avenue,,Nicholas Freeman & Rachel Bryan,1211 2nd Avenue,,1211 2ND AVE,,,,,normalized,
+746,2025-0745,141,Lewis Avenue,,Harald Scherm,141 Lewis Avenue,,141 LEWIS AVE,,,,,normalized,
+747,2025-0746,1504,6th Avenue,,Randy Osborn & Marsha Warakomski,1504 6th Avenue,,1504 6TH AVE,,,,,normalized,
+748,2025-0747,1517,Miller Avenue,,Randy Osborn & Marsha Warakomski,1517 Miller Avenue,,1517 MILLER AVE,,,,,normalized,
+749,2025-0748,13,Cedarwood Drive,A,Pamela & Alan Duncan,13 Cedarwood Drive,A,13 CEDARWOOD DR,A,,,,review,Unit copied from separate source field; review its type
+750,2025-0749,13,Cedarwood Drive,B,Pamela & Alan Duncan,13 Cedarwood Drive,B,13 CEDARWOOD DR,B,,,,review,Unit copied from separate source field; review its type
+751,2025-0750,113,Gen George Marshall Blvd,,"All Decked Out Of Tybee Island, LLC",113 Gen George Marshall Blvd,,113 GEN GEORGE MARSHALL BLVD,,,,,normalized,
+752,2025-0751,1010,Live Oak Lane,,Betsy & Daniel Fischer,1010 Live Oak Lane,,1010 LIVE OAK LN,,,,,normalized,
+753,2025-0752,15,12th Street,,"LPD Holdings, LLC",15 12th Street,,15 12TH ST,,,,,normalized,
+754,2025-0753,15,6th Street,,Shanon & Rachelle Smith,15 6th Street,,15 6TH ST,,,,,normalized,
+755,2025-0754,10,17th Street,A,Randolph Chu,10 17th Street,A,10 17TH ST,A,,,,review,Unit copied from separate source field; review its type
+756,2025-0755,14,17th Street,A,Padriac Robertson,14 17th Street,A,14 17TH ST,A,,,,review,Unit copied from separate source field; review its type
+757,2025-0756,14,17th Street,B,Padriac Robertson,14 17th Street,B,14 17TH ST,B,,,,review,Unit copied from separate source field; review its type
+758,2025-0757,409,Jones Avenue,A,"Silver Group, LLC",409 Jones Avenue,A,409 JONES AVE,A,,,,review,Unit copied from separate source field; review its type
+759,2025-0758,103,9th Street,,Kailey Garrison,103 9th Street,,103 9TH ST,,,,,normalized,
+760,2025-0759,1508,Butler Avenue,319,"Lattitude Adjustment 319, LLC",1508 Butler Avenue,319,1508 BUTLER AVE,319,,,,review,Unit copied from separate source field; review its type
+761,2025-0760,40,Captains View,,Anthony L Williams- Lescak & Michele Koch Lescak,40 Captains View,,40 CAPTAINS VW,,,,,normalized,
+762,2025-0761,7,12th Street,,Susanne Woodrum,7 12th Street,,7 12TH ST,,,,,normalized,
+763,2025-0762,12,2nd Avenue,A,Ted Walker,12 2nd Avenue,A,12 2ND AVE,A,,,,review,Unit copied from separate source field; review its type
+764,2025-0763,12,2nd Avenue,B,Ted Walker,12 2nd Avenue,B,12 2ND AVE,B,,,,review,Unit copied from separate source field; review its type
+765,2025-0764,4,Miller Avenue,,Theodore Walker,4 Miller Avenue,,4 MILLER AVE,,,,,normalized,
+766,2025-0765,115,Lewis Avenue,,Verna King,115 Lewis Avenue,,115 LEWIS AVE,,,,,normalized,
+767,2025-0766,85,Van Horn,33C,Carrie Young,85 Van Horn,33C,85 VAN HORN,33C,,,,review,Unit copied from separate source field; review its type
+768,2025-0767,11,18th Street,B,Pelicans Landing of Tybee LLC,11 18th Street,B,11 18TH ST,B,,,,review,Unit copied from separate source field; review its type
+769,2025-0768,82,Van Horn,B,Viola E Buford Family Limited Partnership,82 Van Horn,B,82 VAN HORN,B,,,,review,Unit copied from separate source field; review its type
+770,2025-0769,1,2nd Street,3,Viola E Buford Family Limited Partnership,1 2nd Street,3,1 2ND ST,3,,,,review,Unit copied from separate source field; review its type
+771,2025-0770,1,2nd Street,1B,Viola E Buford Family Limited Partnership,1 2nd Street,1B,1 2ND ST,1B,,,,review,Unit copied from separate source field; review its type
+772,2025-0771,1,2nd Street,1A,Viola E Buford Family Limited Partnership,1 2nd Street,1A,1 2ND ST,1A,,,,review,Unit copied from separate source field; review its type
+773,2025-0772,26,Atlantic Avenue,306,Viola E Buford Family Limited Partnership,26 Atlantic Avenue,306,26 ATLANTIC AVE,306,,,,review,Unit copied from separate source field; review its type
+774,2025-0773,3,15th Street,202,Viola E Buford Family Limited Partnership,3 15th Street,202,3 15TH ST,202,,,,review,Unit copied from separate source field; review its type
+775,2025-0774,3,15th Street,201,Viola E Buford Family Limited Partnership,3 15th Street,201,3 15TH ST,201,,,,review,Unit copied from separate source field; review its type
+776,2025-0775,26,Atlantic Avenue,305,Pelicans Landing of Tybee LLC,26 Atlantic Avenue,305,26 ATLANTIC AVE,305,,,,review,Unit copied from separate source field; review its type
+777,2025-0776,1307,Butler Avenue,,3G1B,1307 Butler Avenue,,1307 BUTLER AVE,,,,,normalized,
+778,2025-0777,4,Captains View,,Pelicans Landing of Tybee LLC,4 Captains View,,4 CAPTAINS VW,,,,,normalized,
+779,2025-0778,3,15th Street,313,"3G1B, LLC",3 15th Street,313,3 15TH ST,313,,,,review,Unit copied from separate source field; review its type
+780,2025-0779,3,15th Street,312,Viola E Buford Family Limited Partnership,3 15th Street,312,3 15TH ST,312,,,,review,Unit copied from separate source field; review its type
+781,2025-0780,26,Atlantic Avenue,203,Pelicans Landing of Tybee LLC,26 Atlantic Avenue,203,26 ATLANTIC AVE,203,,,,review,Unit copied from separate source field; review its type
+782,2025-0781,26,Atlantic Avenue,304,Pelicans Landing of Tybee LLC,26 Atlantic Avenue,304,26 ATLANTIC AVE,304,,,,review,Unit copied from separate source field; review its type
+783,2025-0782,26,Atlantic Avenue,303,Pelicans Landing of Tybee LLC,26 Atlantic Avenue,303,26 ATLANTIC AVE,303,,,,review,Unit copied from separate source field; review its type
+784,2025-0783,26,Atlantic Avenue,301,Pelicans Landing of Tybee LLC,26 Atlantic Avenue,301,26 ATLANTIC AVE,301,,,,review,Unit copied from separate source field; review its type
+785,2025-0784,26,Atlantic Avenue,204,Pelicans Landing of Tybee LLC,26 Atlantic Avenue,204,26 ATLANTIC AVE,204,,,,review,Unit copied from separate source field; review its type
+786,2025-0785,202,2nd Avenue,B,Pelicans Landing of Tybee LLC,202 2nd Avenue,B,202 2ND AVE,B,,,,review,Unit copied from separate source field; review its type
+787,2025-0786,202,2nd Avenue,A,Pelicans Landing of Tybee LLC,202 2nd Avenue,A,202 2ND AVE,A,,,,review,Unit copied from separate source field; review its type
+788,2025-0787,85,Van Horn,7B,"Cathey Arbitter Farms Business Park Properties, LLC",85 Van Horn,7B,85 VAN HORN,7B,,,,review,Unit copied from separate source field; review its type
+789,2025-0788,1217,Bay Street,118B,Johnson Yvonne,1217 Bay Street,118B,1217 BAY ST,118B,,,,review,Unit copied from separate source field; review its type
+790,2025-0789,7,10th Street,A,"Seven Tenth Street Tybee, LLC",7 10th Street,A,7 10TH ST,A,,,,review,Unit copied from separate source field; review its type
+791,2025-0790,1615,Strand Avenue,5,J. Clayton As Trustee of the 17th Street Trust,1615 Strand Avenue,5,1615 STRAND AVE,5,,,,review,Unit copied from separate source field; review its type
+792,2025-0791,1608,Jones Avenue,11,"Calvin Ratterree Rentals, LLC",1608 Jones Avenue,11,1608 JONES AVE,11,,,,review,Unit copied from separate source field; review its type
+793,2025-0792,209,Jones Avenue,,Edith Langley,209 Jones Avenue,,209 JONES AVE,,,,,normalized,
+794,2025-0793,10,TS CHU Terrace,102,"Deb & Dale/ Long Feelin Beechy In Tybee, LLC",10 TS CHU Terrace,102,10 TS CHU TER,102,,,,review,Unit copied from separate source field; review its type
+795,2025-0794,1112,Laurel Avenue,,"Craig Chiovatero DBA Ten Eleven Property Group, LLC",1112 Laurel Avenue,,1112 LAUREL AVE,,,,,normalized,
+796,2025-0795,6,5th Avenue,B,Mark Miller,6 5th Avenue,B,6 5TH AVE,B,,,,review,Unit copied from separate source field; review its type
+797,2025-0796,214,Butler Avenue,109,Desoto Tybee,214 Butler Avenue,109,214 BUTLER AVE,109,,,,review,Unit copied from separate source field; review its type
+798,2025-0797,3,15th Street,301,Wilco Management Group,3 15th Street,301,3 15TH ST,301,,,,review,Unit copied from separate source field; review its type
+799,2025-0798,214,Butler Avenue,302,Desoto Beach Club Condo,214 Butler Avenue,302,214 BUTLER AVE,302,,,,review,Unit copied from separate source field; review its type
+800,2025-0799,404,Butler Avenue,623,"Jarvis & Phillips, LLC",404 Butler Avenue,623,404 BUTLER AVE,623,,,,review,Unit copied from separate source field; review its type
+801,2025-0800,404,Butler Avenue,631,Wilco Management Group,404 Butler Avenue,631,404 BUTLER AVE,631,,,,review,Unit copied from separate source field; review its type
+802,2025-0801,404,Butler Avenue,322,"Affordable Savannah Housing, LLC",404 Butler Avenue,322,404 BUTLER AVE,322,,,,review,Unit copied from separate source field; review its type
+803,2025-0802,404,Butler Avenue,227,Wilco Management Group,404 Butler Avenue,227,404 BUTLER AVE,227,,,,review,Unit copied from separate source field; review its type
+804,2025-0803,1,3rd Street,12,"Ocean View Rentals, LLC",1 3rd Street,12,1 3RD ST,12,,,,review,Unit copied from separate source field; review its type
+805,2025-0804,5,Captains View,,Sean & Julia Wilt,5 Captains View,,5 CAPTAINS VW,,,,,normalized,
+806,2025-0805,1217,Bay Street,103A,Nicole Rene Mason,1217 Bay Street,103A,1217 BAY ST,103A,,,,review,Unit copied from separate source field; review its type
+807,2025-0806,1217,Bay Street,234A,Lakhan Khushalani,1217 Bay Street,234A,1217 BAY ST,234A,,,,review,Unit copied from separate source field; review its type
+808,2025-0807,829,1st Street,,Robert Morris Jr.,829 1st Street,,829 1ST ST,,,,,normalized,
+809,2025-0808,85,Van Horn,24A,"Hamlet Properties NY, LLC",85 Van Horn,24A,85 VAN HORN,24A,,,,review,Unit copied from separate source field; review its type
+810,2025-0809,1608,Jones Avenue,9,"Happy Waters, LLC",1608 Jones Avenue,9,1608 JONES AVE,9,,,,review,Unit copied from separate source field; review its type
+811,2025-0810,1217,Bay Street,212A,"Happy Waters, LLC",1217 Bay Street,212A,1217 BAY ST,212A,,,,review,Unit copied from separate source field; review its type
+812,2025-0811,85,Van Horn,12A,"BWT Investments, LLC",85 Van Horn,12A,85 VAN HORN,12A,,,,review,Unit copied from separate source field; review its type
+813,2025-0812,8,Silver Avenue,7,Tapia Carlos R. Deterlizzi Denise L.,8 Silver Avenue,7,8 SILVER AVE,7,,,,review,Unit copied from separate source field; review its type
+814,2025-0813,5,17th Place ,3A,Andrew & Jenny Esposito,5 17th Place,3A,5 17TH PL,3A,,,,review,Unit copied from separate source field; review its type
+815,2025-0814,1217,Bay Street,114B,Kaitlyn & Devin Hochgraber,1217 Bay Street,114B,1217 BAY ST,114B,,,,review,Unit copied from separate source field; review its type
+816,2025-0815,8,7th Street,,"KEOCCF, LLC",8 7th Street,,8 7TH ST,,,,,normalized,
+817,2025-0816,3,15th Street,305,Crystal Parten,3 15th Street,305,3 15TH ST,305,,,,review,Unit copied from separate source field; review its type
+818,2025-0817,1202,US Highway 80,,"1202 US HWY 80, LLC",1202 US Highway 80,,1202 US HWY 80,,,,,normalized,
+819,2025-0818,18,Pulaski Street,,"The Tybee Trust, LLC",18 Pulaski Street,,18 PULASKI ST,,,,,normalized,
+820,2025-0819,85,Van Horn,4A,David Martin- 4A LHP Limited Liability Company,85 Van Horn,4A,85 VAN HORN,4A,,,,review,Unit copied from separate source field; review its type
+821,2025-0820,85,Van Horn,21C,"David S Martin- 21C LHP , LLC",85 Van Horn,21C,85 VAN HORN,21C,,,,review,Unit copied from separate source field; review its type
+822,2025-0821,85,Van Horn,16C,David Martin- 4A LHP Limited Liability Company,85 Van Horn,16C,85 VAN HORN,16C,,,,review,Unit copied from separate source field; review its type
+823,2025-0822,1415,Butler Avenue,12,"R-5 Revocable Living Trust Properties, LLC",1415 Butler Avenue,12,1415 BUTLER AVE,12,,,,review,Unit copied from separate source field; review its type
+824,2025-0823,5,6th Place,,William Grainger,5 6th Place,,5 6TH PL,,,,,normalized,
+825,2025-0824,1608,Jones Avenue,1 & 3,Rachel & Cody Webster,1608 Jones Avenue,1 & 3,1608 JONES AVE,1 & 3,,,,review,Unit copied from separate source field; review its type
+826,2025-0825,8,Silver Avenue,2,Alejandro & Angela Tapia,8 Silver Avenue,2,8 SILVER AVE,2,,,,review,Unit copied from separate source field; review its type
+827,2025-0826,1214,Miller Avenue,,"Cherokee Rose Ventures, LLC",1214 Miller Avenue,,1214 MILLER AVE,,,,,normalized,
+828,2025-0827,12,Silver Avenue,303,"Calvin Ratterree Rentals, LLC",12 Silver Avenue,303,12 SILVER AVE,303,,,,review,Unit copied from separate source field; review its type
+829,2025-0828,7,14th Street,F,Rogers Farms LLC,7 14th Street,F,7 14TH ST,F,,,,review,Unit copied from separate source field; review its type
+830,2025-0829,1403,7th Avenue,UPPER,Barry Rosenstein,1403 7th Avenue,UPPER,1403 7TH AVE,UPPER,,,,review,Unit copied from separate source field; review its type
+831,2025-0830,1403,7th Avenue,LOWER,Barry Rosenstein,1403 7th Avenue,LOWER,1403 7TH AVE,LOWER,,,,review,Unit copied from separate source field; review its type
+832,2025-0831,1615,Strand Street,6,Thomas & Kimberly Borah,1615 Strand Street,6,1615 STRAND ST,6,,,,review,Unit copied from separate source field; review its type
+833,2025-0832,1404,2nd Avenue,,Irene Brown,1404 2nd Avenue,,1404 2ND AVE,,,,,normalized,
+834,2025-0833,1608,Jones Avenue,12,"Calvin Ratterree Rentals, LLC",1608 Jones Avenue,12,1608 JONES AVE,12,,,,review,Unit copied from separate source field; review its type
+835,2025-0834,3,15th Street,209,Lisa Ortenzi,3 15th Street,209,3 15TH ST,209,,,,review,Unit copied from separate source field; review its type
+836,2025-0835,3,2nd Terrace,1,Gregory Stoeffler,3 2nd Terrace,1,3 2ND TER,1,,,,review,Unit copied from separate source field; review its type
+837,2025-0836,3,2nd Terrace,2,Gregory Stoeffler,3 2nd Terrace,2,3 2ND TER,2,,,,review,Unit copied from separate source field; review its type
+838,2025-0837,3,2nd Terrace,3,Gregory Stoeffler,3 2nd Terrace,3,3 2ND TER,3,,,,review,Unit copied from separate source field; review its type
+839,2025-0838,606,Miller Avenue,,Turkey Trot LLC,606 Miller Avenue,,606 MILLER AVE,,,,,normalized,
+840,2025-0839,1506,2nd Avenue,,Victoria Callaway & Robert Callway Sr.,1506 2nd Avenue,,1506 2ND AVE,,,,,normalized,
+841,2025-0840,6,Sea Breeze Lane,,Barbara Yung,6 Sea Breeze Lane,,6 SEA BREEZE LN,,,,,normalized,
+842,2025-0841,1711,Butler Avenue,,"Salty Shores Holdings, LLC",1711 Butler Avenue,,1711 BUTLER AVE,,,,,normalized,
+843,2025-0842,203,Lovell Avenue,,"Evans Family Rentals, LLC",203 Lovell Avenue,,203 LOVELL AVE,,,,,normalized,
+844,2025-0843,9,14th Street,A,Linchris Tybee Resort,9 14th Street,A,9 14TH ST,A,,,,review,Unit copied from separate source field; review its type
+845,2025-0844,9,14th Street,B,Linchris Tybee Resort,9 14th Street,B,9 14TH ST,B,,,,review,Unit copied from separate source field; review its type
+846,2025-0845,14,15th Street,,Linchris Tybee Resort,14 15th Street,,14 15TH ST,,,,,normalized,
+847,2025-0846,4,19th Street,,The Revocable Trust Of Callan Pinckney,4 19th Street,,4 19TH ST,,,,,normalized,
+848,2025-0847,10,19th Street,,The Revocable Trust Of Callan Pinckney,10 19th Street,,10 19TH ST,,,,,normalized,
+849,2025-0848,1813,Butler Avenue,A,Barnard Portman,1813 Butler Avenue,A,1813 BUTLER AVE,A,,,,review,Unit copied from separate source field; review its type
+850,2025-0849,1813,Butler Avenue,B,Barnard Portman,1813 Butler Avenue,B,1813 BUTLER AVE,B,,,,review,Unit copied from separate source field; review its type
+851,2025-0850,9,Shipwatch Circle,,"HDR Consulting, LLC",9 Shipwatch Circle,,9 SHIPWATCH CIR,,,,,normalized,
+852,2025-0851,11,Izlar Avenue,1,Robert Dieter III,11 Izlar Avenue,1,11 IZLAR AVE,1,,,,review,Unit copied from separate source field; review its type
+853,2025-0852,11,Izlar Avenue,2,Robert Dieter III,11 Izlar Avenue,2,11 IZLAR AVE,2,,,,review,Unit copied from separate source field; review its type
+854,2025-0853,11,Izlar Avenue,3,Robert Dieter III,11 Izlar Avenue,3,11 IZLAR AVE,3,,,,review,Unit copied from separate source field; review its type
+855,2025-0854,12,12th Terrace,,John Bowen,12 12th Terrace,,12 12TH TER,,,,,normalized,
+856,2025-0855,3,3rd Street,521,Mason Smith,3 3rd Street,521,3 3RD ST,521,,,,review,Unit copied from separate source field; review its type
+857,2025-0856,3,3rd Street,527,Larry & Carrie Bisgrove,3 3rd Street,527,3 3RD ST,527,,,,review,Unit copied from separate source field; review its type
+858,2025-0857,3,3rd Street,534,Carey Moss,3 3rd Street,534,3 3RD ST,534,,,,review,Unit copied from separate source field; review its type
+859,2025-0858,3,3rd Street,538,George Stancil,3 3rd Street,538,3 3RD ST,538,,,,review,Unit copied from separate source field; review its type
+860,2025-0859,3,3rd Street,511,Elaine Weathers,3 3rd Street,511,3 3RD ST,511,,,,review,Unit copied from separate source field; review its type
+861,2025-0860,404,Butler Avenue,224,Kevin Meiring,404 Butler Avenue,224,404 BUTLER AVE,224,,,,review,Unit copied from separate source field; review its type
+862,2025-0861,1115,Jones Avenue,1,"Otamot Land, LLC",1115 Jones Avenue,1,1115 JONES AVE,1,,,,review,Unit copied from separate source field; review its type
+863,2025-0862,1115,Jones Avenue,2,"Otamot Land, LLC",1115 Jones Avenue,2,1115 JONES AVE,2,,,,review,Unit copied from separate source field; review its type
+864,2025-0863,1115,Jones Avenue,3,"Otamot Land, LLC",1115 Jones Avenue,3,1115 JONES AVE,3,,,,review,Unit copied from separate source field; review its type
+865,2025-0864,1115,Jones Avenue,4,"Otamot Land, LLC",1115 Jones Avenue,4,1115 JONES AVE,4,,,,review,Unit copied from separate source field; review its type
+866,2025-0865,204,17th Street,A,Linda Bell & Gerald Barnes,204 17th Street,A,204 17TH ST,A,,,,review,Unit copied from separate source field; review its type
+867,2025-0866,1209,5th Avenue,A,Joseph & Erin Payne,1209 5th Avenue,A,1209 5TH AVE,A,,,,review,Unit copied from separate source field; review its type
+868,2025-0867,1209,5th Avenue,B,Joseph & Erin Payne,1209 5th Avenue,B,1209 5TH AVE,B,,,,review,Unit copied from separate source field; review its type
+869,2025-0868,107,Jones Avenue,,Vines Jason L. Vines Joanna Christine,107 Jones Avenue,,107 JONES AVE,,,,,normalized,
+870,2025-0869,8,11th Street ,A,Sindy & William Anderson,8 11th Street,A,8 11TH ST,A,,,,review,Unit copied from separate source field; review its type
+871,2025-0870,8,11th Street ,B,Sindy & William Anderson,8 11th Street,B,8 11TH ST,B,,,,review,Unit copied from separate source field; review its type
+872,2025-0871,10,Teresa Lane,,Jon & Lori Bletscher,10 Teresa Lane,,10 TERESA LN,,,,,normalized,
+873,2025-0872,910,2nd Avenue,Upstairs,"Aimee Marie Perron, As Trustee Or The Successor Trustees Under 2nd Ave Trust",910 2nd Avenue,Upstairs,910 2ND AVE,UPSTAIRS,,,,review,Unit copied from separate source field; review its type
+874,2025-0873,1209,Estill Avenue,,Stephen & Denise Mennella,1209 Estill Avenue,,1209 ESTILL AVE,,,,,normalized,
+875,2025-0874,34,Van Horn,1,"Reptar, LLC",34 Van Horn,1,34 VAN HORN,1,,,,review,Unit copied from separate source field; review its type
+876,2025-0875,34,Van Horn,2,"Reptar, LLC",34 Van Horn,2,34 VAN HORN,2,,,,review,Unit copied from separate source field; review its type
+877,2025-0876,34,Van Horn,3,"Reptar, LLC",34 Van Horn,3,34 VAN HORN,3,,,,review,Unit copied from separate source field; review its type
+878,2025-0877,13,Izlar Avenue,,Jake Patrick,13 Izlar Avenue,,13 IZLAR AVE,,,,,normalized,
+879,2025-0878,16,Izlar Avenue,,Peach Door Properties LLC,16 Izlar Avenue,,16 IZLAR AVE,,,,,normalized,
+880,2025-0879,404,Butler Avenue,221A,Royce McCrary/Keri Martin,404 Butler Avenue,221A,404 BUTLER AVE,221A,,,,review,Unit copied from separate source field; review its type
+881,2025-0880,404,Butler Avenue,221B,Royce McCrary/Keri Martin,404 Butler Avenue,221B,404 BUTLER AVE,221B,,,,review,Unit copied from separate source field; review its type
+882,2025-0881,170,Lewis Avenue,,Cheryl & Hollis Clark,170 Lewis Avenue,,170 LEWIS AVE,,,,,normalized,
+883,2025-0882,15,Izlar Avenue,,Michael Kirven,15 Izlar Avenue,,15 IZLAR AVE,,,,,normalized,
+884,2025-0883,1505,Miller Avenue,,James & Steve Elzinga,1505 Miller Avenue,,1505 MILLER AVE,,,,,normalized,
+885,2025-0884,3,15th Street,308,Jason Motter,3 15th Street,308,3 15TH ST,308,,,,review,Unit copied from separate source field; review its type
+886,2025-0885,2,17th Street,3,Randall Hock,2 17th Street,3,2 17TH ST,3,,,,review,Unit copied from separate source field; review its type
+887,2025-0886,1403,Jones Avenue,A,"JRM Savannah Holdings, LLC",1403 Jones Avenue,A,1403 JONES AVE,A,,,,review,Unit copied from separate source field; review its type
+888,2025-0887,1403,Jones Avenue,B,"JRM Savannah Holdings, LLC",1403 Jones Avenue,B,1403 JONES AVE,B,,,,review,Unit copied from separate source field; review its type
+889,2025-0888,404,Butler Avenue,616,MM Tybee Beach LLC,404 Butler Avenue,616,404 BUTLER AVE,616,,,,review,Unit copied from separate source field; review its type
+890,2025-0889,3,15th Street,108,Michael & Lara Hall,3 15th Street,108,3 15TH ST,108,,,,review,Unit copied from separate source field; review its type
+891,2025-0890,3,15th Street,103,Beeler Holdings LLC,3 15th Street,103,3 15TH ST,103,,,,review,Unit copied from separate source field; review its type
+892,2025-0891,9,17th Place ,2B,Christina Filipescu,9 17th Place,2B,9 17TH PL,2B,,,,review,Unit copied from separate source field; review its type
+893,2025-0892,18,Silver Avenue,5,Beeler Holdings LLC,18 Silver Avenue,5,18 SILVER AVE,5,,,,review,Unit copied from separate source field; review its type
+894,2025-0893,26,Atlantic Avenue,106,Beeler Holdings LLC,26 Atlantic Avenue,106,26 ATLANTIC AVE,106,,,,review,Unit copied from separate source field; review its type
+895,2025-0894,1303,Butler Avenue,UPPER,"The Splash Inn, LLC",1303 Butler Avenue,UPPER,1303 BUTLER AVE,UPPER,,,,review,Unit copied from separate source field; review its type
+896,2025-0895,1303,Butler Avenue,LOWER,"The Splash Inn, LLC",1303 Butler Avenue,LOWER,1303 BUTLER AVE,LOWER,,,,review,Unit copied from separate source field; review its type
+897,2025-0896,1217,Bay Street,209A,"Jeremy, Kris, Yavonne & Huelsmann",1217 Bay Street,209A,1217 BAY ST,209A,,,,review,Unit copied from separate source field; review its type
+898,2025-0897,85,Van Horn,5C,Roberta & Albert Muehlhaus,85 Van Horn,5C,85 VAN HORN,5C,,,,review,Unit copied from separate source field; review its type
+899,2025-0898,1217,Bay Street,210A,Luann Cooperrider,1217 Bay Street,210A,1217 BAY ST,210A,,,,review,Unit copied from separate source field; review its type
+900,2025-0899,9,Center Street,A,Albert Zulliger,9 Center Street,A,9 CENTER ST,A,,,,review,Unit copied from separate source field; review its type
+901,2025-0900,9,Center Street,B,Albert Zulliger,9 Center Street,B,9 CENTER ST,B,,,,review,Unit copied from separate source field; review its type
+902,2025-0901,1611,Jones Avenue,,JLT Corporation,1611 Jones Avenue,,1611 JONES AVE,,,,,normalized,
+903,2025-0902,1207,6th Avenue,,Robert Bubser,1207 6th Avenue,,1207 6TH AVE,,,,,normalized,
+904,2025-0903,301,10th Street,,Henry Morgan GST Trust,301 10th Street,,301 10TH ST,,,,,normalized,
+905,2025-0904,6,11th Terrace,,"Six Eleventh Terrace, LLC",6 11th Terrace,,6 11TH TER,,,,,normalized,
+906,2025-0905,143,Lewis Avenue,,Sarah Powers,143 Lewis Avenue,,143 LEWIS AVE,,,,,normalized,
+907,2025-0906,1316,Venetian Drive,,Anne Seeger,1316 Venetian Drive,,1316 VENETIAN DR,,,,,normalized,
+908,2025-0907,13,18th Street,,"ATTA Properties, LLC",13 18th Street,,13 18TH ST,,,,,normalized,
+909,2025-0908,1,3rd Street,9,"Riviera Holdings, LLC",1 3rd Street,9,1 3RD ST,9,,,,review,Unit copied from separate source field; review its type
+910,2025-0909,404,Butler Avenue,231,"Riviera Holdings, LLC",404 Butler Avenue,231,404 BUTLER AVE,231,,,,review,Unit copied from separate source field; review its type
+911,2025-0910,404,Butler Avenue,115,Patsy Smith,404 Butler Avenue,115,404 BUTLER AVE,115,,,,review,Unit copied from separate source field; review its type
+912,2025-0911,4,Naylor Lane,,Wynn Martin,4 Naylor Lane,,4 NAYLOR LN,,,,,normalized,
+913,2025-0912,16,Tybrisa Street,227,Cline Reyes Properties LLC,16 Tybrisa Street,227,16 TYBRISA ST,227,,,,review,Unit copied from separate source field; review its type
+914,2025-0913,5,11th Terrace,,"Tide The Knot, LLC",5 11th Terrace,,5 11TH TER,,,,,normalized,
+915,2025-0914,3,15th Street,302,Randolph Chu,3 15th Street,302,3 15TH ST,302,,,,review,Unit copied from separate source field; review its type
+916,2025-0915,23,Atlantic Avenue,A,Robert Glissom Trust,23 Atlantic Avenue,A,23 ATLANTIC AVE,A,,,,review,Unit copied from separate source field; review its type
+917,2025-0916,23,Atlantic Avenue,B,Robert Glissom Trust,23 Atlantic Avenue,B,23 ATLANTIC AVE,B,,,,review,Unit copied from separate source field; review its type
+918,2025-0917,23,Atlantic Avenue,C,Robert Glissom Trust,23 Atlantic Avenue,C,23 ATLANTIC AVE,C,,,,review,Unit copied from separate source field; review its type
+919,2025-0918,23,Atlantic Avenue,D,Robert Glissom Trust,23 Atlantic Avenue,D,23 ATLANTIC AVE,D,,,,review,Unit copied from separate source field; review its type
+920,2025-0919,23,Atlantic Avenue,E,Robert Glissom Trust,23 Atlantic Avenue,E,23 ATLANTIC AVE,E,,,,review,Unit copied from separate source field; review its type
+921,2025-0920,1205,Bay Street,,1205 Bay LLC,1205 Bay Street,,1205 BAY ST,,,,,normalized,
+922,2025-0921,12,Van Horn,B,Elizabeth McCloat,12 Van Horn,B,12 VAN HORN,B,,,,review,Unit copied from separate source field; review its type
+923,2025-0922,1416,Chatham Avenue,,Joey & Jennifer Molina,1416 Chatham Avenue,,1416 CHATHAM AVE,,,,,normalized,
+924,2025-0923,116,Butler Avenue,A,Jerome Portman,116 Butler Avenue,A,116 BUTLER AVE,A,,,,review,Unit copied from separate source field; review its type
+925,2025-0924,4,11th Place,,4 Tybee Straits LLC,4 11th Place,,4 11TH PL,,,,,normalized,
+926,2025-0925,8,Gabby Lane,,Donna & Michael Gruber,8 Gabby Lane,,8 GABBY LN,,,,,normalized,
+927,2025-0926,118,Butler Avenue,,Raul Buelvas,118 Butler Avenue,,118 BUTLER AVE,,,,,normalized,
+928,2025-0927,4,2nd Avenue,,Heaven by the Sea LLC,4 2nd Avenue,,4 2ND AVE,,,,,normalized,
+929,2025-0928,404,Butler Avenue,233,Don Flanders,404 Butler Avenue,233,404 BUTLER AVE,233,,,,review,Unit copied from separate source field; review its type
+930,2025-0929,3,15th Street,208,Ann Crowder,3 15th Street,208,3 15TH ST,208,,,,review,Unit copied from separate source field; review its type
+931,2025-0930,1509,Chatham Avenue,,Garry L Carls Trustee,1509 Chatham Avenue,,1509 CHATHAM AVE,,,,,normalized,
+932,2025-0931,1,13th Street,,Pamela Cohen,1 13th Street,,1 13TH ST,,,,,normalized,
+933,2025-0932,7,Ocean View Court,103,Southcoast Holdings LLC,7 Ocean View Court,103,7 OCEAN VIEW CT,103,,,,review,Unit copied from separate source field; review its type
+934,2025-0933,3,Palmwood Street,,3 Palmwood LLC,3 Palmwood Street,,3 PALMWOOD ST,,,,,normalized,
+935,2025-0934,1209,Bay Street,,Tybee Sebatical LLC,1209 Bay Street,,1209 BAY ST,,,,,normalized,
+936,2025-0935,1,3rd Street,6,Chad Harrod,1 3rd Street,6,1 3RD ST,6,,,,review,Unit copied from separate source field; review its type
+937,2025-0936,102,Gen George Marshall Blvd,,Norwegian Mountaineers Beach Retreat LLC,102 Gen George Marshall Blvd,,102 GEN GEORGE MARSHALL BLVD,,,,,normalized,
+938,2025-0937,13,Silver Avenue,C,Lee Sikes,13 Silver Avenue,C,13 SILVER AVE,C,,,,review,Unit copied from separate source field; review its type
+939,2025-0938,13,Silver Avenue,D,Lee Sikes,13 Silver Avenue,D,13 SILVER AVE,D,,,,review,Unit copied from separate source field; review its type
+940,2025-0939,85,Van Horn,38B,Ronald Martin,85 Van Horn,38B,85 VAN HORN,38B,,,,review,Unit copied from separate source field; review its type
+941,2025-0940,209,5th Avenue,B,Lani Graham,209 5th Avenue,B,209 5TH AVE,B,,,,review,Unit copied from separate source field; review its type
+942,2025-0941,19,Pulaski Street,,"Evelyn Ballinger, LLC",19 Pulaski Street,,19 PULASKI ST,,,,,normalized,
+943,2025-0942,65,Captains View,,Bruce & Karen Davidson,65 Captains View,,65 CAPTAINS VW,,,,,normalized,
+944,2025-0943,8,19th Street,,Jennifer & Mark Sims,8 19th Street,,8 19TH ST,,,,,normalized,
+945,2025-0944,55,Captains View,,Kathryn & Jeffrey Rickman,55 Captains View,,55 CAPTAINS VW,,,,,normalized,
+946,2025-0945,1716,Chatham Avenue,,Helen & Dave Bartlett,1716 Chatham Avenue,,1716 CHATHAM AVE,,,,,normalized,
+947,2025-0946,59,Captains View,,Thomas McGinnis,59 Captains View,,59 CAPTAINS VW,,,,,normalized,
+948,2025-0947,1,2nd Terrace,,Elizabeth Powell,1 2nd Terrace,,1 2ND TER,,,,,normalized,
+949,2025-0948,3,18th Place,B,Barefoot Boys Beach House LLC,3 18th Place,B,3 18TH PL,B,,,,review,Unit copied from separate source field; review its type
+950,2025-0949,1417,2nd Avenue,,Cynthia & Robert Harris,1417 2nd Avenue,,1417 2ND AVE,,,,,normalized,
+951,2025-0950,214,Butler Avenue,305,Pawley Norwood Living Trust,214 Butler Avenue,305,214 BUTLER AVE,305,,,,review,Unit copied from separate source field; review its type
+952,2025-0951,8,13th Terrace,,Bridget Lipman,8 13th Terrace,,8 13TH TER,,,,,normalized,
+953,2025-0952,510,Butler Avenue,A,"Wilco Management Group, LLC",510 Butler Avenue,A,510 BUTLER AVE,A,,,,review,Unit copied from separate source field; review its type
+954,2025-0953,3,10th Street,,Elizabeth & Thomas Shook,3 10th Street,,3 10TH ST,,,,,normalized,
+955,2025-0954,26,Atlantic Avenue,104,Alicia Ladd,26 Atlantic Avenue,104,26 ATLANTIC AVE,104,,,,review,Unit copied from separate source field; review its type
+956,2025-0955,701,Railwood Lane,,Elizabeth Witter,701 Railwood Lane,,701 RAILWOOD LN,,,,,normalized,
+957,2025-0956,9,13th Street,B,"JDG, LLC",9 13th Street,B,9 13TH ST,B,,,,review,Unit copied from separate source field; review its type
+958,2025-0957,108,Butler Avenue,B,Jennifer Hester,108 Butler Avenue,B,108 BUTLER AVE,B,,,,review,Unit copied from separate source field; review its type
+959,2025-0958,1609,Strand Avenue,304,A. Carter Clements,1609 Strand Avenue,304,1609 STRAND AVE,304,,,,review,Unit copied from separate source field; review its type
+960,2025-0959,1704,Inlet Avenue,,Wave Call LLC,1704 Inlet Avenue,,1704 INLET AVE,,,,,normalized,
+961,2025-0960,85,Van Horn,9A,Bruce Davidson,85 Van Horn,9A,85 VAN HORN,9A,,,,review,Unit copied from separate source field; review its type
+962,2025-0961,5,2nd Street,A,Susan Gore,5 2nd Street,A,5 2ND ST,A,,,,review,Unit copied from separate source field; review its type
+963,2025-0962,16,18th Street,,Gordon & Katherine Cobb,16 18th Street,,16 18TH ST,,,,,normalized,
+964,2025-0963,1,18th Street,UPPER,Stayce Jarrell,1 18th Street,UPPER,1 18TH ST,UPPER,,,,review,Unit copied from separate source field; review its type
+965,2025-0964,1,18th Street,LOWER,Stayce Jarrell,1 18th Street,LOWER,1 18TH ST,LOWER,,,,review,Unit copied from separate source field; review its type
+966,2025-0965,7,Ocean View Court,302,Annette & Erik Deadwyler,7 Ocean View Court,302,7 OCEAN VIEW CT,302,,,,review,Unit copied from separate source field; review its type
+967,2025-0966,2,2nd Avenue,,"Villa by the sea, LLC",2 2nd Avenue,,2 2ND AVE,,,,,normalized,
+968,2025-0967,5,Ocean View Court,A,Joanie's Dream LLC,5 Ocean View Court,A,5 OCEAN VIEW CT,A,,,,review,Unit copied from separate source field; review its type
+969,2025-0968,85,Van Horn,36B,Paula Massey,85 Van Horn,36B,85 VAN HORN,36B,,,,review,Unit copied from separate source field; review its type
+970,2025-0969,117,Cedarwood Drive,,"Simmons Real Estate Holdings, LLC",117 Cedarwood Drive,,117 CEDARWOOD DR,,,,,normalized,
+971,2025-0970,404,Butler Avenue,634,Judith Clark,404 Butler Avenue,634,404 BUTLER AVE,634,,,,review,Unit copied from separate source field; review its type
+972,2025-0971,1415,Butler Avenue,11,"Vincentia Civello & Joe LaBarba, Nuovo Investments",1415 Butler Avenue,11,1415 BUTLER AVE,11,,,,review,Unit copied from separate source field; review its type
+973,2025-0972,404,Butler Avenue,331,Margaret Michaelis,404 Butler Avenue,331,404 BUTLER AVE,331,,,,review,Unit copied from separate source field; review its type
+974,2025-0973,1508,Butler Avenue,118,Charles & Patricia McCuen,1508 Butler Avenue,118,1508 BUTLER AVE,118,,,,review,Unit copied from separate source field; review its type
+975,2025-0974,114,Butler Avenue,A,Audrey Casey,114 Butler Avenue,A,114 BUTLER AVE,A,,,,review,Unit copied from separate source field; review its type
+976,2025-0975,1508,Butler Avenue,119,Charissa & Mathew Cain,1508 Butler Avenue,119,1508 BUTLER AVE,119,,,,review,Unit copied from separate source field; review its type
+977,2025-0976,1415,Butler Avenue,5,Fay Brown,1415 Butler Avenue,5,1415 BUTLER AVE,5,,,,review,Unit copied from separate source field; review its type
+978,2025-0977,5,17th Place ,4A,George & PaigeWord,5 17th Place,4A,5 17TH PL,4A,,,,review,Unit copied from separate source field; review its type
+979,2025-0978,1508,Butler Avenue,317,Joel & Carrie McKinney,1508 Butler Avenue,317,1508 BUTLER AVE,317,,,,review,Unit copied from separate source field; review its type
+980,2025-0979,1203,Miller Avenue,,Tamesha Jenkins,1203 Miller Avenue,,1203 MILLER AVE,,,,,normalized,
+981,2025-0980,3,15th Street,105,Stephen Bunker,3 15th Street,105,3 15TH ST,105,,,,review,Unit copied from separate source field; review its type
+982,2025-0981,7,19th Street,,"JRM Savannah Holdings, LLC",7 19th Street,,7 19TH ST,,,,,normalized,
+983,2025-0982,404,Butler Avenue,311,Royce McCrary/Keri Martin,404 Butler Avenue,311,404 BUTLER AVE,311,,,,review,Unit copied from separate source field; review its type
+984,2025-0983,517,Butler Avenue,,JRM Savannah Holdings LLC,517 Butler Avenue,,517 BUTLER AVE,,,,,normalized,
+985,2025-0984,1201,Jones Avenue,,Cynthia & Matthew Toole,1201 Jones Avenue,,1201 JONES AVE,,,,,normalized,
+986,2025-0985,5,Pearwood Street,,"Fort Screven Rec Hall, LLC",5 Pearwood Street,,5 PEARWOOD ST,,,,,normalized,
+987,2025-0986,1803,Butler Avenue,,Pelicans Landing of Tybee LLC,1803 Butler Avenue,,1803 BUTLER AVE,,,,,normalized,
+988,2025-0987,7,2nd Street,,Viola E Buford Family Limited Partnership,7 2nd Street,,7 2ND ST,,,,,normalized,
+989,2025-0988,1508,Butler Avenue,120,Max Squires,1508 Butler Avenue,120,1508 BUTLER AVE,120,,,,review,Unit copied from separate source field; review its type
+990,2025-0989,26,Atlantic Avenue,206,Gordana Lovreckovic,26 Atlantic Avenue,206,26 ATLANTIC AVE,206,,,,review,Unit copied from separate source field; review its type
+991,2025-0990,214,Butler Avenue,110,Monica Greenwell,214 Butler Avenue,110,214 BUTLER AVE,110,,,,review,Unit copied from separate source field; review its type
+992,2025-0991,8,Silver Avenue,4,Scott & Kim Maurer,8 Silver Avenue,4,8 SILVER AVE,4,,,,review,Unit copied from separate source field; review its type
+993,2025-0992,16,Atlantic Avenue,8,Cheryl & Robert Herring,16 Atlantic Avenue,8,16 ATLANTIC AVE,8,,,,review,Unit copied from separate source field; review its type
+994,2025-0993,1707,Butler Avenue,,James & Lisa Harper,1707 Butler Avenue,,1707 BUTLER AVE,,,,,normalized,
+995,2025-0994,1217,Bay Street,101B,Steve & Jan Sheibley,1217 Bay Street,101B,1217 BAY ST,101B,,,,review,Unit copied from separate source field; review its type
+996,2025-0995,1014,2nd Avenue,,Mary Nadeau,1014 2nd Avenue,,1014 2ND AVE,,,,,normalized,
+997,2025-0996,1608,Jones Avenue,14,1608 Jones Ave. #14 LLC,1608 Jones Avenue,14,1608 JONES AVE,14,,,,review,Unit copied from separate source field; review its type
+998,2025-0997,703,1st Street,,703 1st Street LLC,703 1st Street,,703 1ST ST,,,,,normalized,
+999,2025-0998,4,9th Street,,Jane Feiler,4 9th Street,,4 9TH ST,,,,,normalized,
+1000,2025-0999,5,Fishermans Walk,A,Brian & Connie Bell,5 Fishermans Walk,A,5 FISHERMANS WALK,A,,,,review,Unit copied from separate source field; review its type
+1001,2025-1000,4,12th Street,B,Denise & Jack McKlveen,4 12th Street,B,4 12TH ST,B,,,,review,Unit copied from separate source field; review its type
+1002,2025-1001,405,Miller Lane,D,James Hamilton,405 Miller Lane,D,405 MILLER LN,D,,,,review,Unit copied from separate source field; review its type
+1003,2025-1002,1603,Lovell Avenue,Lower,William Chance III,1603 Lovell Avenue,Lower,1603 LOVELL AVE,LOWER,,,,review,Unit copied from separate source field; review its type
+1004,2025-1003,1217,Bay Street,130A,Jae & Kale Gosney,1217 Bay Street,130A,1217 BAY ST,130A,,,,review,Unit copied from separate source field; review its type
+1005,2025-1004,609,2nd Avenue,,Ryan Anderson,609 2nd Avenue,,609 2ND AVE,,,,,normalized,
+1006,2025-1005,25,Officers Row,,Courtney Small,25 Officers Row,,25 OFFICERS ROW,,,,,normalized,
+1007,2025-1006,1,15th Street,301,Link Properties,1 15th Street,301,1 15TH ST,301,,,,review,Unit copied from separate source field; review its type
+1008,2025-1007,2,Railwood Avenue,,Harmony Three LLC,2 Railwood Avenue,,2 RAILWOOD AVE,,,,,normalized,
+1009,2025-1008,25,Gulick Street,,Harmony Three LLC,25 Gulick Street,,25 GULICK ST,,,,,normalized,
+1010,2025-1009,1017,Lovell Avenue,,Amy Thompson,1017 Lovell Avenue,,1017 LOVELL AVE,,,,,normalized,
+1011,2025-1010,2,Lullwater Road,,Wendi Bare,2 Lullwater Road,,2 LULLWATER RD,,,,,normalized,
+1012,2025-1011,101,19th Street,,"JRM Savannah Holdings, LLC",101 19th Street,,101 19TH ST,,,,,normalized,
+1013,2025-1012,15,Shirley Road,,Richard Faulkner Jr.,15 Shirley Road,,15 SHIRLEY RD,,,,,normalized,
+1014,2025-1013,604,Butler Avenue,,"Desginer Finishes by Amy, LLC",604 Butler Avenue,,604 BUTLER AVE,,,,,normalized,
+1015,2025-1014,705,2nd Avenue,,Martha Meares Etal,705 2nd Avenue,,705 2ND AVE,,,,,normalized,
+1016,2025-1015,85,Van Horn,16B,Charles & Jacqueline Groover,85 Van Horn,16B,85 VAN HORN,16B,,,,review,Unit copied from separate source field; review its type
+1017,2025-1016,1609,Strand Avenue,101,Michael & Beverly Powers,1609 Strand Avenue,101,1609 STRAND AVE,101,,,,review,Unit copied from separate source field; review its type
+1018,2025-1017,1609,Strand Avenue,103,"1609 Strand 103, LLC",1609 Strand Avenue,103,1609 STRAND AVE,103,,,,review,Unit copied from separate source field; review its type
+1019,2025-1018,1705,Strand Avenue,6,Linda Abbott,1705 Strand Avenue,6,1705 STRAND AVE,6,,,,review,Unit copied from separate source field; review its type
+1020,2025-1019,1705,Strand Avenue,5,Christina Toomer,1705 Strand Avenue,5,1705 STRAND AVE,5,,,,review,Unit copied from separate source field; review its type
+1021,2025-1020,3,17th Street,2,Jolley Broughton Derrick & Marilyn,3 17th Street,2,3 17TH ST,2,,,,review,Unit copied from separate source field; review its type
+1022,2025-1021,3,17th Street,6,Amy & Tracey Tanner,3 17th Street,6,3 17TH ST,6,,,,review,Unit copied from separate source field; review its type
+1023,2025-1022,18,Silver Avenue,7,Bruce Eaton,18 Silver Avenue,7,18 SILVER AVE,7,,,,review,Unit copied from separate source field; review its type
+1024,2025-1023,85,Van Horn,19C,Cory & Barbara Skidmore,85 Van Horn,19C,85 VAN HORN,19C,,,,review,Unit copied from separate source field; review its type
+1025,2025-1024,85,Van Horn,28B,Edward & Francesca Harrington,85 Van Horn,28B,85 VAN HORN,28B,,,,review,Unit copied from separate source field; review its type
+1026,2025-1025,1217,Bay Street,309C,"Poetry & Politics, LLC",1217 Bay Street,309C,1217 BAY ST,309C,,,,review,Unit copied from separate source field; review its type
+1027,2025-1026,404,Butler Avenue,113,Debby & Fred Yeager,404 Butler Avenue,113,404 BUTLER AVE,113,,,,review,Unit copied from separate source field; review its type
+1028,2025-1027,404,Butler Avenue,421,The Estate Of Betty T Chartier,404 Butler Avenue,421,404 BUTLER AVE,421,,,,review,Unit copied from separate source field; review its type
+1029,2025-1028,1209,2nd Avenue,,Amanda Montford & Kenneth Linton,1209 2nd Avenue,,1209 2ND AVE,,,,,normalized,
+1030,2025-1029,1210,2nd Avenue,,Adam & Katie Brewer,1210 2nd Avenue,,1210 2ND AVE,,,,,normalized,
+1031,2025-1030,11,10th Street,B,Jay & Karen Simpson,11 10th Street,B,11 10TH ST,B,,,,review,Unit copied from separate source field; review its type
+1032,2025-1031,709,2nd Avenue,,JTH Holdings LLC,709 2nd Avenue,,709 2ND AVE,,,,,normalized,
+1033,2025-1032,148,South Campbell Avenue,,Amy Yoham,148 South Campbell Avenue,,148 S CAMPBELL AVE,,,,,normalized,
+1034,2025-1033,4,Cedarwood Avenue,,Ben & Amanda Sellers,4 Cedarwood Avenue,,4 CEDARWOOD AVE,,,,,normalized,
+1035,2025-1034,85,Van Horn,33A,"Skelton Carrico Properties, LLC",85 Van Horn,33A,85 VAN HORN,33A,,,,review,Unit copied from separate source field; review its type
+1036,2025-1035,10,10th Terrace,,Mullet Enterprises LLC,10 10th Terrace,,10 10TH TER,,,,,normalized,
+1037,2025-1036,610,Miller Avenue,,Arthur & Dinah Mortell,610 Miller Avenue,,610 MILLER AVE,,,,,normalized,
+1038,2025-1037,2,11th Terrace,,Barbara Hoffman,2 11th Terrace,,2 11TH TER,,,,,normalized,
+1039,2025-1038,11,9th Street,,Thomas Hollis,11 9th Street,,11 9TH ST,,,,,normalized,
+1040,2025-1039,6,Shipwatch Lane,,"Beechy Magic Rentals, LLC",6 Shipwatch Lane,,6 SHIPWATCH LN,,,,,normalized,
+1041,2025-1040,1217,6th Avenue,,William Burrell,1217 6th Avenue,,1217 6TH AVE,,,,,normalized,
+1042,2025-1041,1103,Bay Street,A,"Andrew, Zea, & Mila Weigel",1103 Bay Street,A,1103 BAY ST,A,,,,review,Unit copied from separate source field; review its type
+1043,2025-1042,6,13th Street,A,The Cool Coconut LLC,6 13th Street,A,6 13TH ST,A,,,,review,Unit copied from separate source field; review its type
+1044,2025-1043,4,Shipwatch Lane,,Three Palms LLC,4 Shipwatch Lane,,4 SHIPWATCH LN,,,,,normalized,
+1045,2025-1044,202,Miller Avenue,,Michael & Pamela Arledge,202 Miller Avenue,,202 MILLER AVE,,,,,normalized,
+1046,2025-1045,609,Lovell Avenue,,Helen Marshall,609 Lovell Avenue,,609 LOVELL AVE,,,,,normalized,
+1047,2025-1046,1217,Bay Street,110A,James Flanagan,1217 Bay Street,110A,1217 BAY ST,110A,,,,review,Unit copied from separate source field; review its type
+1048,2025-1047,1217,Bay Street,213A,James Flanagan,1217 Bay Street,213A,1217 BAY ST,213A,,,,review,Unit copied from separate source field; review its type
+1049,2025-1048,404,2nd Street,,Lindsey Clark,404 2nd Street,,404 2ND ST,,,,,normalized,
+1050,2025-1049,1217,Bay Street,312B,Judith Gunnells,1217 Bay Street,312B,1217 BAY ST,312B,,,,review,Unit copied from separate source field; review its type
+1051,2025-1050,1111,Bay Street,C,Tybee Southern Bell LLC,1111 Bay Street,C,1111 BAY ST,C,,,,review,Unit copied from separate source field; review its type
+1052,2025-1051,18,Silver Avenue,3,"The Donahue Group, LLC/Timothy Donatue",18 Silver Avenue,3,18 SILVER AVE,3,,,,review,Unit copied from separate source field; review its type
+1053,2025-1052,1105,Bay Street,C,Lauren & Douglas Weaver,1105 Bay Street,C,1105 BAY ST,C,,,,review,Unit copied from separate source field; review its type
+1054,2025-1053,1217,Bay Street,203C,Mountain & Surf LLC,1217 Bay Street,203C,1217 BAY ST,203C,,,,review,Unit copied from separate source field; review its type
+1055,2025-1054,1,3rd Street,3,Mary Tinley,1 3rd Street,3,1 3RD ST,3,,,,review,Unit copied from separate source field; review its type
+1056,2025-1055,16,12th Place,B,Lori Farrell,16 12th Place,B,16 12TH PL,B,,,,review,Unit copied from separate source field; review its type
+1057,2025-1056,4,Village Place ,A,4A Village Place LLC,4 Village Place,A,4 VILLAGE PL,A,,,,review,Unit copied from separate source field; review its type
+1058,2025-1057,6,Village Place ,B,Julia Hendon,6 Village Place,B,6 VILLAGE PL,B,,,,review,Unit copied from separate source field; review its type
+1059,2025-1058,9,12th Street,,Summey Orr,9 12th Street,,9 12TH ST,,,,,normalized,
+1060,2025-1059,1305,Jones Avenue,,La Pan Melvine E. La Pan Majorie E.,1305 Jones Avenue,,1305 JONES AVE,,,,,normalized,
+1061,2025-1060,5,Taylor Street,,James & Cynthia White,5 Taylor Street,,5 TAYLOR ST,,,,,normalized,
+1062,2025-1061,6,Bay View Lane,,David Tessier,6 Bay View Lane,,6 BAY VIEW LN,,,,,normalized,
+1063,2025-1062,1217,Bay Street,104A,Judith Gunnells,1217 Bay Street,104A,1217 BAY ST,104A,,,,review,Unit copied from separate source field; review its type
+1064,2025-1063,210,Eagles Nest Lane,,210 Eagles Nest Lane LLC,210 Eagles Nest Lane,,210 EAGLES NEST LN,,,,,normalized,
+1065,2025-1064,15,17th Street,,"EMJ Strother Properties, LLLP",15 17th Street,,15 17TH ST,,,,,normalized,
+1066,2025-1065,1609,Strand Avenue,204,Denise & Jack McKlveen,1609 Strand Avenue,204,1609 STRAND AVE,204,,,,review,Unit copied from separate source field; review its type
+1067,2025-1066,404,Butler Avenue,237,"404-237 Butler, LLC",404 Butler Avenue,237,404 BUTLER AVE,237,,,,review,Unit copied from separate source field; review its type
+1068,2025-1067,5,17th Place ,1A,Selena & Christopher Moore,5 17th Place,1A,5 17TH PL,1A,,,,review,Unit copied from separate source field; review its type
+1069,2025-1068,112,Butler Avenue,C,Krista & Jason Waugh,112 Butler Avenue,C,112 BUTLER AVE,C,,,,review,Unit copied from separate source field; review its type
+1070,2025-1069,404,Butler Avenue,705,"JWH Bedard, LLC",404 Butler Avenue,705,404 BUTLER AVE,705,,,,review,Unit copied from separate source field; review its type
+1071,2025-1070,404,Butler Avenue,701,Stuart & Sara Milner,404 Butler Avenue,701,404 BUTLER AVE,701,,,,review,Unit copied from separate source field; review its type
+1072,2025-1071,3,17th Street,1,Nancy Overstreet,3 17th Street,1,3 17TH ST,1,,,,review,Unit copied from separate source field; review its type
+1073,2025-1072,1217,Bay Street,318A,Ray Lincoln,1217 Bay Street,318A,1217 BAY ST,318A,,,,review,Unit copied from separate source field; review its type
+1074,2025-1073,1217,Bay Street,304A,Amelia Siokos,1217 Bay Street,304A,1217 BAY ST,304A,,,,review,Unit copied from separate source field; review its type
+1075,2025-1074,1217,Bay Street,216A,Wendy Lilly-Bare,1217 Bay Street,216A,1217 BAY ST,216A,,,,review,Unit copied from separate source field; review its type
+1076,2025-1075,85,Van Horn,30A,Barbara Hayes,85 Van Horn,30A,85 VAN HORN,30A,,,,review,Unit copied from separate source field; review its type
+1077,2025-1076,85,Van Horn,36A,Jeff & Julie Diamond,85 Van Horn,36A,85 VAN HORN,36A,,,,review,Unit copied from separate source field; review its type
+1078,2025-1077,85,Van Horn,38A,Jayne Rutherford,85 Van Horn,38A,85 VAN HORN,38A,,,,review,Unit copied from separate source field; review its type
+1079,2025-1078,714,2nd Avenue,,Doug & Tracie Fleming,714 2nd Avenue,,714 2ND AVE,,,,,normalized,
+1080,2025-1079,214,Butler Avenue,102,Gregory Heston,214 Butler Avenue,102,214 BUTLER AVE,102,,,,review,Unit copied from separate source field; review its type
+1081,2025-1080,214,Butler Avenue,107,"Page Tybee, LLC",214 Butler Avenue,107,214 BUTLER AVE,107,,,,review,Unit copied from separate source field; review its type
+1082,2025-1081,214,Butler Avenue,309,"Tybee Desoto 309, LLC",214 Butler Avenue,309,214 BUTLER AVE,309,,,,review,Unit copied from separate source field; review its type
+1083,2025-1082,1217,Bay Street,307C,Even & Sarah Porter,1217 Bay Street,307C,1217 BAY ST,307C,,,,review,Unit copied from separate source field; review its type
+1084,2025-1083,404,Butler Avenue,435,James & Deborah Garvin,404 Butler Avenue,435,404 BUTLER AVE,435,,,,review,Unit copied from separate source field; review its type
+1085,2025-1084,3,15th Street,109,Susan & Glenn Properties,3 15th Street,109,3 15TH ST,109,,,,review,Unit copied from separate source field; review its type
+1086,2025-1085,1415,Butler Avenue,6,Dylan Wanser,1415 Butler Avenue,6,1415 BUTLER AVE,6,,,,review,Unit copied from separate source field; review its type
+1087,2025-1086,1415,Butler Avenue,15,Ellen Arce,1415 Butler Avenue,15,1415 BUTLER AVE,15,,,,review,Unit copied from separate source field; review its type
+1088,2025-1087,1415,Butler Avenue,20,"Visionlee Properties, LLC",1415 Butler Avenue,20,1415 BUTLER AVE,20,,,,review,Unit copied from separate source field; review its type
+1089,2025-1088,1217,Bay Street,201C,Jason & Kelly Mulzer,1217 Bay Street,201C,1217 BAY ST,201C,,,,review,Unit copied from separate source field; review its type
+1090,2025-1089,1217,Bay Street,206C,"Ardmore Investors, LLC",1217 Bay Street,206C,1217 BAY ST,206C,,,,review,Unit copied from separate source field; review its type
+1091,2025-1090,1217,Bay Street,207C,"Ardmore Investors, LLC",1217 Bay Street,207C,1217 BAY ST,207C,,,,review,Unit copied from separate source field; review its type
+1092,2025-1091,1217,Bay Street,209C,Sandra Cook,1217 Bay Street,209C,1217 BAY ST,209C,,,,review,Unit copied from separate source field; review its type
+1093,2025-1092,16,12th Place,A,Allen & Grace Randolph,16 12th Place,A,16 12TH PL,A,,,,review,Unit copied from separate source field; review its type
+1094,2025-1093,85,Van Horn,19B,Steve & Kathy Van Wechel,85 Van Horn,19B,85 VAN HORN,19B,,,,review,Unit copied from separate source field; review its type
+1095,2025-1094,105,South Campbell Avenue,B,Beth & Dan Hegeman,105 South Campbell Avenue,B,105 S CAMPBELL AVE,B,,,,review,Unit copied from separate source field; review its type
+1096,2025-1095,1005,Bay Street,,Laurie Schweiger,1005 Bay Street,,1005 BAY ST,,,,,normalized,
+1097,2025-1096,1111,2nd Avenue,,Anne Nevil,1111 2nd Avenue,,1111 2ND AVE,,,,,normalized,
+1098,2025-1097,6,7th Street,,Paul & Connie Weber,6 7th Street,,6 7TH ST,,,,,normalized,
+1099,2025-1098,7,Ocean View Court,102,Lawrence & Wendy Schroeder,7 Ocean View Court,102,7 OCEAN VIEW CT,102,,,,review,Unit copied from separate source field; review its type
+1100,2025-1099,3,17th Street,8,Ellis Smith,3 17th Street,8,3 17TH ST,8,,,,review,Unit copied from separate source field; review its type
+1101,2025-1100,1701,Strand Avenue,5,Deepak & Vibha Bhagat,1701 Strand Avenue,5,1701 STRAND AVE,5,,,,review,Unit copied from separate source field; review its type
+1102,2025-1101,1217,Bay Street,215A,Carolyn Roof,1217 Bay Street,215A,1217 BAY ST,215A,,,,review,Unit copied from separate source field; review its type
+1103,2025-1102,1217,Bay Street,104C,Elizabeth Kustin,1217 Bay Street,104C,1217 BAY ST,104C,,,,review,Unit copied from separate source field; review its type
+1104,2025-1103,19,13th Street,UPPER,Joe & Martha Mathews,19 13th Street,UPPER,19 13TH ST,UPPER,,,,review,Unit copied from separate source field; review its type
+1105,2025-1104,19,13th Street,LOWER,Joe & Martha Mathews,19 13th Street,LOWER,19 13TH ST,LOWER,,,,review,Unit copied from separate source field; review its type
+1106,2025-1105,85,Van Horn,28A,Tony Nobles,85 Van Horn,28A,85 VAN HORN,28A,,,,review,Unit copied from separate source field; review its type
+1107,2025-1106,10,Center Terrace,,David & Beverly Kindred,10 Center Terrace,,10 CENTER TER,,,,,normalized,
+1108,2025-1107,214,Butler Avenue,210,Mary & Greg Jacobs,214 Butler Avenue,210,214 BUTLER AVE,210,,,,review,Unit copied from separate source field; review its type
+1109,2025-1108,214,Butler Avenue,310,Douglas Healey,214 Butler Avenue,310,214 BUTLER AVE,310,,,,review,Unit copied from separate source field; review its type
+1110,2025-1109,1217,Bay Street,102C,Brittany & Ross Bolden,1217 Bay Street,102C,1217 BAY ST,102C,,,,review,Unit copied from separate source field; review its type
+1111,2025-1110,1217,Bay Street,208C,Edward & Linda Edens,1217 Bay Street,208C,1217 BAY ST,208C,,,,review,Unit copied from separate source field; review its type
+1112,2025-1111,1217,Bay Street,305C,Carol Simmons,1217 Bay Street,305C,1217 BAY ST,305C,,,,review,Unit copied from separate source field; review its type
+1113,2025-1112,1217,Bay Street,306C,Arnold Robbins,1217 Bay Street,306C,1217 BAY ST,306C,,,,review,Unit copied from separate source field; review its type
+1114,2025-1113,404,Butler Avenue,425,"Bader & Sons Co. St Louis Properties, LLC",404 Butler Avenue,425,404 BUTLER AVE,425,,,,review,Unit copied from separate source field; review its type
+1115,2025-1114,11,Ocean View Court,C,"Tybee Lakes, LLC",11 Ocean View Court,C,11 OCEAN VIEW CT,C,,,,review,Unit copied from separate source field; review its type
+1116,2025-1115,1217,Bay Street,308B,Arnold Robbins,1217 Bay Street,308B,1217 BAY ST,308B,,,,review,Unit copied from separate source field; review its type
+1117,2025-1116,1217,Bay Street,208A,David Hiltabrand,1217 Bay Street,208A,1217 BAY ST,208A,,,,review,Unit copied from separate source field; review its type
+1118,2025-1117,404,Butler Avenue,323,Denise & Jack McKlveen,404 Butler Avenue,323,404 BUTLER AVE,323,,,,review,Unit copied from separate source field; review its type
+1119,2025-1118,1217,Bay Street,319A,Jeanette Bird ,1217 Bay Street,319A,1217 BAY ST,319A,,,,review,Unit copied from separate source field; review its type
+1120,2025-1119,1701,Strand Avenue,9,"Carden Rentals, LLC",1701 Strand Avenue,9,1701 STRAND AVE,9,,,,review,Unit copied from separate source field; review its type
+1121,2025-1120,3,Marsh Creek Cove,,Ben Jr. Upchurch & Cecile,3 Marsh Creek Cove,,3 MARSH CREEK CV,,,,,normalized,
+1122,2025-1121,11,13th Street,,Emily Stubbs & Joseph Stubbs III,11 13th Street,,11 13TH ST,,,,,normalized,
+1123,2025-1122,1312,Miller Avenue,A,Lujane & Dan Jones Jr.,1312 Miller Avenue,A,1312 MILLER AVE,A,,,,review,Unit copied from separate source field; review its type
+1124,2025-1123,6,Waterside Walk,,Steven & Elizabeth Novak,6 Waterside Walk,,6 WATERSIDE WALK,,,,,normalized,
+1125,2025-1124,16,6th Avenue,,Robert Clark II & Sarah Haddock,16 6th Avenue,,16 6TH AVE,,,,,normalized,
+1126,2025-1125,1711,Strand Avenue,A,"Habakkuk Group, LLC",1711 Strand Avenue,A,1711 STRAND AVE,A,,,,review,Unit copied from separate source field; review its type
+1127,2025-1126,1313,6th Avenue,,"MTS&E Properties, LLC",1313 6th Avenue,,1313 6TH AVE,,,,,normalized,
+1128,2025-1127,1603,Lovell Avenue,UPPER,William Chance III,1603 Lovell Avenue,UPPER,1603 LOVELL AVE,UPPER,,,,review,Unit copied from separate source field; review its type
+1129,2025-1128,1308,Lovell Avenue,,Lance Wilson,1308 Lovell Avenue,,1308 LOVELL AVE,,,,,normalized,
+1130,2025-1129,11,Teresa Lane,,Milagros Rivera,11 Teresa Lane,,11 TERESA LN,,,,,normalized,
+1131,2025-1130,5,17th Street,B,Diane Fitch,5 17th Street,B,5 17TH ST,B,,,,review,Unit copied from separate source field; review its type
+1132,2025-1131,1,Center Street,4,Naveed Aziz,1 Center Street,4,1 CENTER ST,4,,,,review,Unit copied from separate source field; review its type
+1133,2025-1132,1217,Bay Street,301B,Keith Crosby,1217 Bay Street,301B,1217 BAY ST,301B,,,,review,Unit copied from separate source field; review its type
+1134,2025-1133,602,13th Street,A,Joy Pohjalainen,602 13th Street,A,602 13TH ST,A,,,,review,Unit copied from separate source field; review its type
+1135,2025-1134,602,13th Street,B,Joy Pohjalainen,602 13th Street,B,602 13TH ST,B,,,,review,Unit copied from separate source field; review its type
+1136,2025-1135,149,South Campbell Avenue,A,"Sunset Hammock, LLC",149 South Campbell Avenue,A,149 S CAMPBELL AVE,A,,,,review,Unit copied from separate source field; review its type
+1137,2025-1136,110,Miller Avenue,,Michael & Judy Pennetti,110 Miller Avenue,,110 MILLER AVE,,,,,normalized,
+1138,2025-1137,20,Brewers Landing,,James & Ellen Deitrich,20 Brewers Landing,,20 BREWERS LNDG,,,,,normalized,
+1139,2025-1138,814,2nd Avenue,,"Tybee Mist, LLC",814 2nd Avenue,,814 2ND AVE,,,,,normalized,
+1140,2025-1139,1306,Lovell Avenue,,1306 Lovell Avenue LLC,1306 Lovell Avenue,,1306 LOVELL AVE,,,,,normalized,
+1141,2025-1140,1116,Jones Avenue,,Mike & Carol Schiering,1116 Jones Avenue,,1116 JONES AVE,,,,,normalized,
+1142,2025-1141,1505,Chatham Avenue,A,Ashley Bart,1505 Chatham Avenue,A,1505 CHATHAM AVE,A,,,,review,Unit copied from separate source field; review its type
+1143,2025-1142,1513,Lovell Avenue,,Little Tara LLC,1513 Lovell Avenue,,1513 LOVELL AVE,,,,,normalized,
+1144,2025-1143,10,Anderson Court,,Marsh-Mellow LLC,10 Anderson Court,,10 ANDERSON CT,,,,,normalized,
+1145,2025-1144,701,Jones Avenue,,The Colleen Carol Kelly Revocable Living Trust,701 Jones Avenue,,701 JONES AVE,,,,,normalized,
+1146,2025-1145,503,Jones Avenue,,Kevin Bankert,503 Jones Avenue,,503 JONES AVE,,,,,normalized,
+1147,2025-1146,1812,Butler Avenue,Downstairs,Robert Handelman,1812 Butler Avenue,Downstairs,1812 BUTLER AVE,DOWNSTAIRS,,,,review,Unit copied from separate source field; review its type
+1148,2025-1147,16,Palmwood Street,,Lisa Gaines,16 Palmwood Street,,16 PALMWOOD ST,,,,,normalized,
+1149,2025-1148,145,South Campbell Avenue,E,Chris Hudson,145 South Campbell Avenue,E,145 S CAMPBELL AVE,E,,,,review,Unit copied from separate source field; review its type
+1150,2025-1149,3,17th Place ,102,Steven & Joy Yambor,3 17th Place,102,3 17TH PL,102,,,,review,Unit copied from separate source field; review its type
+1151,2025-1150,1714,Chatham Avenue,,Mark & Leslie Akins,1714 Chatham Avenue,,1714 CHATHAM AVE,,,,,normalized,
+1152,2025-1151,707,2nd Avenue,,Raw Living Trust,707 2nd Avenue,,707 2ND AVE,,,,,normalized,
+1153,2025-1152,29,Van Horn,,Margaret Stone,29 Van Horn,,29 VAN HORN,,,,,normalized,
+1154,2025-1153,11,Miller Avenue,,Mark Palmerino,11 Miller Avenue,,11 MILLER AVE,,,,,normalized,
+1155,2025-1154,1709,Strand Avenue,B,"J. Cleveland Propeties, LLC",1709 Strand Avenue,B,1709 STRAND AVE,B,,,,review,Unit copied from separate source field; review its type
+1156,2025-1155,1609,Strand Avenue,108,Rebecca Williams,1609 Strand Avenue,108,1609 STRAND AVE,108,,,,review,Unit copied from separate source field; review its type
+1157,2025-1156,1505,Lovell Avenue,,Corde Wilson III & Candler M*,1505 Lovell Avenue,,1505 LOVELL AVE,,,,,normalized,
+1158,2025-1157,910,2nd Avenue,Downstairs,"Aimee Marie Perron, As Trustee Or The Successor Trustees Under 2nd Ave Trust",910 2nd Avenue,Downstairs,910 2ND AVE,DOWNSTAIRS,,,,review,Unit copied from separate source field; review its type
+1159,2025-1158,1412,2nd Avenue,,"Seven of Harts, LLC",1412 2nd Avenue,,1412 2ND AVE,,,,,normalized,
+1160,2025-1159,58,Captains View,,Cameron & Lauren Nichols,58 Captains View,,58 CAPTAINS VW,,,,,normalized,
+1161,2025-1160,601,Lovell Avenue,,"Tybee Island Tyme, LLC",601 Lovell Avenue,,601 LOVELL AVE,,,,,normalized,
+1162,2025-1161,60,Captains View,,Gary Nichols,60 Captains View,,60 CAPTAINS VW,,,,,normalized,
+1163,2025-1162,6,10th Street,,K Cubed LLC A Georgia Limited Liability,6 10th Street,,6 10TH ST,,,,,normalized,
+1164,2025-1163,14,7th Street,,Jeri Bettencourt & Donald Arnold,14 7th Street,,14 7TH ST,,,,,normalized,
+1165,2025-1164,207,Miller Avenue,,Elizabeth Gillette,207 Miller Avenue,,207 MILLER AVE,,,,,normalized,
+1166,2025-1165,11,8th Place,,Amelia & John Harper,11 8th Place,,11 8TH PL,,,,,normalized,
+1167,2025-1166,105,Lovell Avenue,,"Jordia Waller, Jeff Holden, & Matt Patterson",105 Lovell Avenue,,105 LOVELL AVE,,,,,normalized,
+1168,2025-1167,8,8th Lane,,Lawrence Brody & Robin*,8 8th Lane,,8 8TH LN,,,,,normalized,
+1169,2025-1168,1405,Chatham Avenue,,"1405 Chatham Avenue, LLC",1405 Chatham Avenue,,1405 CHATHAM AVE,,,,,normalized,
+1170,2025-1169,7,6th Street,,Davidson Nelson,7 6th Street,,7 6TH ST,,,,,normalized,
+1171,2025-1170,9,Lovell Avenue,,BradyCo LLC,9 Lovell Avenue,,9 LOVELL AVE,,,,,normalized,
+1172,2025-1171,1702,Chatham Avenue,,William & Janet Huffman,1702 Chatham Avenue,,1702 CHATHAM AVE,,,,,normalized,
+1173,2025-1172,1,2nd Place,,Challis Surles,1 2nd Place,,1 2ND PL,,,,,normalized,
+1174,2025-1173,1208,2nd Avenue,,Susan Flaherty,1208 2nd Avenue,,1208 2ND AVE,,,,,normalized,
+1175,2025-1174,1217,Bay Street,301C,"Serenity Shores Properties, LLC",1217 Bay Street,301C,1217 BAY ST,301C,,,,review,Unit copied from separate source field; review its type
+1176,2025-1175,5,Driftwood Court,,Robert Bittel,5 Driftwood Court,,5 DRIFTWOOD CT,,,,,normalized,
+1177,2025-1176,6,11th Street ,,Scot Ritchie,6 11th Street,,6 11TH ST,,,,,normalized,
+1178,2025-1177,206,Jones Avenue,,Joshua & Kristen Mcdonald,206 Jones Avenue,,206 JONES AVE,,,,,normalized,
+1179,2025-1178,4,10th Terrace,,Jane Slotin,4 10th Terrace,,4 10TH TER,,,,,normalized,
+1180,2025-1179,602,2nd Avenue,,Dyer Joe O & Sharon O,602 2nd Avenue,,602 2ND AVE,,,,,normalized,
+1181,2025-1180,3,Lullwater Road,A,Veer & Mahi Inc,3 Lullwater Road,A,3 LULLWATER RD,A,,,,review,Unit copied from separate source field; review its type
+1182,2025-1181,1506,5th Avenue,A,Amy & Michael Edwards,1506 5th Avenue,A,1506 5TH AVE,A,,,,review,Unit copied from separate source field; review its type
+1183,2025-1182,1210,Butler Avenue,,"Coastal Enterprises, LLC",1210 Butler Avenue,,1210 BUTLER AVE,,,,,normalized,
+1184,2025-1183,2,12th Street,,"12th & Ocean, LLC",2 12th Street,,2 12TH ST,,,,,normalized,
+1185,2025-1184,803,Jones Avenue,,CLE/SME JOINT REVOCABLE TRUST U/A DATED,803 Jones Avenue,,803 JONES AVE,,,,,normalized,
+1186,2025-1185,502,8th Street,,"AAA Rental Holdings, LLC",502 8th Street,,502 8TH ST,,,,,normalized,
+1187,2025-1186,812,2nd Avenue,,Laura Bieze & Nancy Baxter,812 2nd Avenue,,812 2ND AVE,,,,,normalized,
+1188,2025-1187,1105,Lovell Avenue,,Caren Madsen,1105 Lovell Avenue,,1105 LOVELL AVE,,,,,normalized,
+1189,2025-1188,5,18th Place,A & B,South End Property Group LLC,5 18th Place,A & B,5 18TH PL,A & B,,,,review,Unit copied from separate source field; review its type
+1190,2025-1189,704,2nd Avenue,A,Sheng Mao Chen,704 2nd Avenue,A,704 2ND AVE,A,,,,review,Unit copied from separate source field; review its type
+1191,2025-1190,704,2nd Avenue,B,Sheng Mao Chen,704 2nd Avenue,B,704 2ND AVE,B,,,,review,Unit copied from separate source field; review its type
+1192,2025-1191,11,8th Street,,Mark Kamaleson,11 8th Street,,11 8TH ST,,,,,normalized,
+1193,2025-1192,1217,Bay Street,109A,Nautical Sea Star LLC,1217 Bay Street,109A,1217 BAY ST,109A,,,,review,Unit copied from separate source field; review its type
+1194,2025-1193,502,14th Street,A,SJC Realty LLC,502 14th Street,A,502 14TH ST,A,,,,review,Unit copied from separate source field; review its type
+1195,2025-1194,502,14th Street,B,SJC Realty LLC,502 14th Street,B,502 14TH ST,B,,,,review,Unit copied from separate source field; review its type
+1196,2025-1195,502,14th Street,C,SJC Realty LLC,502 14th Street,C,502 14TH ST,C,,,,review,Unit copied from separate source field; review its type
+1197,2025-1196,1217,Bay Street,335A,Deaton 335A LLC,1217 Bay Street,335A,1217 BAY ST,335A,,,,review,Unit copied from separate source field; review its type
+1198,2025-1197,404,Butler Avenue,612,Michael Merrick,404 Butler Avenue,612,404 BUTLER AVE,612,,,,review,Unit copied from separate source field; review its type
+1199,2025-1198,1707,Strand Avenue,5,Mark Kamaleson,1707 Strand Avenue,5,1707 STRAND AVE,5,,,,review,Unit copied from separate source field; review its type
+1200,2025-1199,1217,Bay Street,206A,Paul & Gena Rogers,1217 Bay Street,206A,1217 BAY ST,206A,,,,review,Unit copied from separate source field; review its type
+1201,2025-1200,1707,Strand Avenue,4,Zetterower Family Limited Partnership,1707 Strand Avenue,4,1707 STRAND AVE,4,,,,review,Unit copied from separate source field; review its type
+1202,2025-1201,1217,Bay Street,305B,Zetterower Family Limited Partnership,1217 Bay Street,305B,1217 BAY ST,305B,,,,review,Unit copied from separate source field; review its type
+1203,2025-1202,9,17th Place ,3A,Sheng Mao Chen,9 17th Place,3A,9 17TH PL,3A,,,,review,Unit copied from separate source field; review its type
+1204,2025-1203,12,Sea Breeze Lane,,Manuel Galvan & Brooke Padilla,12 Sea Breeze Lane,,12 SEA BREEZE LN,,,,,normalized,
+1205,2025-1204,6,15th Street,B,Brooke Padilla,6 15th Street,B,6 15TH ST,B,,,,review,Unit copied from separate source field; review its type
+1206,2025-1205,1,3rd Street,5,Andrew Pandya,1 3rd Street,5,1 3RD ST,5,,,,review,Unit copied from separate source field; review its type
+1207,2025-1206,1,Center Street,1,Zetterower Family Limited Partnership,1 Center Street,1,1 CENTER ST,1,,,,review,Unit copied from separate source field; review its type
+1208,2025-1207,2,17th Street,7,Carl James,2 17th Street,7,2 17TH ST,7,,,,review,Unit copied from separate source field; review its type
+1209,2025-1208,1608,Jones Avenue,5,Benetton Enterprises LLC,1608 Jones Avenue,5,1608 JONES AVE,5,,,,review,Unit copied from separate source field; review its type
+1210,2025-1209,103,12th Street,,SJC Realty LLC,103 12th Street,,103 12TH ST,,,,,normalized,
+1211,2025-1210,1217,Bay Street,201A,Breeze Palms LLC,1217 Bay Street,201A,1217 BAY ST,201A,,,,review,Unit copied from separate source field; review its type
+1212,2025-1211,1406,Jones Avenue,,Bill & Cathy Kilkenny,1406 Jones Avenue,,1406 JONES AVE,,,,,normalized,
+1213,2025-1212,411,Butler Avenue,A,Dave & Susan Missroon,411 Butler Avenue,A,411 BUTLER AVE,A,,,,review,Unit copied from separate source field; review its type
+1214,2025-1213,1217,Bay Street,235A,Jerry & Janet Taylor,1217 Bay Street,235A,1217 BAY ST,235A,,,,review,Unit copied from separate source field; review its type
+1215,2025-1214,1217,Bay Street,205C,Zetterower Family Limited Partnership,1217 Bay Street,205C,1217 BAY ST,205C,,,,review,Unit copied from separate source field; review its type
+1216,2025-1215,16,Tybrisa Street,114,Dustin Moore,16 Tybrisa Street,114,16 TYBRISA ST,114,,,,review,Unit copied from separate source field; review its type
+1217,2025-1216,113,Lewis Avenue,,Jason Ross,113 Lewis Avenue,,113 LEWIS AVE,,,,,normalized,
+1218,2025-1217,107,Lewis Avenue,,Aimee & Erik Bloom,107 Lewis Avenue,,107 LEWIS AVE,,,,,normalized,
+1219,2025-1218,1514,Jones Avenue,,"MJBC Investments, LLC",1514 Jones Avenue,,1514 JONES AVE,,,,,normalized,
+1220,2025-1219,5,Cason Avenue,,Sara & Todd Baker,5 Cason Avenue,,5 CASON AVE,,,,,normalized,
+1221,2025-1220,908,Jones Avenue,,Jaci Riessland,908 Jones Avenue,,908 JONES AVE,,,,,normalized,
+1222,2025-1221,903,Jones Avenue,,"Summer Salt Enterprises, LLC",903 Jones Avenue,,903 JONES AVE,,,,,normalized,
+1223,2025-1222,1415,Butler Avenue,8,Richard & Rebecca Devlin,1415 Butler Avenue,8,1415 BUTLER AVE,8,,,,review,Unit copied from separate source field; review its type
+1224,2025-1223,1415,Butler Avenue,13,"S&P Sisters By The Sea, LLC",1415 Butler Avenue,13,1415 BUTLER AVE,13,,,,review,Unit copied from separate source field; review its type
+1225,2025-1224,1415,Butler Avenue,1,Michael Nicholas,1415 Butler Avenue,1,1415 BUTLER AVE,1,,,,review,Unit copied from separate source field; review its type
+1226,2025-1225,1403,Lovell Avenue,A,"The Four Js, LLC",1403 Lovell Avenue,A,1403 LOVELL AVE,A,,,,review,Unit copied from separate source field; review its type
+1227,2025-1226,1403,Lovell Avenue,B,"The Four Js, LLC",1403 Lovell Avenue,B,1403 LOVELL AVE,B,,,,review,Unit copied from separate source field; review its type
+1228,2025-1227,1706,Inlet Avenue,,"FFHC, LLC",1706 Inlet Avenue,,1706 INLET AVE,,,,,normalized,
+1229,2025-1228,702,14th Street,,Jeff & Terry Bilecky,702 14th Street,,702 14TH ST,,,,,normalized,
+1230,2025-1229,1707,Strand Avenue,6,Laura & Ernest Mackey,1707 Strand Avenue,6,1707 STRAND AVE,6,,,,review,Unit copied from separate source field; review its type
+1231,2025-1230,1303,2nd Avenue,B,Brenda & Chad Timms,1303 2nd Avenue,B,1303 2ND AVE,B,,,,review,Unit copied from separate source field; review its type
+1232,2025-1231,1505,2nd Avenue,,"1505 2nd Ave, LLC",1505 2nd Avenue,,1505 2ND AVE,,,,,normalized,
+1233,2025-1232,409,Tybrisa Street,,Matt & Kristen Gullo,409 Tybrisa Street,,409 TYBRISA ST,,,,,normalized,
+1234,2025-1233,1609,Chatham Avenue,,Elizabeth Sheehan,1609 Chatham Avenue,,1609 CHATHAM AVE,,,,,normalized,
+1235,2025-1234,7,Center Street,,Gregory Chu,7 Center Street,,7 CENTER ST,,,,,normalized,
+1236,2025-1235,7,17th Street,A,"Seasight Villa, LLC",7 17th Street,A,7 17TH ST,A,,,,review,Unit copied from separate source field; review its type
+1237,2025-1236,7,17th Street,B,"Seasight Villa, LLC",7 17th Street,B,7 17TH ST,B,,,,review,Unit copied from separate source field; review its type
+1238,2025-1237,7,17th Street,C,"Seasight Villa, LLC",7 17th Street,C,7 17TH ST,C,,,,review,Unit copied from separate source field; review its type
+1239,2025-1238,7,17th Street,D,"Seasight Villa, LLC",7 17th Street,D,7 17TH ST,D,,,,review,Unit copied from separate source field; review its type
+1240,2025-1239,7,17th Street,E,"Seasight Villa, LLC",7 17th Street,E,7 17TH ST,E,,,,review,Unit copied from separate source field; review its type
+1241,2025-1240,603,15th Street,,David Richards,603 15th Street,,603 15TH ST,,,,,normalized,
+1242,2025-1241,173,Lewis Avenue,Main House,Emily Bremer,173 Lewis Avenue,Main House,173 LEWIS AVE,MAIN HOUSE,,,,review,Unit copied from separate source field; review its type
+1243,2025-1242,173,Lewis Avenue,Side Apartment,Emily Bremer,173 Lewis Avenue,Side Apartment,173 LEWIS AVE,SIDE APARTMENT,,,,review,Unit copied from separate source field; review its type
+1244,2025-1243,1217,Bay Street,134A,1217 Bay Street 134A LLC,1217 Bay Street,134A,1217 BAY ST,134A,,,,review,Unit copied from separate source field; review its type
+1245,2025-1244,1008,Laurel Avenue,B,Jan Poole,1008 Laurel Avenue,B,1008 LAUREL AVE,B,,,,review,Unit copied from separate source field; review its type
+1246,2025-1245,85,Van Horn,19A,"Happy Hour Tybee, LLC",85 Van Horn,19A,85 VAN HORN,19A,,,,review,Unit copied from separate source field; review its type
+1247,2025-1246,9,13th Street,A,Stewart M Proerties LLC,9 13th Street,A,9 13TH ST,A,,,,review,Unit copied from separate source field; review its type
+1248,2025-1247,1807,Chatham Avenue,,Mary Lamar,1807 Chatham Avenue,,1807 CHATHAM AVE,,,,,normalized,
+1249,2025-1248,6,6th Street,,"HTD Tybee, LLC",6 6th Street,,6 6TH ST,,,,,normalized,
+1250,2025-1249,1,Pine Street,,Alex & Kelly Djalali,1 Pine Street,,1 PINE ST,,,,,normalized,
+1251,2025-1250,10,Lovell Avenue,,"Tybee Dune Oceanfront, LLC",10 Lovell Avenue,,10 LOVELL AVE,,,,,normalized,
+1252,2025-1251,204,Butler Avenue,,Rickey Greer & William Hudson,204 Butler Avenue,,204 BUTLER AVE,,,,,normalized,
+1253,2025-1252,7,Shirley Road,,"Shirley Coastal, LLC",7 Shirley Road,,7 SHIRLEY RD,,,,,normalized,
+1254,2025-1253,6,12th Place,,Egan Colman & Frances Ithier*,6 12th Place,,6 12TH PL,,,,,normalized,
+1255,2025-1254,1111,Bay Street,B,"W&B Investment Holdings, LLC",1111 Bay Street,B,1111 BAY ST,B,,,,review,Unit copied from separate source field; review its type
+1256,2025-1255,1,10th Place,B,"GCK Coastal Properties, LLC",1 10th Place,B,1 10TH PL,B,,,,review,Unit copied from separate source field; review its type
+1257,2025-1256,1404,Jones Avenue,,Michael Packett,1404 Jones Avenue,,1404 JONES AVE,,,,,normalized,
+1258,2025-1257,1415,Butler Avenue,7,Barbara Yung,1415 Butler Avenue,7,1415 BUTLER AVE,7,,,,review,Unit copied from separate source field; review its type
+1259,2025-1258,130,Eagles Nest Drive,,"TWD Real Estate Investment, LLC",130 Eagles Nest Drive,,130 EAGLES NEST DR,,,,,normalized,
+1260,2025-1259,15,Lovell Avenue,,"Pine Grove Partners Investment, Inc",15 Lovell Avenue,,15 LOVELL AVE,,,,,normalized,
+1261,2025-1260,4,17th Place ,,William Bromberg,4 17th Place,,4 17TH PL,,,,,normalized,
+1262,2025-1261,1409,Jones Avenue,,"West Waldburg, LLC",1409 Jones Avenue,,1409 JONES AVE,,,,,normalized,
+1263,2025-1262,5,9th Terrace,,Jeri Bettencourt & Arnold Keith,5 9th Terrace,,5 9TH TER,,,,,normalized,
+1264,2025-1263,1116,Lovell Avenue,,Augustus Heisey III,1116 Lovell Avenue,,1116 LOVELL AVE,,,,,normalized,
+1265,2025-1264,7,8th Street,,"Caretta Caretta, LLC",7 8th Street,,7 8TH ST,,,,,normalized,
+1266,2025-1265,1213,Bay Street,B,Sanjay & Vanita Patel,1213 Bay Street,B,1213 BAY ST,B,,,,review,Unit copied from separate source field; review its type
+1267,2025-1266,1406,2nd Avenue,,Karsanbhai Patel,1406 2nd Avenue,,1406 2ND AVE,,,,,normalized,
+1268,2025-1267,1504,Miller Avenue,,Jay Putnam,1504 Miller Avenue,,1504 MILLER AVE,,,,,normalized,
+1269,2025-1268,304,2nd Avenue,,"H.V.P Properties, LLC",304 2nd Avenue,,304 2ND AVE,,,,,normalized,
+1270,2025-1269,12,Bright Street,,Jimmy Brown ,12 Bright Street,,12 BRIGHT ST,,,,,normalized,
+1271,2025-1270,11,Village Place ,A,Walter Cushman,11 Village Place,A,11 VILLAGE PL,A,,,,review,Unit copied from separate source field; review its type
+1272,2025-1271,1009,Lovell Avenue,,Bonnie Scoville & Cory Scoville,1009 Lovell Avenue,,1009 LOVELL AVE,,,,,normalized,
+1273,2025-1272,11,18th Street,A,Pelicans Landing of Tybee LLC,11 18th Street,A,11 18TH ST,A,,,,review,Unit copied from separate source field; review its type
+1274,2025-1273,85,Van Horn,26C,Steve Larson,85 Van Horn,26C,85 VAN HORN,26C,,,,review,Unit copied from separate source field; review its type
+1275,2025-1274,1804,Chatham Avenue,,"Tybee Holdings, LLC A Georgia Limited Liability Company",1804 Chatham Avenue,,1804 CHATHAM AVE,,,,,normalized,
+1276,2025-1275,1107,Lovell Avenue,,Lawrence & Catherine Schmitz,1107 Lovell Avenue,,1107 LOVELL AVE,,,,,normalized,
+1277,2025-1276,406,Tybrisa Street,,Erika Kuver,406 Tybrisa Street,,406 TYBRISA ST,,,,,normalized,
+1278,2025-1277,3,15th Street,310,Anthony Brazzell,3 15th Street,310,3 15TH ST,310,,,,review,Unit copied from separate source field; review its type
+1279,2025-1278,85,Van Horn,31A,"Meyer Tybee, LLC",85 Van Horn,31A,85 VAN HORN,31A,,,,review,Unit copied from separate source field; review its type
+1280,2025-1279,1504,Butler Avenue,,"Amba Home, LLC",1504 Butler Avenue,,1504 BUTLER AVE,,,,,normalized,
+1281,2025-1280,19,15th Street,,"Amba Home, LLC",19 15th Street,,19 15TH ST,,,,,normalized,
+1282,2025-1281,1513,Miller Avenue,,Altmann & Madura-Altmann Ronald Mark & M Eliss,1513 Miller Avenue,,1513 MILLER AVE,,,,,normalized,
+1283,2025-1282,6,5th Avenue,A,Mark Miller,6 5th Avenue,A,6 5TH AVE,A,,,,review,Unit copied from separate source field; review its type
+1284,2025-1283,30,Horsepen Point Drive,,"Horsepen Properties 1, LLC",30 Horsepen Point Drive,,30 HORSEPEN POINT DR,,,,,normalized,
+1285,2025-1284,1,Shirley Road,,Shirley Road LLC,1 Shirley Road,,1 SHIRLEY RD,,,,,normalized,
+1286,2025-1285,2,Gabby Lane,,Lewis Joyce Gist Lewis James Stephen*,2 Gabby Lane,,2 GABBY LN,,,,,normalized,
+1287,2025-1286,1,Marsh Creek Cove,,Wallenborn Helen P As Trustee*,1 Marsh Creek Cove,,1 MARSH CREEK CV,,,,,normalized,
+1288,2025-1287,10,13th Street,,Larry & Betty Cribbs LLC,10 13th Street,,10 13TH ST,,,,,normalized,
+1289,2025-1288,1004,2nd Avenue,,Gomez Jorge Eduardo,1004 2nd Avenue,,1004 2ND AVE,,,,,normalized,
+1290,2025-1289,1203,Butler Avenue,,"Sea Tybee, LLC",1203 Butler Avenue,,1203 BUTLER AVE,,,,,normalized,
+1291,2025-1290,1806,Chatham Avenue,,Capello & Troxell Thomas A & Allison G,1806 Chatham Avenue,,1806 CHATHAM AVE,,,,,normalized,
+1292,2025-1291,203,Butler Avenue,A,Ryals Christopher C Etal,203 Butler Avenue,A,203 BUTLER AVE,A,,,,review,Unit copied from separate source field; review its type
+1293,2025-1292,203,Butler Avenue,B,Ryals Christopher C Etal,203 Butler Avenue,B,203 BUTLER AVE,B,,,,review,Unit copied from separate source field; review its type
+1294,2025-1293,50,Captains View,,Atta Zoubida N.,50 Captains View,,50 CAPTAINS VW,,,,,normalized,
+1295,2025-1294,6,13th Street,B,The Susan Katheryn Demicco Revocable Trust,6 13th Street,B,6 13TH ST,B,,,,review,Unit copied from separate source field; review its type
+1296,2025-1295,9,Shirley Road,,"Schmitt 5 Tybee Beach Properties, LLC",9 Shirley Road,,9 SHIRLEY RD,,,,,normalized,
+1297,2025-1296,1701,Strand Avenue,8,"MCA Management, LLC",1701 Strand Avenue,8,1701 STRAND AVE,8,,,,review,Unit copied from separate source field; review its type
+1298,2025-1297,7,Ocean View Court,201,The Suzanne M Braddy Trust U/A/D,7 Ocean View Court,201,7 OCEAN VIEW CT,201,,,,review,Unit copied from separate source field; review its type
+1299,2025-1298,404,Butler Avenue,614,Kathleen & Doug Camerer,404 Butler Avenue,614,404 BUTLER AVE,614,,,,review,Unit copied from separate source field; review its type
+1300,2025-1299,85,Van Horn,10B,Diana Seung,85 Van Horn,10B,85 VAN HORN,10B,,,,review,Unit copied from separate source field; review its type
+1301,2025-1300,5,17th Street,A,Merkle Muller,5 17th Street,A,5 17TH ST,A,,,,review,Unit copied from separate source field; review its type
+1302,2025-1301,26,Atlantic Avenue,302,"Hillions, LLC",26 Atlantic Avenue,302,26 ATLANTIC AVE,302,,,,review,Unit copied from separate source field; review its type
+1303,2025-1302,1217,Bay Street,223A,Ben & Marilyn Fielding,1217 Bay Street,223A,1217 BAY ST,223A,,,,review,Unit copied from separate source field; review its type
+1304,2025-1303,1217,Bay Street,319B,Marc Hennig & Megan Collins,1217 Bay Street,319B,1217 BAY ST,319B,,,,review,Unit copied from separate source field; review its type
+1305,2025-1304,1615,Strand Avenue,8,Kathleen & Doug Camerer,1615 Strand Avenue,8,1615 STRAND AVE,8,,,,review,Unit copied from separate source field; review its type
+1306,2025-1305,18,Silver Avenue,11,Jacob Assa,18 Silver Avenue,11,18 SILVER AVE,11,,,,review,Unit copied from separate source field; review its type
+1307,2025-1306,404,Butler Avenue,225,"Mathewson Properties, LLC",404 Butler Avenue,225,404 BUTLER AVE,225,,,,review,Unit copied from separate source field; review its type
+1308,2025-1307,1614,Butler Avenue,B,"DLC Real Estate Holdings, LLC",1614 Butler Avenue,B,1614 BUTLER AVE,B,,,,review,Unit copied from separate source field; review its type
+1309,2025-1308,1614,Butler Avenue,A,"DLC Real Estate Holdings, LLC",1614 Butler Avenue,A,1614 BUTLER AVE,A,,,,review,Unit copied from separate source field; review its type
+1310,2025-1309,1217,Bay Street,127A,Lily & Peter Schelder,1217 Bay Street,127A,1217 BAY ST,127A,,,,review,Unit copied from separate source field; review its type
+1311,2025-1310,1103,Bay Street,D,Carolyn Hoffner QPRT,1103 Bay Street,D,1103 BAY ST,D,,,,review,Unit copied from separate source field; review its type
+1312,2025-1311,905,Jones Avenue,,Maryann and Phillip DelGiudice,905 Jones Avenue,,905 JONES AVE,,,,,normalized,
+1313,2025-1312,3,10th Terrace,,Paul Schenker,3 10th Terrace,,3 10TH TER,,,,,normalized,
+1314,2025-1313,5,13th Lane,,"Moore Real Estate Ventures, LLC",5 13th Lane,,5 13TH LN,,,,,normalized,
+1315,2025-1314,1217,Bay Street,219A,Stan Mikolaizyk,1217 Bay Street,219A,1217 BAY ST,219A,,,,review,Unit copied from separate source field; review its type
+1316,2025-1315,111,Lovell Avenue,A,Sanjay Patel,111 Lovell Avenue,A,111 LOVELL AVE,A,,,,review,Unit copied from separate source field; review its type
+1317,2025-1316,111,Lovell Avenue,B,Sanjay Patel,111 Lovell Avenue,B,111 LOVELL AVE,B,,,,review,Unit copied from separate source field; review its type
+1318,2025-1317,111,Lovell Avenue,C,Sanjay Patel,111 Lovell Avenue,C,111 LOVELL AVE,C,,,,review,Unit copied from separate source field; review its type
+1319,2025-1318,45,Van Horn,,Kahle Rodney P,45 Van Horn,,45 VAN HORN,,,,,normalized,
+1320,2025-1319,1217,Bay Street,109B,Jason Stanfield,1217 Bay Street,109B,1217 BAY ST,109B,,,,review,Unit copied from separate source field; review its type
+1321,2025-1320,1217,Bay Street,330A,Andrew Brown,1217 Bay Street,330A,1217 BAY ST,330A,,,,review,Unit copied from separate source field; review its type
+1322,2025-1321,12,Silver Avenue,301,Deepak & Yolanda Gupta,12 Silver Avenue,301,12 SILVER AVE,301,,,,review,Unit copied from separate source field; review its type
+1323,2025-1322,1110,Bay Street,,"Surf Shack Enterprises, LLC",1110 Bay Street,,1110 BAY ST,,,,,normalized,
+1324,2025-1323,404,Butler Avenue,432,Keaton Deal Trust,404 Butler Avenue,432,404 BUTLER AVE,432,,,,review,Unit copied from separate source field; review its type
+1325,2025-1324,404,Butler Avenue,442,Keaton Deal Trust,404 Butler Avenue,442,404 BUTLER AVE,442,,,,review,Unit copied from separate source field; review its type
+1326,2025-1325,406,8th Street,B,Renee Bennett,406 8th Street,B,406 8TH ST,B,,,,review,Unit copied from separate source field; review its type
+1327,2025-1326,8,Waterside Walk,,William Gordon,8 Waterside Walk,,8 WATERSIDE WALK,,,,,normalized,
+1328,2025-1327,1609,Strand Avenue,205,Raman & Indu Patel,1609 Strand Avenue,205,1609 STRAND AVE,205,,,,review,Unit copied from separate source field; review its type
+1329,2025-1328,1609,Strand Avenue,302,Raman & Indu Patel,1609 Strand Avenue,302,1609 STRAND AVE,302,,,,review,Unit copied from separate source field; review its type
+1330,2025-1329,1609,Strand Avenue,303,Raman & Indu Patel,1609 Strand Avenue,303,1609 STRAND AVE,303,,,,review,Unit copied from separate source field; review its type
+1331,2025-1330,1609,Strand Avenue,301,Raman & Indu Patel,1609 Strand Avenue,301,1609 STRAND AVE,301,,,,review,Unit copied from separate source field; review its type
+1332,2025-1331,85,Van Horn,7C,Philip Talley,85 Van Horn,7C,85 VAN HORN,7C,,,,review,Unit copied from separate source field; review its type
+1333,2025-1332,404,Butler Avenue,122,Edward & Barbara Lucivjansky,404 Butler Avenue,122,404 BUTLER AVE,122,,,,review,Unit copied from separate source field; review its type
+1334,2025-1333,54,Captains View,,"Captain Gren Frog Holdings, LLC",54 Captains View,,54 CAPTAINS VW,,,,,normalized,
+1335,2025-1334,56,Captains View,,"Captain Gren Frog Holdings, LLC",56 Captains View,,56 CAPTAINS VW,,,,,normalized,
+1336,2025-1335,105,18th Street,,Elizabeth Kingston,105 18th Street,,105 18TH ST,,,,,normalized,
+1337,2025-1336,27,Officers Row,,Betsy Robbins,27 Officers Row,,27 OFFICERS ROW,,,,,normalized,
+1338,2025-1337,85,Van Horn,4B,"Tillie's Colorful Creations, Inc.",85 Van Horn,4B,85 VAN HORN,4B,,,,review,Unit copied from separate source field; review its type
+1339,2025-1338,703,Butler Avenue,,Joyce Davis,703 Butler Avenue,,703 BUTLER AVE,,,,,normalized,
+1340,2025-1339,85,Van Horn,20B,"Parrish & Fletcher Investment Group, LLC",85 Van Horn,20B,85 VAN HORN,20B,,,,review,Unit copied from separate source field; review its type
+1341,2025-1340,404,Butler Avenue,136,"A&S Hospitality of GA, Inc.",404 Butler Avenue,136,404 BUTLER AVE,136,,,,review,Unit copied from separate source field; review its type
+1342,2025-1341,14,Captains View,,Roberta & Albert Muehlhaus,14 Captains View,,14 CAPTAINS VW,,,,,normalized,
+1343,2025-1342,404,Butler Avenue,314,Craig & Faye Austin,404 Butler Avenue,314,404 BUTLER AVE,314,,,,review,Unit copied from separate source field; review its type
+1344,2025-1343,404,Butler Avenue,333,"Lula & Skye, LLC",404 Butler Avenue,333,404 BUTLER AVE,333,,,,review,Unit copied from separate source field; review its type
+1345,2025-1344,2,14th Street,A,"Oceanview Apartments, LLC",2 14th Street,A,2 14TH ST,A,,,,review,Unit copied from separate source field; review its type
+1346,2025-1345,4,Center Terrace,A,Stephanie & James Owen,4 Center Terrace,A,4 CENTER TER,A,,,,review,Unit copied from separate source field; review its type
+1347,2025-1346,143,South Campbell Avenue,,John Lemley,143 South Campbell Avenue,,143 S CAMPBELL AVE,,,,,normalized,
+1348,2025-1347,86,Van Horn,A,"DLC Real Estate Holdings, LLC",86 Van Horn,A,86 VAN HORN,A,,,,review,Unit copied from separate source field; review its type
+1349,2025-1348,16,N Campbell Avenue,,Sandra Swearngin,16 N Campbell Avenue,,16 N CAMPBELL AVE,,,,,normalized,
+1350,2025-1349,404,Butler Avenue,235,Sharon Iyer,404 Butler Avenue,235,404 BUTLER AVE,235,,,,review,Unit copied from separate source field; review its type
+1351,2025-1350,1301,Lovell Avenue,B,Linda Odom,1301 Lovell Avenue,B,1301 LOVELL AVE,B,,,,review,Unit copied from separate source field; review its type
+1352,2025-1351,1301,Lovell Avenue,A,Linda Odom,1301 Lovell Avenue,A,1301 LOVELL AVE,A,,,,review,Unit copied from separate source field; review its type
+1353,2025-1352,404,Butler Avenue,236,"A&S Hospitality of GA, Inc.",404 Butler Avenue,236,404 BUTLER AVE,236,,,,review,Unit copied from separate source field; review its type
+1354,2025-1353,404,Butler Avenue,238,"A&S Hospitality of GA, Inc.",404 Butler Avenue,238,404 BUTLER AVE,238,,,,review,Unit copied from separate source field; review its type
+1355,2025-1354,404,Butler Avenue,228,"A&S Hospitality of GA, Inc.",404 Butler Avenue,228,404 BUTLER AVE,228,,,,review,Unit copied from separate source field; review its type
+1356,2025-1355,404,Butler Avenue,226,"A&S Hospitality of GA, Inc.",404 Butler Avenue,226,404 BUTLER AVE,226,,,,review,Unit copied from separate source field; review its type
+1357,2025-1356,404,Butler Avenue,132,"A&S Hospitality of GA, Inc.",404 Butler Avenue,132,404 BUTLER AVE,132,,,,review,Unit copied from separate source field; review its type
+1358,2025-1357,3,17th Street,4,Jill Christopherson,3 17th Street,4,3 17TH ST,4,,,,review,Unit copied from separate source field; review its type
+1359,2025-1358,12,Silver Avenue,203,Joseph & Susan Sanfilippo,12 Silver Avenue,203,12 SILVER AVE,203,,,,review,Unit copied from separate source field; review its type
+1360,2025-1359,1508,Butler Avenue,315,Charles Murren,1508 Butler Avenue,315,1508 BUTLER AVE,315,,,,review,Unit copied from separate source field; review its type
+1361,2025-1360,1,Van Horn,,"Savannah Bar Pilots, Inc, PS Plan & Trust",1 Van Horn,,1 VAN HORN,,,,,normalized,
+1362,2025-1361,1408,2nd Avenue,,Denver Jameson & Wesley Jameson,1408 2nd Avenue,,1408 2ND AVE,,,,,normalized,
+1363,2025-1362,1615,Strand Avenue,9,Bugbacher Family Revocable Living Trust,1615 Strand Avenue,9,1615 STRAND AVE,9,,,,review,Unit copied from separate source field; review its type
+1364,2025-1363,1701,Strand Avenue,11,Jacquelyn Herndon,1701 Strand Avenue,11,1701 STRAND AVE,11,,,,review,Unit copied from separate source field; review its type
+1365,2025-1364,1014,Live Oak Lane,,Delina & Bruce Malinoff,1014 Live Oak Lane,,1014 LIVE OAK LN,,,,,normalized,
+1366,2025-1365,825,1st Street,,Beau Sasser,825 1st Street,,825 1ST ST,,,,,normalized,
+1367,2025-1366,702,Butler Avenue,,Johnson Philip Darwin,702 Butler Avenue,,702 BUTLER AVE,,,,,normalized,
+1368,2025-1367,4,Waterside Walk,,Suzanne Swinson,4 Waterside Walk,,4 WATERSIDE WALK,,,,,normalized,
+1369,2025-1368,203,7th Street,,Coykendall Charles Logan Etal*,203 7th Street,,203 7TH ST,,,,,normalized,
+1370,2025-1369,404,Butler Avenue,229,John Whittle,404 Butler Avenue,229,404 BUTLER AVE,229,,,,review,Unit copied from separate source field; review its type
+1371,2025-1370,1615,Strand Avenue,1,Henry Hoffman III,1615 Strand Avenue,1,1615 STRAND AVE,1,,,,review,Unit copied from separate source field; review its type
+1372,2025-1371,1103,Bay Street,C,"SBW Tybee, LLC",1103 Bay Street,C,1103 BAY ST,C,,,,review,Unit copied from separate source field; review its type
+1373,2025-1373,1415,Butler Avenue,17,Samuel & Audra Robinson,1415 Butler Avenue,17,1415 BUTLER AVE,17,,,,review,Unit copied from separate source field; review its type
+1374,2025-1374,1013,Lovell Avenue,,Elizabeth & Paul Hoffman,1013 Lovell Avenue,,1013 LOVELL AVE,,,,,normalized,
+1375,2025-1375,1609,Strand Avenue,203,Raman & Indu Patel,1609 Strand Avenue,203,1609 STRAND AVE,203,,,,review,Unit copied from separate source field; review its type
+1376,2025-1376,3,15th Street,306,"SCM Associates, Eddie Matias",3 15th Street,306,3 15TH ST,306,,,,review,Unit copied from separate source field; review its type
+1377,2025-1377,1609,Strand Avenue,207,Mark & Gail Robinson,1609 Strand Avenue,207,1609 STRAND AVE,207,,,,review,Unit copied from separate source field; review its type
+1378,2025-1378,1212,Jones Avenue,,"SHL MT Refuge, LLC",1212 Jones Avenue,,1212 JONES AVE,,,,,normalized,
+1379,2025-1379,1217,Bay Street,315A,Sandra Ligneel,1217 Bay Street,315A,1217 BAY ST,315A,,,,review,Unit copied from separate source field; review its type
+1380,2025-1380,202,14th Street,LOWER,Faye Stewart,202 14th Street,LOWER,202 14TH ST,LOWER,,,,review,Unit copied from separate source field; review its type
+1381,2025-1381,202,14th Street,UPPER,Faye Stewart,202 14th Street,UPPER,202 14TH ST,UPPER,,,,review,Unit copied from separate source field; review its type
+1382,2025-1382,1,10th Street,,"Tenth Street Tybee, LLC",1 10th Street,,1 10TH ST,,,,,normalized,
+1383,2025-1383,10,Waterside Walk,,Marvin & Sunil Evans,10 Waterside Walk,,10 WATERSIDE WALK,,,,,normalized,
+1384,2025-1384,1301,Jones Avenue,,Mary Curran,1301 Jones Avenue,,1301 JONES AVE,,,,,normalized,
+1385,2025-1385,13,Soda Rock Lane,,Brian Rafferty,13 Soda Rock Lane,,13 SODA ROCK LN,,,,,normalized,
+1386,2025-1386,1104,Laurel Avenue,,"Rooms2Let, LLC",1104 Laurel Avenue,,1104 LAUREL AVE,,,,,normalized,
+1387,2025-1387,809,2nd Avenue,,Kevin & Brenda Sharp,809 2nd Avenue,,809 2ND AVE,,,,,normalized,
+1388,2025-1388,18,Silver Avenue,4,"Tybee Four, LLC",18 Silver Avenue,4,18 SILVER AVE,4,,,,review,Unit copied from separate source field; review its type
+1389,2025-1389,701,13th Street,,"Chatham 701 13th, LLC",701 13th Street,,701 13TH ST,,,,,normalized,
+1390,2025-1390,1406,Solomon Avenue,,Alia & Ramsey Kamel,1406 Solomon Avenue,,1406 SOLOMON AVE,,,,,normalized,
+1391,2025-1391,1113,Solomon Avenue,,John & Amy Paksoy,1113 Solomon Avenue,,1113 SOLOMON AVE,,,,,normalized,
+1392,2025-1392,1217,Bay Street,313A,Brian Albright,1217 Bay Street,313A,1217 BAY ST,313A,,,,review,Unit copied from separate source field; review its type
+1393,2025-1393,11,Village Place ,B,Sam Stanaford,11 Village Place,B,11 VILLAGE PL,B,,,,review,Unit copied from separate source field; review its type
+1394,2025-1394,2,7th Street,,"Segall 3 Ocean Villa, LLC",2 7th Street,,2 7TH ST,,,,,normalized,
+1395,2025-1395,404,Butler Avenue,125,Mark & Maribeth Johnson,404 Butler Avenue,125,404 BUTLER AVE,125,,,,review,Unit copied from separate source field; review its type
+1396,2025-1396,85,Van Horn,30C,Martin H. 'Bo' Lariscy Jr.,85 Van Horn,30C,85 VAN HORN,30C,,,,review,Unit copied from separate source field; review its type
+1397,2025-1397,85,Van Horn,13C,Martin H. 'Bo' Lariscy Jr.,85 Van Horn,13C,85 VAN HORN,13C,,,,review,Unit copied from separate source field; review its type
+1398,2025-1398,2,Shipwatch Circle,,Susan Dober,2 Shipwatch Circle,,2 SHIPWATCH CIR,,,,,normalized,
+1399,2025-1399,8,Silver Avenue,6,John Hogan,8 Silver Avenue,6,8 SILVER AVE,6,,,,review,Unit copied from separate source field; review its type
+1400,2025-1400,12,18th Street,,Joseph Petruska,12 18th Street,,12 18TH ST,,,,,normalized,
+1401,2025-1401,1204,Butler Avenue,,Linda Hellstrom,1204 Butler Avenue,,1204 BUTLER AVE,,,,,normalized,
+1402,2025-1402,1217,Bay Street,115A,Richard Kralik & Kristen Ambrosetti,1217 Bay Street,115A,1217 BAY ST,115A,,,,review,Unit copied from separate source field; review its type
+1403,2025-1403,11,Cedarwood Drive,B,Evelyn Kelly,11 Cedarwood Drive,B,11 CEDARWOOD DR,B,,,,review,Unit copied from separate source field; review its type
+1404,2025-1404,204,17th Street,B,Gerald Barnes,204 17th Street,B,204 17TH ST,B,,,,review,Unit copied from separate source field; review its type
+1405,2025-1405,85,Van Horn,14B,Paul Hisoire & Nancy Ross,85 Van Horn,14B,85 VAN HORN,14B,,,,review,Unit copied from separate source field; review its type
+1406,2025-1406,25,Meddin Dr,,Alison McHugh,25 Meddin Dr,,25 MEDDIN DR,,,,,normalized,
+1407,2025-1407,20,North Campbell Avenue,,Stephen Paul Coulson Jr. & Gintare Milvydaite Coulson,20 North Campbell Avenue,,20 N CAMPBELL AVE,,,,,normalized,
+1408,2025-1408,85,Van Horn,21A,Robert & Deborah Roebuck,85 Van Horn,21A,85 VAN HORN,21A,,,,review,Unit copied from separate source field; review its type
+1409,2025-1409,1415,2nd Avenue,,Rivermil Holdings LLC,1415 2nd Avenue,,1415 2ND AVE,,,,,normalized,
+1410,2025-1410,8,Tybrisa Street,,Terese Jung,8 Tybrisa Street,,8 TYBRISA ST,,,,,normalized,
+1411,2025-1411,7,Izlar Avenue,,Terese Jung,7 Izlar Avenue,,7 IZLAR AVE,,,,,normalized,
+1412,2025-1412,106,Tybrisa Street,A,"Algin Investments, LLC & Equestria, LLC",106 Tybrisa Street,A,106 TYBRISA ST,A,,,,review,Unit copied from separate source field; review its type
+1413,2025-1413,106,Tybrisa Street,B,"Algin Investments, LLC & Equestria, LLC",106 Tybrisa Street,B,106 TYBRISA ST,B,,,,review,Unit copied from separate source field; review its type
+1414,2025-1414,106,Tybrisa Street,C,"Algin Investments, LLC & Equestria, LLC",106 Tybrisa Street,C,106 TYBRISA ST,C,,,,review,Unit copied from separate source field; review its type
+1415,2025-1415,15,TS CHU Terrace,,Terese Jung,15 TS CHU Terrace,,15 TS CHU TER,,,,,normalized,
+1416,2025-1416,1508,Butler Avenue,121,Terese Jung,1508 Butler Avenue,121,1508 BUTLER AVE,121,,,,review,Unit copied from separate source field; review its type
+1417,2025-1417,1211,5th Avenue,,Jennifer Portano,1211 5th Avenue,,1211 5TH AVE,,,,,normalized,
+1418,2025-1418,17,11th Place,,17 Tybee Straits LLC,17 11th Place,,17 11TH PL,,,,,normalized,
+1419,2025-1419,7,Oceanview Court,303,Ft. Screven Villas #303 LLC,7 Oceanview Court,303,7 OCEANVIEW CT,303,,,,review,Unit copied from separate source field; review its type
+1420,2025-1420,205,Jones Avenue,,205 Jones LLC,205 Jones Avenue,,205 JONES AVE,,,,,normalized,
+1421,2025-1421,61,Solomon Avenue,,Michael Lucas,61 Solomon Avenue,,61 SOLOMON AVE,,,,,normalized,
+1422,2025-1422,1508,Butler Avenue,320,Mamadi Corra,1508 Butler Avenue,320,1508 BUTLER AVE,320,,,,review,Unit copied from separate source field; review its type
+1423,2025-1423,3,3rd Street,518,Kathee Radford,3 3rd Street,518,3 3RD ST,518,,,,review,Unit copied from separate source field; review its type
+1424,2025-1372,50,Van Horn,,Seyden Timothy Ringwald,50 Van Horn,,50 VAN HORN,,,,,normalized,

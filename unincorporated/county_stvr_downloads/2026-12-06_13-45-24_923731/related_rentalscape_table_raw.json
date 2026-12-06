@@ -1,0 +1,5863 @@
+{
+  "source": "https://services5.arcgis.com/CEpuXecVrKGiDoOH/ArcGIS/rest/services/STR_Map_and_Parcel_WFL1/FeatureServer/5",
+  "objectIdFieldName": "OBJECTID",
+  "spatialReference": null,
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 1,
+        "PIN": "10066 02028",
+        "Homestead": "No",
+        "Address": "Unit 3: 1402 Walthour Rd Savannah GA 31410",
+        "Unit_Number": "3",
+        "Owner": "Savvy Places Llc",
+        "Final_License": "STR-025693-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 2,
+        "PIN": "10066 02028",
+        "Homestead": "No",
+        "Address": "Unit 1: 1402 Walthour Rd Savannah GA 31410",
+        "Unit_Number": "1",
+        "Owner": "Savvy Places Llc",
+        "Final_License": "STR-025693-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 3,
+        "PIN": "10066 02028",
+        "Homestead": "No",
+        "Address": "Unit 4: 1402 Walthour Rd Savannah GA 31410",
+        "Unit_Number": "4",
+        "Owner": "Savvy Places Llc",
+        "Final_License": "STR-025693-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 4,
+        "PIN": "10066 02028",
+        "Homestead": "No",
+        "Address": "Unit 2: 1402 Walthour Rd Savannah GA 31410",
+        "Unit_Number": "2",
+        "Owner": "Savvy Places Llc",
+        "Final_License": "STR-025693-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 5,
+        "PIN": "10010 01007",
+        "Homestead": "Yes",
+        "Address": "146 San Marco Dr Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Brightwell Layne",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 6,
+        "PIN": "10012 02006",
+        "Homestead": "Yes",
+        "Address": "112 Catalina Dr Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Wagner Jennifer Kline & Gerald Robert Ii",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 7,
+        "PIN": "10014 01013",
+        "Homestead": "No",
+        "Address": "118 Pelican Dr Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Edwards James C",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 8,
+        "PIN": "10014 01030",
+        "Homestead": "No",
+        "Address": "112 Pelican Ct Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Cutlip David",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 9,
+        "PIN": "10014 01036",
+        "Homestead": "No",
+        "Address": "132 Pelican Dr Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Jackson & Jackson Richard & Lisa*",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 10,
+        "PIN": "10025A06016",
+        "Homestead": "No",
+        "Address": "17 Ole Oak Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Davis William Harold",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 11,
+        "PIN": "10036 02011",
+        "Homestead": "No",
+        "Address": "Unit ADU: 511 Oemler Loop Savannah GA 31410",
+        "Unit_Number": "ADU",
+        "Owner": "Mdg Wi Property, Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 12,
+        "PIN": "10036 06016",
+        "Homestead": "No",
+        "Address": "512 Pointe South Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Mathias Caitlin Savannah",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 13,
+        "PIN": "10037 01031",
+        "Homestead": "No",
+        "Address": "8 S Lake Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Alyo Imad",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 14,
+        "PIN": "10037 02005",
+        "Homestead": "No",
+        "Address": "810 Oemler Loop Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Truax, Jr. Layton Dexter",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 15,
+        "PIN": "10037 03001",
+        "Homestead": "No",
+        "Address": "522 Oemler Loop Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Spivey Tyler B",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 16,
+        "PIN": "10037 03004",
+        "Homestead": "Yes",
+        "Address": "528 Oemler Loop Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Calvert Roger Dale & Tracey K*",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 17,
+        "PIN": "10037 03030",
+        "Homestead": "No",
+        "Address": "584 Oemler Loop Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Vfh De1, Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 18,
+        "PIN": "10039 03017",
+        "Homestead": "No",
+        "Address": "908 Woodpecker Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Tierra Del Fuego, Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 19,
+        "PIN": "10040 05018",
+        "Homestead": "No",
+        "Address": "14 East St Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Lindsey & Pelle John & Rocel",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 20,
+        "PIN": "10042 01005",
+        "Homestead": "No",
+        "Address": "1131 Cobb Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "The Jochim Living Trust",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 21,
+        "PIN": "10042 01060",
+        "Homestead": "No",
+        "Address": "7 Bradford Cv Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Wilkinson & Wilkinson Brenn & Samantha*",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 22,
+        "PIN": "10042 06019",
+        "Homestead": "No",
+        "Address": "3 Sheftall Cv Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Shapira Lior & Shapira- Geppert",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 23,
+        "PIN": "10043 01039",
+        "Homestead": "Yes",
+        "Address": "123 Vickery Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Prakongsheep Narisra &",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 24,
+        "PIN": "10044 02009",
+        "Homestead": "No",
+        "Address": "7201 Tropical Way Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Pcf Investments Florida, Inc.",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 25,
+        "PIN": "10044 04001",
+        "Homestead": "No",
+        "Address": "7119 Johnny Mercer Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Jcil Rentals Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 26,
+        "PIN": "10044 06010",
+        "Homestead": "No",
+        "Address": "9 Walthour Cv Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Van Harn Zachary",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 27,
+        "PIN": "10045 03009",
+        "Homestead": "No",
+        "Address": "Unit A: 7514 Johnny Mercer Blvd Savannah GA 31410",
+        "Unit_Number": "A",
+        "Owner": "Twd Real Estate Investment, Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 28,
+        "PIN": "10045 03009",
+        "Homestead": "No",
+        "Address": "Unit B: 7514 Johnny Mercer Blvd Savannah GA 31410",
+        "Unit_Number": "B",
+        "Owner": "Twd Real Estate Investment, Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 29,
+        "PIN": "10047 01027",
+        "Homestead": "Yes",
+        "Address": "214 E Point Dr Savannah GA 31410",
+        "Unit_Number": "C",
+        "Owner": "Kaeser Heather Fries",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 30,
+        "PIN": "10047 03020",
+        "Homestead": "No",
+        "Address": "Unit ONLY: 105 E Point Dr Savannah GA 31410",
+        "Unit_Number": "ONLY",
+        "Owner": "Ross, Jr Donald Lee &",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 31,
+        "PIN": "10048 02037",
+        "Homestead": "No",
+        "Address": "6 Baker Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Pham Tu",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 32,
+        "PIN": "10052 01020",
+        "Homestead": "Yes",
+        "Address": "113 Falligant Ave Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Weimar Charles Brian",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 33,
+        "PIN": "10054 03006",
+        "Homestead": "No",
+        "Address": "21 Suncrest Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Palencia, Edwin Pantaleon",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 34,
+        "PIN": "10055 04008",
+        "Homestead": "No",
+        "Address": "17 E Point Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Smith Tammy M",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 35,
+        "PIN": "10056 02005",
+        "Homestead": "No",
+        "Address": "314 Quarterman Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Huy Mai And Lan Nguyen",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 36,
+        "PIN": "10056 03009",
+        "Homestead": "No",
+        "Address": "118 Blue Heron Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "The K&A Bellefontaine Trust Dated 04/24/",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 37,
+        "PIN": "10056 03014",
+        "Homestead": "Yes",
+        "Address": "128 Blue Heron Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Walker Devin A.",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 38,
+        "PIN": "10056 04027",
+        "Homestead": "No",
+        "Address": "201 Blue Heron Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Mccandless Melissa",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 39,
+        "PIN": "10059 08002G",
+        "Homestead": "Yes",
+        "Address": "221 Debra Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Lee Elizabeth C",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 40,
+        "PIN": "10060 04004",
+        "Homestead": "Yes",
+        "Address": "302 Larbre Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Dibba Bintou",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 41,
+        "PIN": "10061 01009",
+        "Homestead": "No",
+        "Address": "6503 Concord Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Pham Tu",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 42,
+        "PIN": "10061 01047",
+        "Homestead": "No",
+        "Address": "21 Angel Oaks Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Cockerille Christopher",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 43,
+        "PIN": "10061 04010",
+        "Homestead": "No",
+        "Address": "122 Wassaw Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Fkb Holdings Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 44,
+        "PIN": "10062 04009",
+        "Homestead": "No",
+        "Address": "17 E Deerwood Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Missroon & Missroon David A Sr & Susan H",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 45,
+        "PIN": "10062 05012",
+        "Homestead": "No",
+        "Address": "127 Penn Station Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Abisogun Abby",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 46,
+        "PIN": "10073 03011",
+        "Homestead": "Yes",
+        "Address": "39 N Cromwell Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Arceaux Ryan D.",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 47,
+        "PIN": "10074 03011",
+        "Homestead": "No",
+        "Address": "109 N Cromwell Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Le Anh",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 48,
+        "PIN": "10074 08016",
+        "Homestead": "No",
+        "Address": "127 Druid Cir Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Rene Ronald",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 49,
+        "PIN": "10075 03018",
+        "Homestead": "No",
+        "Address": "140 Penn Station Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Fortune Jochelle",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 50,
+        "PIN": "10077 04001",
+        "Homestead": "No",
+        "Address": "211 Sea Island Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Pigs Fly, Llc., A Colorado Limited Liabi",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 51,
+        "PIN": "10077 04002",
+        "Homestead": "No",
+        "Address": "4 Ossabaw Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Sears & Montalvo Sonia & Nicolas*",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 52,
+        "PIN": "10077 04020",
+        "Homestead": "No",
+        "Address": "17 Calibogue Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Molitor, Jr. Arthur Albert",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 53,
+        "PIN": "10077 07001",
+        "Homestead": "No",
+        "Address": "2 St Catherine Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Dottley Elena Svendsen",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 54,
+        "PIN": "10085 02015",
+        "Homestead": "No",
+        "Address": "109 Penrose Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Lanier Kandi O",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 55,
+        "PIN": "10085 03013",
+        "Homestead": "No",
+        "Address": "173 Penrose Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Keyser Kimberely M",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 56,
+        "PIN": "10086 02027",
+        "Homestead": "No",
+        "Address": "27 Bryan Wood Cir Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Isham Richard",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 57,
+        "PIN": "10086 04004",
+        "Homestead": "No",
+        "Address": "7 Pelican Cv Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Smith Homeservices Enterprises, Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 58,
+        "PIN": "10097 01004",
+        "Homestead": "No",
+        "Address": "107 Biltmore Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Sullivan Kelley M",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 59,
+        "PIN": "10097 08018",
+        "Homestead": "No",
+        "Address": "1420 Wilmington Island Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Daugherty Kathleen & F William*",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 60,
+        "PIN": "10115A01018",
+        "Homestead": "No",
+        "Address": "216 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Wang Lei",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 61,
+        "PIN": "10115A01055",
+        "Homestead": "No",
+        "Address": "7 Ropemaker Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Sana Dala Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 62,
+        "PIN": "10115A03041",
+        "Homestead": "No",
+        "Address": "103 Bobstay Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Wang Chang Kai",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 63,
+        "PIN": "10115A05014",
+        "Homestead": "No",
+        "Address": "212 Stonebridge Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Jamison David",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 64,
+        "PIN": "10115A06018",
+        "Homestead": "No",
+        "Address": "309 Redan Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "C2Cv-Nls Acquisitions Sc, Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 65,
+        "PIN": "10115A06026",
+        "Homestead": "No",
+        "Address": "306 Redan Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Demeo Angelo",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 66,
+        "PIN": "10115A06053",
+        "Homestead": "No",
+        "Address": "123 Turnbuckle Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Mcgee Eric Michael And Jonica Esther*",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 67,
+        "PIN": "10115A07005",
+        "Homestead": "No",
+        "Address": "310 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Furnell Roderick",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 68,
+        "PIN": "10115A07018",
+        "Homestead": "No",
+        "Address": "142 Ropemaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Dang Chau N",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 69,
+        "PIN": "10115A07059",
+        "Homestead": "No",
+        "Address": "34 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Petersen Kimberly",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 70,
+        "PIN": "10115A07079",
+        "Homestead": "No",
+        "Address": "112 Binnacle Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Spencer Julia M",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 71,
+        "PIN": "10115D02031",
+        "Homestead": "No",
+        "Address": "19 Landward Way Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Patterson Kenneth J",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 72,
+        "PIN": "10115D05027",
+        "Homestead": "No",
+        "Address": "19 Oyster Catcher Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Obbink Thomas C",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 73,
+        "PIN": "10115D05032",
+        "Homestead": "No",
+        "Address": "12 Oyster Catcher Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Nye Erin M.",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 74,
+        "PIN": "10116 01065",
+        "Homestead": "Yes",
+        "Address": "8 E Manta Cv Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Lamberto Rafael Eirea",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 75,
+        "PIN": "10126 02018",
+        "Homestead": "No",
+        "Address": "234 Oatland Island Rd #A Savannah GA 31410",
+        "Unit_Number": "#A",
+        "Owner": "Stay Here, Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 76,
+        "PIN": "10127 01016",
+        "Homestead": "Yes",
+        "Address": "Unit ADU: 904 Reita St Savannah GA 31410",
+        "Unit_Number": "ADU",
+        "Owner": "Crosby Charles",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 77,
+        "PIN": "10127 01055",
+        "Homestead": "Yes",
+        "Address": "906 Tara Ave Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Kixmiller Kyle",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 78,
+        "PIN": "10128 01014",
+        "Homestead": "Yes",
+        "Address": "350 W Penrose Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Ravan James T.",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 79,
+        "PIN": "10128 01015",
+        "Homestead": "No",
+        "Address": "366 W Penrose Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Marshwinds Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 80,
+        "PIN": "10173 01001",
+        "Homestead": "No",
+        "Address": "2 Johnny Mercer Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Viera Lake City 208 Llc & Ooj Properties",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 81,
+        "PIN": "10235 02001",
+        "Homestead": "Yes",
+        "Address": "102 Runaway Point Rd Savannah GA 31404",
+        "Unit_Number": "",
+        "Owner": "Scott Tanya Y",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 82,
+        "PIN": "10235 03001",
+        "Homestead": "No",
+        "Address": "103 Hillgate Rd Savannah GA 31404",
+        "Unit_Number": "",
+        "Owner": "Stewart Cynthia Diane",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 83,
+        "PIN": "10277 02003",
+        "Homestead": "No",
+        "Address": "2600 Tennessee Ave Savannah GA 31404",
+        "Unit_Number": "",
+        "Owner": "Harrison & Redmond Jeanette Christine &",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 84,
+        "PIN": "10299 02008",
+        "Homestead": "No",
+        "Address": "7405 Laroche Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Hofer Sharon L",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 85,
+        "PIN": "10301 03005",
+        "Homestead": "No",
+        "Address": "2426 Easy St Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "2426 Easy Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 86,
+        "PIN": "10303 01006",
+        "Homestead": "No",
+        "Address": "7612 Lynes Ct Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Waldman Joel A.",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 87,
+        "PIN": "10305 02044",
+        "Homestead": "No",
+        "Address": "7614 Wymberley Ct Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Stalvey Aniston Nicole",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 88,
+        "PIN": "10306 01003",
+        "Homestead": "No",
+        "Address": "411 Parkersburg Rd Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Savannah Slumbers, Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 89,
+        "PIN": "10356 01012",
+        "Homestead": "No",
+        "Address": "1 Bransby Dr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Chambers Eric Blake & Kelly Brooke*",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 90,
+        "PIN": "10356 02002D",
+        "Homestead": "No",
+        "Address": "7610 Skidaway Rd Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Black Block Investments Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 91,
+        "PIN": "10359 01010",
+        "Homestead": "No",
+        "Address": "2241 Norwood Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Long Steven",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 92,
+        "PIN": "10359 01018",
+        "Homestead": "No",
+        "Address": "2218 Cinder Landing Ct Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Smith Charlie",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 93,
+        "PIN": "10360 06021",
+        "Homestead": "No",
+        "Address": "28 Norwood Ct Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Vaughn Patricia Davis",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 94,
+        "PIN": "10361 07054",
+        "Homestead": "No",
+        "Address": "136 S Robinhood Dr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Patriot Family Homes Georga 4 Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 95,
+        "PIN": "10366 05017",
+        "Homestead": "No",
+        "Address": "101 Michael Ct Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Hipp Laverne M",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 96,
+        "PIN": "10375 08034",
+        "Homestead": "No",
+        "Address": "7322 Grant St Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Kauk Matthew",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 97,
+        "PIN": "10376 02020",
+        "Homestead": "No",
+        "Address": "7339 Leghorn St Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Leon Sylvia",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 98,
+        "PIN": "10376 06004A",
+        "Homestead": "No",
+        "Address": "2207 Washington St Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Vfh De1 Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 99,
+        "PIN": "10477 02012",
+        "Homestead": "No",
+        "Address": "1504 Creighton Pl Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Rhoden Howard Ervin",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 100,
+        "PIN": "10477 02020",
+        "Homestead": "No",
+        "Address": "8441 Laberta Blvd Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "T&Mj Investment Properties Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 101,
+        "PIN": "10477 05007",
+        "Homestead": "No",
+        "Address": "8522 Laberta Blvd Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Whitcc Properties, Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 102,
+        "PIN": "10498 08005",
+        "Homestead": "No",
+        "Address": "1510 Buckingham Way Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Sell Christopher David",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 103,
+        "PIN": "10520 03007",
+        "Homestead": "No",
+        "Address": "Unit 1: 561 Mendel Ave Savannah GA 31406",
+        "Unit_Number": "1",
+        "Owner": "Pfh Propco Al1 Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 104,
+        "PIN": "10520 03007",
+        "Homestead": "No",
+        "Address": "Unit 2: 561 Mendel Ave Savannah GA 31406",
+        "Unit_Number": "UNIT2",
+        "Owner": "Pfh Propco Al1 Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 105,
+        "PIN": "10745 03012",
+        "Homestead": "Yes",
+        "Address": "Unit ADU: 4810 Garrard Ave Savannah GA 31405",
+        "Unit_Number": "ADU",
+        "Owner": "Miller & Miller Janet E & Max",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 106,
+        "PIN": "10747 10028",
+        "Homestead": "No",
+        "Address": "236 Sandlewood Dr Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Thornton Lisa L",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 107,
+        "PIN": "10787 01005",
+        "Homestead": "No",
+        "Address": "5703 Garrard Ave Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Smith Charles Ray Iii",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 108,
+        "PIN": "10788 02016",
+        "Homestead": "No",
+        "Address": "4 Glen Oaks Ct Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Gordon Joseph C",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 109,
+        "PIN": "10788 02042",
+        "Homestead": "No",
+        "Address": "35 Brandle Way Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Lovely Lin Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 110,
+        "PIN": "10788 03005",
+        "Homestead": "No",
+        "Address": "132 Glen Oaks Dr Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Snowden Jack & Arlene",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 111,
+        "PIN": "10789 04027",
+        "Homestead": "No",
+        "Address": "102 Sandlewood Dr Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Pfh Propco Al1 Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 112,
+        "PIN": "10838 01003",
+        "Homestead": "No",
+        "Address": "136 Red Gate Farms Trl Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Gp & Mm Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 113,
+        "PIN": "10991D02015",
+        "Homestead": "Yes",
+        "Address": "41 Montero Dr Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Rivers Ebony C",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 114,
+        "PIN": "10991D02048",
+        "Homestead": "No",
+        "Address": "146 Fontenot Dr Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Edmonds Jerrica T",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 115,
+        "PIN": "10993D02054",
+        "Homestead": "No",
+        "Address": "251 Sugar Mill Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Knoerl Thomas K",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 116,
+        "PIN": "10993E03002",
+        "Homestead": "No",
+        "Address": "161 Stockbridge Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Powell Matthew",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 117,
+        "PIN": "10994 01026C",
+        "Homestead": "Yes",
+        "Address": "2129 Grove Point Rd Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Bringman David",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 118,
+        "PIN": "11003D06012",
+        "Homestead": "No",
+        "Address": "175 Rice Mill Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Tyler Neil Alan & Joan*",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 119,
+        "PIN": "11004C01003",
+        "Homestead": "No",
+        "Address": "47 King Henry Ct Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Cole Bernard",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 120,
+        "PIN": "11004C01017",
+        "Homestead": "No",
+        "Address": "41 King Henry Ct Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Primis Estates Ga, Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 121,
+        "PIN": "11004E03052",
+        "Homestead": "No",
+        "Address": "124 Red Fox Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Lloyd Tracey Lavette",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 122,
+        "PIN": "11004J09001",
+        "Homestead": "No",
+        "Address": "101 Wren Ct Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Stokes Joseph Jeffery",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 123,
+        "PIN": "11007B01031",
+        "Homestead": "No",
+        "Address": "159 Laurelwood Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Ed Property Management, Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 124,
+        "PIN": "11007B02017",
+        "Homestead": "No",
+        "Address": "170 Laurelwood Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Pfh Propco Al1 Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 125,
+        "PIN": "11007C02065",
+        "Homestead": "No",
+        "Address": "173 Little River Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Pleasant Escapes Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 126,
+        "PIN": "11007C04011",
+        "Homestead": "No",
+        "Address": "18 Clearwater Ln Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Alfaro Hugo N & Francisca",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 127,
+        "PIN": "11008D07036",
+        "Homestead": "No",
+        "Address": "610 Stonebridge Cir Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Rhau Hadley",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 128,
+        "PIN": "11008E03082",
+        "Homestead": "Yes",
+        "Address": "199 Cherry Laural Ln Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Oswell Ajaye O.",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 129,
+        "PIN": "11009E02002",
+        "Homestead": "No",
+        "Address": "172 Berwick Lakes Blvd Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Gomez Absalon Arnoldo",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 130,
+        "PIN": "11009F01166",
+        "Homestead": "No",
+        "Address": "182 Aquinnah Dr Pooler GA 31322",
+        "Unit_Number": "",
+        "Owner": "Yddgai Unlimited Ventures Llc",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 131,
+        "PIN": "11037 01022Y",
+        "Homestead": "Yes",
+        "Address": "1058 Fort Argyle Rd Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Hickey Annette",
+        "Final_License": "",
+        "Status": "Potentially Unlicensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 132,
+        "PIN": "10011 02004",
+        "Homestead": "No",
+        "Address": "130 San Marco Dr Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Mannion Lance",
+        "Final_License": "STR-026161-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 133,
+        "PIN": "10011 02010",
+        "Homestead": "No",
+        "Address": "140 San Marco Dr Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Hh Real Estate Investments Inc",
+        "Final_License": "STR-024944",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 134,
+        "PIN": "10013 01021",
+        "Homestead": "No",
+        "Address": "114 Andrea Dr Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Jack & Belinda Flanigan Real Estate Llc",
+        "Final_License": "STR-025697-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 135,
+        "PIN": "10013 02001",
+        "Homestead": "No",
+        "Address": "51 Estill Hammock Rd Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Mccall Joshua",
+        "Final_License": "STR-025923-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 136,
+        "PIN": "10013 02010",
+        "Homestead": "No",
+        "Address": "33 Estill Hammock Rd Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Jack & Belinda Flanigan Real Estate, Llc",
+        "Final_License": "STR-025698-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 137,
+        "PIN": "10014 01003",
+        "Homestead": "No",
+        "Address": "4 Estill Hammock Rd Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Richbourgh Sarah D & Etal*",
+        "Final_License": "STR-026557-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 138,
+        "PIN": "10014 01014",
+        "Homestead": "Yes",
+        "Address": "120 Pelican Dr Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Adams Daniel L.",
+        "Final_License": "STR-026582-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 139,
+        "PIN": "10014 01015",
+        "Homestead": "No",
+        "Address": "122 Pelican Dr Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Baessler David A. &",
+        "Final_License": "STR-025835-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 140,
+        "PIN": "10014 01028",
+        "Homestead": "Yes",
+        "Address": "116 Pelican Ct Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Albert Geoffrey J",
+        "Final_License": "STR-025784-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 141,
+        "PIN": "10014 01033",
+        "Homestead": "No",
+        "Address": "106 Pelican Ct Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Fair Reuben Jacob Jr",
+        "Final_License": "STR-026200-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 142,
+        "PIN": "10014 01040",
+        "Homestead": "Yes",
+        "Address": "140 Pelican Dr Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Bazemore Lex K & Shannon L",
+        "Final_License": "STR-026369-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 143,
+        "PIN": "10021 01002",
+        "Homestead": "No",
+        "Address": "2552 Crusoe Island Dr Tybee Island GA 31328",
+        "Unit_Number": "",
+        "Owner": "Griffith & Griffith Sandra & Rickey",
+        "Final_License": "STR-025029",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 144,
+        "PIN": "10025A04003",
+        "Homestead": "No",
+        "Address": "28 River Oaks Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "28 River Oaks Llc",
+        "Final_License": "STR-026170-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 145,
+        "PIN": "10025C01053",
+        "Homestead": "No",
+        "Address": "21 Barnacle Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Mayorga Larry L & Cheryl A *",
+        "Final_License": "STR-025577-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 146,
+        "PIN": "10025C02015",
+        "Homestead": "No",
+        "Address": "107 Runner Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Holder Timothy Day & Connie Crews*",
+        "Final_License": "STR-025473-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 147,
+        "PIN": "10025C02017",
+        "Homestead": "No",
+        "Address": "111 Runner Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Pack Heather Alexander",
+        "Final_License": "STR-026302-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 148,
+        "PIN": "10025C03012",
+        "Homestead": "No",
+        "Address": "108 Runner Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Krueger, Alaura",
+        "Final_License": "STR-026403-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 149,
+        "PIN": "10025C03014",
+        "Homestead": "No",
+        "Address": "112 Runner Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Flocos Nicholas J",
+        "Final_License": "STR-025797-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 150,
+        "PIN": "10025D01032",
+        "Homestead": "No",
+        "Address": "4 Highpoint Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Kostick Kelli",
+        "Final_License": "STR-025755-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 151,
+        "PIN": "10025E03035",
+        "Homestead": "No",
+        "Address": "127 Teakwood Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Walsh Tom & Dawn*",
+        "Final_License": "STR-025436-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 152,
+        "PIN": "10035 02046",
+        "Homestead": "No",
+        "Address": "29 Morningside Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Dufour Steven R & Lenell E*",
+        "Final_License": "STR-025691-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 153,
+        "PIN": "10035 02047",
+        "Homestead": "No",
+        "Address": "27 Morningside Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Lindsey John R.",
+        "Final_License": "STR-025692-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 154,
+        "PIN": "10036 01008",
+        "Homestead": "No",
+        "Address": "805 Betz Creek Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "805 Betz Creek, Llc",
+        "Final_License": "STR-025592-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 155,
+        "PIN": "10037 01028",
+        "Homestead": "No",
+        "Address": "14 S Lake Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Patriot Family Homes, Georgia 1, Llc",
+        "Final_License": "STR-025899-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 156,
+        "PIN": "10037 01046",
+        "Homestead": "No",
+        "Address": "529 Pointe South Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "River Of Dreams, Llc",
+        "Final_License": "STR-025594-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 157,
+        "PIN": "10037 02002",
+        "Homestead": "No",
+        "Address": "816 Oemler Loop Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Smith Michael",
+        "Final_License": "STR-025624-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 158,
+        "PIN": "10037 02019",
+        "Homestead": "No",
+        "Address": "116 Brevard Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Earhart Howard Jeffrey & Stacy D*",
+        "Final_License": "STR-026602-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 159,
+        "PIN": "10037 02031",
+        "Homestead": "No",
+        "Address": "4 Shad River Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Greenant4, Llc",
+        "Final_License": "STR-025140",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 160,
+        "PIN": "10037 02037",
+        "Homestead": "Yes",
+        "Address": "16 Shad River Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Scott Tammy Lee",
+        "Final_License": "STR-025807-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 161,
+        "PIN": "10037 04003",
+        "Homestead": "No",
+        "Address": "518 Pointe South Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Williams Dianne M",
+        "Final_License": "STR-025627-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 162,
+        "PIN": "10037 04005",
+        "Homestead": "No",
+        "Address": "522 Pointe South Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Kumar Sai C",
+        "Final_License": "STR-025752-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 163,
+        "PIN": "10037 04016",
+        "Homestead": "No",
+        "Address": "535 Pointe North Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Munoz & Hall Jonathan David &",
+        "Final_License": "STR-025866-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 164,
+        "PIN": "10037 05011",
+        "Homestead": "No",
+        "Address": "520 Pointe North Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Abiz Leandro De Oliveira",
+        "Final_License": "STR-026512-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 165,
+        "PIN": "10037 05012",
+        "Homestead": "No",
+        "Address": "518 Pointe North Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Cordero Carlos A & Marcella M",
+        "Final_License": "STR-025105",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 166,
+        "PIN": "10039 06014",
+        "Homestead": "No",
+        "Address": "633 Whippoorwill Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "633 Whippoorwill Road, Llc",
+        "Final_License": "STR-025580-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 167,
+        "PIN": "10040 01007",
+        "Homestead": "Yes",
+        "Address": "904 Penn Waller Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Beckworth Mary Faith & James K*",
+        "Final_License": "STR-025593-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 168,
+        "PIN": "10040 01012",
+        "Homestead": "No",
+        "Address": "916 Penn Waller Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Blood Peggy A",
+        "Final_License": "STR-025689-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 169,
+        "PIN": "10040 01013",
+        "Homestead": "Yes",
+        "Address": "918 Penn Waller Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Blood Peggy A",
+        "Final_License": "STR-025699-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 170,
+        "PIN": "10040 02015",
+        "Homestead": "No",
+        "Address": "1009 Bob White Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Carlisle Matthew & Jennifer*",
+        "Final_License": "STR-025024",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 171,
+        "PIN": "10040 05017",
+        "Homestead": "No",
+        "Address": "Nositus Apn 1004005017",
+        "Unit_Number": "",
+        "Owner": "Scenic Savannah Vacation Rentals, Llc",
+        "Final_License": "STR-025764-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 172,
+        "PIN": "10040 08015",
+        "Homestead": "No",
+        "Address": "917 Bob White Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Hess Steven Scott",
+        "Final_License": "STR-026571-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 173,
+        "PIN": "10041 01007",
+        "Homestead": "No",
+        "Address": "710 Penn Waller Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Gallegly Services Llc",
+        "Final_License": "STR-025654-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 174,
+        "PIN": "10041 01019",
+        "Homestead": "No",
+        "Address": "1116 Cobb Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Woller Lindsey M.",
+        "Final_License": "STR-025955-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 175,
+        "PIN": "10041 04013",
+        "Homestead": "No",
+        "Address": "11 Black Forest Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Erwin Christopher",
+        "Final_License": "STR-025911-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 176,
+        "PIN": "10041 06003",
+        "Homestead": "No",
+        "Address": "1023 Brittlewood Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Jett Theresa L.",
+        "Final_License": "STR-025609-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 177,
+        "PIN": "10042 01042",
+        "Homestead": "No",
+        "Address": "133 S Sheftall Cir Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Mohiuddin Khaja K. &",
+        "Final_License": "STR-025716-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 178,
+        "PIN": "10042 01048",
+        "Homestead": "No",
+        "Address": "5 Bradford Cv Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Mckinley Bradford Cv Llc",
+        "Final_License": "STR-025914-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 179,
+        "PIN": "10042 01052",
+        "Homestead": "No",
+        "Address": "130 N Sheftall Cir Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Dipaolo Marisa",
+        "Final_License": "STR-025696-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 180,
+        "PIN": "10042 01067",
+        "Homestead": "No",
+        "Address": "7 Cedar Cv Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Campbell Dwight & Mary Ellen*",
+        "Final_License": "STR-026284-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 181,
+        "PIN": "10042 01070",
+        "Homestead": "No",
+        "Address": "1 Cedar Cv Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Mcconnell & Mcconnell Emily Clark&Pete*",
+        "Final_License": "STR-026175-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 182,
+        "PIN": "10042 01080",
+        "Homestead": "No",
+        "Address": "108 N Sheftall Cir Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Daniels Charity",
+        "Final_License": "STR-025861-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 183,
+        "PIN": "10042 02008",
+        "Homestead": "Yes",
+        "Address": "923 Betz Creek Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Black Shawn Farley",
+        "Final_License": "STR-025711-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 184,
+        "PIN": "10042 06024",
+        "Homestead": "No",
+        "Address": "13 Sheftall Cv Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Hall & Pizarro Gregory & Roxanne A",
+        "Final_License": "STR-025116",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 185,
+        "PIN": "10042 06042",
+        "Homestead": "No",
+        "Address": "18 Sheftall Cv Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Daniels Charity",
+        "Final_License": "STR-026577-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 186,
+        "PIN": "10044 01006",
+        "Homestead": "No",
+        "Address": "7024 Johnny Mercer Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Dtjc Rentals Llc",
+        "Final_License": "STR-025632-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 187,
+        "PIN": "10044 02006",
+        "Homestead": "No",
+        "Address": "104 Quarterman Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Cordero & Cordero Carlos A & Marcella M",
+        "Final_License": "STR-025106",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 188,
+        "PIN": "10044 06012",
+        "Homestead": "No",
+        "Address": "13 Walthour Cv Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Mathis Charles R & Heather",
+        "Final_License": "STR-025798-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 189,
+        "PIN": "10044 08014",
+        "Homestead": "No",
+        "Address": "4 Rivermist Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Vfh De1, Llc",
+        "Final_License": "STR-025788-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 190,
+        "PIN": "10044A01015",
+        "Homestead": "No",
+        "Address": "109 Picket Row Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Dimock Jeffrey Scott",
+        "Final_License": "STR-024788",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 191,
+        "PIN": "10045 01002",
+        "Homestead": "No",
+        "Address": "7212 Johnny Mercer Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Snell Dylan Brody &",
+        "Final_License": "STR-025954-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 192,
+        "PIN": "10045 01004",
+        "Homestead": "No",
+        "Address": "Unit 1: 7216 Johnny Mercer Blvd Savannah GA 31410",
+        "Unit_Number": "1",
+        "Owner": "Missroon David A & Susan H",
+        "Final_License": "STR-025722-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 193,
+        "PIN": "10045 01004",
+        "Homestead": "No",
+        "Address": "Unit 2: 7216 Johnny Mercer Blvd Savannah GA 31410",
+        "Unit_Number": "2",
+        "Owner": "Missroon David A & Susan H",
+        "Final_License": "STR-024875",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 194,
+        "PIN": "10045 01006",
+        "Homestead": "Yes",
+        "Address": "Unit A: 7220 Johnny Mercer Blvd Savannah GA 31410",
+        "Unit_Number": "A",
+        "Owner": "Evans & Moore Robert T & Tonya M*",
+        "Final_License": "STR-025420-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 195,
+        "PIN": "10045 12044",
+        "Homestead": "No",
+        "Address": "302 Quarterman Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Lieser Christopher J.",
+        "Final_License": "STR-025958-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 196,
+        "PIN": "10045 13006",
+        "Homestead": "No",
+        "Address": "7310 Tropical Way Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Dorothy Cardillo, For Life, And Susan Ca",
+        "Final_License": "STR-025332-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 197,
+        "PIN": "10045 14005",
+        "Homestead": "Yes",
+        "Address": "7209 Golden Isles Way Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Lewis Lillian",
+        "Final_License": "STR-025777-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 198,
+        "PIN": "10046 02007C",
+        "Homestead": "No",
+        "Address": "7897 E Us Highway 80 Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Metts Rachel F.",
+        "Final_License": "STR-026597-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 199,
+        "PIN": "10046 02009",
+        "Homestead": "No",
+        "Address": "7833 Johnny Mercer Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Missroon Michael K",
+        "Final_License": "STR-025565-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 200,
+        "PIN": "10046 06002",
+        "Homestead": "No",
+        "Address": "7612 Johnny Mercer Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Pourcely Francisco J.",
+        "Final_License": "STR-025582-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 201,
+        "PIN": "10046 07005",
+        "Homestead": "No",
+        "Address": "7712 Johnny Mercer Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "6Th Heart, Llc",
+        "Final_License": "STR-026468-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 202,
+        "PIN": "10047 01013",
+        "Homestead": "Yes",
+        "Address": "24 Brannen Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Collins & Morgan Jeremiah P & Carol*",
+        "Final_License": "STR-025649-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 203,
+        "PIN": "10047 01025C",
+        "Homestead": "No",
+        "Address": "214 E Point Dr #C Savannah GA 31410",
+        "Unit_Number": "C",
+        "Owner": "Redding Mark E & Kathy C*",
+        "Final_License": "STR-026183-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 204,
+        "PIN": "10047 03005",
+        "Homestead": "No",
+        "Address": "217 E Point Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Van Houten Patrick M",
+        "Final_License": "STR-026028-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 205,
+        "PIN": "10047 03018",
+        "Homestead": "No",
+        "Address": "109 E Point Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Xiao Yao",
+        "Final_License": "STR-025610-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 206,
+        "PIN": "10048 01003",
+        "Homestead": "No",
+        "Address": "505 Quarterman Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Talahi Investments Llc",
+        "Final_License": "STR-025715-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 207,
+        "PIN": "10048 01010",
+        "Homestead": "No",
+        "Address": "533 Quarterman Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "533 Quarterman Drive, Llc",
+        "Final_License": "STR-025537-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 208,
+        "PIN": "10049 01004",
+        "Homestead": "No",
+        "Address": "127 Falligant Ave Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Liveoakies Llc",
+        "Final_License": "STR-025771-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 209,
+        "PIN": "10053 01008A",
+        "Homestead": "No",
+        "Address": "633 Suncrest Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Barnes Caleb D & Erica N*",
+        "Final_License": "STR-025066",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 210,
+        "PIN": "10053 01009",
+        "Homestead": "Yes",
+        "Address": "635 Suncrest Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Resende Anderson",
+        "Final_License": "STR-026324-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 211,
+        "PIN": "10054 01011",
+        "Homestead": "No",
+        "Address": "612 Suncrest Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Schulte Steven P",
+        "Final_License": "STR-025761-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 212,
+        "PIN": "10054 03003",
+        "Homestead": "No",
+        "Address": "15 Suncrest Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Cordero, Carlos A",
+        "Final_License": "STR-025915-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 213,
+        "PIN": "10054 03005",
+        "Homestead": "No",
+        "Address": "19 Suncrest Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Missroon Heather",
+        "Final_License": "STR-026019-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 214,
+        "PIN": "10054 03015",
+        "Homestead": "No",
+        "Address": "24 Nilsson Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Luka Homes Llc",
+        "Final_License": "STR-025732-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 215,
+        "PIN": "10055 01003",
+        "Homestead": "No",
+        "Address": "6 Lake Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Heirloom Investment, Llc",
+        "Final_License": "STR-025598-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 216,
+        "PIN": "10055 04006",
+        "Homestead": "No",
+        "Address": "101 E Point Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Reed Sharron Kay",
+        "Final_License": "STR-025613-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 217,
+        "PIN": "10056 02021",
+        "Homestead": "No",
+        "Address": "Unit MAIN: 100 Blue Heron Dr Savannah GA 31410",
+        "Unit_Number": "MAIN",
+        "Owner": "Cordero Marcella M.",
+        "Final_License": "STR-025921-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 218,
+        "PIN": "10056 02021",
+        "Homestead": "No",
+        "Address": "Unit 1: 100 Blue Heron Dr Savannah GA 31410",
+        "Unit_Number": "1",
+        "Owner": "Cordero Marcella M.",
+        "Final_License": "STR-025919-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 219,
+        "PIN": "10056 02021",
+        "Homestead": "No",
+        "Address": "Unit 2: 100 Blue Heron Dr Savannah GA 31410",
+        "Unit_Number": "2",
+        "Owner": "Cordero Marcella M.",
+        "Final_License": "STR-025920-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 220,
+        "PIN": "10056 05001",
+        "Homestead": "No",
+        "Address": "208 Blue Heron Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Whitehurst Scott D.",
+        "Final_License": "STR-025850-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 221,
+        "PIN": "10057 02004",
+        "Homestead": "Yes",
+        "Address": "210 Christie Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Stephens & Greene Mark K & Elissa*",
+        "Final_License": "STR-025680-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 222,
+        "PIN": "10059 01006A",
+        "Homestead": "No",
+        "Address": "Unit 2: 6714 Johnny Mercer Blvd Savannah GA 31410",
+        "Unit_Number": "2",
+        "Owner": "Jjsdo Rentals, Llc",
+        "Final_License": "STR-025630-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 223,
+        "PIN": "10059 01006A",
+        "Homestead": "No",
+        "Address": "Unit 1: 6714 Johnny Mercer Blvd Savannah GA 31410",
+        "Unit_Number": "1",
+        "Owner": "Jjsdo Rentals, Llc",
+        "Final_License": "STR-025633-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 224,
+        "PIN": "10059 01038",
+        "Homestead": "No",
+        "Address": "6715 Sand Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Farnella & Farnella Dylan Thomas & Antho",
+        "Final_License": "STR-025003",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 225,
+        "PIN": "10059 02013",
+        "Homestead": "Yes",
+        "Address": "217 Hillary Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Ferris Edward R & Gayle S",
+        "Final_License": "STR-025740-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 226,
+        "PIN": "10061 01043",
+        "Homestead": "No",
+        "Address": "29 Angel Oaks Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Romine Jill M.",
+        "Final_License": "STR-025902-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 227,
+        "PIN": "10061 03025",
+        "Homestead": "No",
+        "Address": "206 Penn Waller Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Dinknack, Llc",
+        "Final_License": "STR-025858-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 228,
+        "PIN": "10066 01003A",
+        "Homestead": "No",
+        "Address": "1316 Walthour Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Wilmington Properties Llc",
+        "Final_License": "STR-025810-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 229,
+        "PIN": "10066 01015",
+        "Homestead": "Yes",
+        "Address": "1318 Walthour Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Jakubowski Eugene & Sherry",
+        "Final_License": "STR-025822-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 230,
+        "PIN": "10066 02029",
+        "Homestead": "No",
+        "Address": "1402 Walthour Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Savvy Places Llc",
+        "Final_License": "STR-025694-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 231,
+        "PIN": "10066 03014",
+        "Homestead": "No",
+        "Address": "1507 Walthour Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Vaughn & Mood Joyce E & Pamela",
+        "Final_License": "STR-026341-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 232,
+        "PIN": "10067 01017",
+        "Homestead": "No",
+        "Address": "1521 Walthour Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Jennifer H Daniels A/K/A Jennifer Harper",
+        "Final_License": "STR-026340-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 233,
+        "PIN": "10067 02003",
+        "Homestead": "Yes",
+        "Address": "1518 Walthour Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Scoville Cory",
+        "Final_License": "STR-026278-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 234,
+        "PIN": "10067 02035",
+        "Homestead": "No",
+        "Address": "1512 Walthour Rd #B Savannah GA 31410",
+        "Unit_Number": "B",
+        "Owner": "Hayward Nathaniel",
+        "Final_License": "STR-025059",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 235,
+        "PIN": "10074 06011",
+        "Homestead": "No",
+        "Address": "8 Wyckfield Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Werntz Gilbert H Iii & Alice D*",
+        "Final_License": "STR-026115-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 236,
+        "PIN": "10074 06012",
+        "Homestead": "No",
+        "Address": "10 Wyckfield Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Werntz Alice D.",
+        "Final_License": "STR-026114-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 237,
+        "PIN": "10075 02006",
+        "Homestead": "No",
+        "Address": "35 E Deerwood Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Harley Declan",
+        "Final_License": "STR-026037-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 238,
+        "PIN": "10076 02005",
+        "Homestead": "Yes",
+        "Address": "Unit 2: 120 Okatee Dr Savannah GA 31410",
+        "Unit_Number": "2",
+        "Owner": "Noonan Karla D & Todd B",
+        "Final_License": "STR-025829-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 239,
+        "PIN": "10076 02009",
+        "Homestead": "Yes",
+        "Address": "112 Okatee Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Luciani Carter Metts",
+        "Final_License": "STR-025629-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 240,
+        "PIN": "10076 04015",
+        "Homestead": "No",
+        "Address": "122 Nassau Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Barry Ann Jane",
+        "Final_License": "STR-026086-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 241,
+        "PIN": "10077 03023",
+        "Homestead": "No",
+        "Address": "11 Ossabaw Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Mid South Investments #100 Llc",
+        "Final_License": "STR-025607-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 242,
+        "PIN": "10077 04006",
+        "Homestead": "No",
+        "Address": "12 Ossabaw Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Amenson Glen A & Gloria F",
+        "Final_License": "STR-025685-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 243,
+        "PIN": "10077 05004",
+        "Homestead": "No",
+        "Address": "8 Calibogue Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Warwick Seth D.",
+        "Final_License": "STR-024927",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 244,
+        "PIN": "10077 05015",
+        "Homestead": "No",
+        "Address": "23 Sapelo Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Nichols Donna F",
+        "Final_License": "STR-026363-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 245,
+        "PIN": "10077 05025",
+        "Homestead": "No",
+        "Address": "3 Sapelo Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Thacker Christy A",
+        "Final_License": "STR-025748-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 246,
+        "PIN": "10077 06004",
+        "Homestead": "No",
+        "Address": "8 Sapelo Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Witmer & Witmer Norman Eugene & Celia G",
+        "Final_License": "STR-025004",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 247,
+        "PIN": "10077 06011",
+        "Homestead": "No",
+        "Address": "22 Sapelo Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "22 Sapelo Llc",
+        "Final_License": "STR-025718-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 248,
+        "PIN": "10081 01020",
+        "Homestead": "No",
+        "Address": "406 Suncrest Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "The Woodsmen Llc",
+        "Final_License": "STR-024907",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 249,
+        "PIN": "10082 01003",
+        "Homestead": "Yes",
+        "Address": "Unit ADU: 521 Suncrest Blvd Savannah GA 31410",
+        "Unit_Number": "ADU",
+        "Owner": "The Harkleroad Family Living Trust",
+        "Final_License": "STR-026568-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 250,
+        "PIN": "10082 01019",
+        "Homestead": "No",
+        "Address": "557 Suncrest Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Arkins Sarah",
+        "Final_License": "STR-025802-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 251,
+        "PIN": "10082 02017",
+        "Homestead": "No",
+        "Address": "109 Twelve Oaks Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Simcic Estates Llc",
+        "Final_License": "STR-025596-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 252,
+        "PIN": "10084 03001",
+        "Homestead": "No",
+        "Address": "212 Battery Way Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Zaloumis Matthew",
+        "Final_License": "STR-025602-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 253,
+        "PIN": "10084 03008",
+        "Homestead": "No",
+        "Address": "215 Battery Cres Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Alabdullah Raed F.",
+        "Final_License": "STR-025757-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 254,
+        "PIN": "10084 08001",
+        "Homestead": "No",
+        "Address": "310 Penrose Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "310 Penrose Drive Llc",
+        "Final_License": "STR-025585-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 255,
+        "PIN": "10086 02006",
+        "Homestead": "No",
+        "Address": "174 Penrose Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Roush Carrie E.",
+        "Final_License": "STR-025842-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 256,
+        "PIN": "10086 02015",
+        "Homestead": "No",
+        "Address": "170 Penrose Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Nola Re Enterprises Llc",
+        "Final_License": "STR-025595-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 257,
+        "PIN": "10086 03012",
+        "Homestead": "No",
+        "Address": "4 Bryan Wood Cir Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Resende Anderson",
+        "Final_License": "STR-025760-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 258,
+        "PIN": "10095 03042",
+        "Homestead": "No",
+        "Address": "1107 Wilmington Island Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Morales Vian",
+        "Final_License": "STR-025671-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 259,
+        "PIN": "10096 01006B",
+        "Homestead": "No",
+        "Address": "1233 Wilmington Island Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Hess Eric C.",
+        "Final_License": "STR-024985",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 260,
+        "PIN": "10096 04008",
+        "Homestead": "No",
+        "Address": "1224 Wilmington Island Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "1224 Wilmington Island Rd, Llc",
+        "Final_License": "STR-025998-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 261,
+        "PIN": "10097 05001",
+        "Homestead": "Yes",
+        "Address": "1345 Wilmington Island Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Adams Jr& Adams John Michael & Esmeralda",
+        "Final_License": "STR-025672-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 262,
+        "PIN": "10098 02009",
+        "Homestead": "No",
+        "Address": "1940 Stone St Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "1940 Stone Street Llc",
+        "Final_License": "STR-025766-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 263,
+        "PIN": "10098 03012",
+        "Homestead": "No",
+        "Address": "2020 Walthour Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Patton Matthew",
+        "Final_License": "STR-025836-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 264,
+        "PIN": "10098 04018",
+        "Homestead": "No",
+        "Address": "1917 Stone St Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Howkins John H Jr",
+        "Final_License": "STR-025765-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 265,
+        "PIN": "10100 01009",
+        "Homestead": "Yes",
+        "Address": "1802 Wilmington Island Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Huszty Valeria S & Joseph A As Trustees*",
+        "Final_License": "STR-025615-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 266,
+        "PIN": "10100 02007",
+        "Homestead": "No",
+        "Address": "2324 East Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Walthour Investments, Llc",
+        "Final_License": "STR-024841",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 267,
+        "PIN": "10108 01012",
+        "Homestead": "Yes",
+        "Address": "730 Wilmington Island Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Wilmington River Home, Llc",
+        "Final_License": "STR-025743-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 268,
+        "PIN": "10115A01019",
+        "Homestead": "No",
+        "Address": "218 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Jacobs Bruce W & Eva A",
+        "Final_License": "STR-025960-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 269,
+        "PIN": "10115A01029",
+        "Homestead": "No",
+        "Address": "145 Ropemaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Elwood Kenneth L & Cortney R*",
+        "Final_License": "STR-026318-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 270,
+        "PIN": "10115A01050",
+        "Homestead": "No",
+        "Address": "17 Ropemaker Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Stay Here Llc",
+        "Final_License": "STR-025118",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 271,
+        "PIN": "10115A02005",
+        "Homestead": "No",
+        "Address": "109 Mapmaker Cv Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Flynn Amy",
+        "Final_License": "STR-025860-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 272,
+        "PIN": "10115A02040",
+        "Homestead": "No",
+        "Address": "4 N Blockade Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Mccandless Ryan Andru & Melissa Irene",
+        "Final_License": "STR-025684-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 273,
+        "PIN": "10115A02047",
+        "Homestead": "No",
+        "Address": "101 Blockade Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Buckner Patricia C",
+        "Final_License": "STR-025619-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 274,
+        "PIN": "10115A02053",
+        "Homestead": "Yes",
+        "Address": "106 Blockade Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Mchale Connie D & Martin T Iii*",
+        "Final_License": "STR-026469-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 275,
+        "PIN": "10115A02063",
+        "Homestead": "No",
+        "Address": "213 Redan Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Mclendon Cecil",
+        "Final_License": "STR-025639-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 276,
+        "PIN": "10115A03006",
+        "Homestead": "No",
+        "Address": "109 Stonebridge Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Deeb Erica",
+        "Final_License": "STR-025806-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 277,
+        "PIN": "10115A03045",
+        "Homestead": "No",
+        "Address": "106 Redan Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Tellez Oscar",
+        "Final_License": "STR-025781-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 278,
+        "PIN": "10115A03049",
+        "Homestead": "Yes",
+        "Address": "114 Redan Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Kilen Geir",
+        "Final_License": "STR-025873-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 279,
+        "PIN": "10115A03056",
+        "Homestead": "No",
+        "Address": "128 Redan Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Koussa Mona",
+        "Final_License": "STR-025584-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 280,
+        "PIN": "10115A04003",
+        "Homestead": "No",
+        "Address": "117 Stonebridge Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Dcr & Company Llc",
+        "Final_License": "STR-025847-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 281,
+        "PIN": "10115A04015",
+        "Homestead": "No",
+        "Address": "109 Stonebridge Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Pappas Carole B",
+        "Final_License": "STR-026572-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 282,
+        "PIN": "10115A05009",
+        "Homestead": "No",
+        "Address": "202 Stonebridge Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Brown Abbie Rebecca",
+        "Final_License": "STR-025880-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 283,
+        "PIN": "10115A06003",
+        "Homestead": "No",
+        "Address": "105 Bowsprit Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Nu Dang Thuy Chau",
+        "Final_License": "STR-025622-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 284,
+        "PIN": "10115A06030",
+        "Homestead": "No",
+        "Address": "203 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Knowles Casey &",
+        "Final_License": "STR-025846-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 285,
+        "PIN": "10115A06042",
+        "Homestead": "No",
+        "Address": "301 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Verity Group Leasing Llc",
+        "Final_License": "STR-025839-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 286,
+        "PIN": "10115A06047",
+        "Homestead": "No",
+        "Address": "313 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Mathias Caitlin",
+        "Final_License": "STR-026181-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 287,
+        "PIN": "10115A07004",
+        "Homestead": "No",
+        "Address": "312 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Naydeck Sheila B & Michael*",
+        "Final_License": "STR-025763-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 288,
+        "PIN": "10115A07014",
+        "Homestead": "No",
+        "Address": "150 Ropemaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Cordero Carlos A",
+        "Final_License": "STR-025909-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 289,
+        "PIN": "10115A07019",
+        "Homestead": "No",
+        "Address": "140 Ropemaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Morgan Estates Llc",
+        "Final_License": "STR-026540-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 290,
+        "PIN": "10115A07022",
+        "Homestead": "No",
+        "Address": "134 Ropemaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Stay Here Llc",
+        "Final_License": "STR-025104",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 291,
+        "PIN": "10115A07028",
+        "Homestead": "No",
+        "Address": "122 Ropemaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Fleetwood Properties Llc",
+        "Final_License": "STR-024943",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 292,
+        "PIN": "10115A07050",
+        "Homestead": "No",
+        "Address": "111 Crossover Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Mclendon Cecil G Jr",
+        "Final_License": "STR-025640-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 293,
+        "PIN": "10115A07060",
+        "Homestead": "No",
+        "Address": "36 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Magana Adrian & Yuri*",
+        "Final_License": "STR-025739-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 294,
+        "PIN": "10115A07064",
+        "Homestead": "No",
+        "Address": "137 Crossover Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Fleetwood Properties I Llc",
+        "Final_License": "STR-024949",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 295,
+        "PIN": "10115A07067",
+        "Homestead": "No",
+        "Address": "140 Crossover Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Verity Group Leasing Llc",
+        "Final_License": "STR-025838-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 296,
+        "PIN": "10115A07069",
+        "Homestead": "No",
+        "Address": "136 Crossover Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Olsen, Emily",
+        "Final_License": "STR-026495-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 297,
+        "PIN": "10115A07075",
+        "Homestead": "No",
+        "Address": "105 Binnacle Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Dang & Nguyen Thuy C & Thu",
+        "Final_License": "STR-025576-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 298,
+        "PIN": "10115A07085",
+        "Homestead": "No",
+        "Address": "110 Crossover Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Wang Lei",
+        "Final_License": "STR-025646-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 299,
+        "PIN": "10115A07119",
+        "Homestead": "No",
+        "Address": "24 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "24 Mapmaker Ln",
+        "Final_License": "STR-025826-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 300,
+        "PIN": "10115A07122",
+        "Homestead": "No",
+        "Address": "18 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Knowles Casey",
+        "Final_License": "STR-025744-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 301,
+        "PIN": "10115A07129",
+        "Homestead": "No",
+        "Address": "118 Binnacle Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Dang Thu Dung Nu",
+        "Final_License": "STR-025573-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 302,
+        "PIN": "10115A07132",
+        "Homestead": "No",
+        "Address": "113 Dry Dock Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Hoyt Mason",
+        "Final_License": "STR-025719-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 303,
+        "PIN": "10115A08005",
+        "Homestead": "No",
+        "Address": "27 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Nguyen & Le Lac Van & Le Thi",
+        "Final_License": "STR-025620-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 304,
+        "PIN": "10115A08011",
+        "Homestead": "No",
+        "Address": "15 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Knowles Casey",
+        "Final_License": "STR-024954",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 305,
+        "PIN": "10115B01009",
+        "Homestead": "No",
+        "Address": "406 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Brownschidle Michelle Laura",
+        "Final_License": "STR-025751-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 306,
+        "PIN": "10115B01018",
+        "Homestead": "No",
+        "Address": "320 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Morgan Jimmy & Stefania A*",
+        "Final_License": "STR-026539-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 307,
+        "PIN": "10115B02001",
+        "Homestead": "No",
+        "Address": "417 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Wang Lei",
+        "Final_License": "STR-025641-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 308,
+        "PIN": "10115B02004",
+        "Homestead": "No",
+        "Address": "411 Mapmaker Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Spencer Julia M",
+        "Final_License": "STR-025073",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 309,
+        "PIN": "10115B02008",
+        "Homestead": "No",
+        "Address": "103 Turnbuckle Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Dcr & Company, Llc",
+        "Final_License": "STR-025849-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 310,
+        "PIN": "10115B02010",
+        "Homestead": "No",
+        "Address": "107 Turnbuckle Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "107 Turnbuckle Ct Llc A Georgia Limited",
+        "Final_License": "STR-025706-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 311,
+        "PIN": "10115B02015",
+        "Homestead": "No",
+        "Address": "117 Turnbuckle Ct Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Dukes Morgan",
+        "Final_License": "STR-025662-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 312,
+        "PIN": "10115D02038",
+        "Homestead": "No",
+        "Address": "5 Landward Way Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Wang Lei",
+        "Final_License": "STR-025650-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 313,
+        "PIN": "10115D03002",
+        "Homestead": "No",
+        "Address": "223 Stonebridge Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Rhea Iv Joseph A",
+        "Final_License": "STR-024858",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 314,
+        "PIN": "10115D05003",
+        "Homestead": "No",
+        "Address": "101 Landward Way Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Mckee Gwendolyn Joy",
+        "Final_License": "STR-025874-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 315,
+        "PIN": "10115D05031",
+        "Homestead": "No",
+        "Address": "14 Oyster Catcher Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Nye Adam P.",
+        "Final_License": "STR-025930-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 316,
+        "PIN": "10115D05040",
+        "Homestead": "No",
+        "Address": "106 Oyster Catcher Ln Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "J W Properties Inc",
+        "Final_License": "STR-026093-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 317,
+        "PIN": "10117 01015",
+        "Homestead": "No",
+        "Address": "41 Penrose Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Simon William M.",
+        "Final_License": "STR-025747-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 318,
+        "PIN": "10124 01004",
+        "Homestead": "No",
+        "Address": "112 Oatland Island Rd C Savannah GA 31410",
+        "Unit_Number": "C",
+        "Owner": "Bart & Turner Randall K &",
+        "Final_License": "STR-025686-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 319,
+        "PIN": "10124 01005",
+        "Homestead": "No",
+        "Address": "112 Oatland Island Rd A Savannah GA 31410",
+        "Unit_Number": "A",
+        "Owner": "Bart & Turner Randall K & Morton Victor",
+        "Final_License": "STR-025687-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 320,
+        "PIN": "10125 01007A",
+        "Homestead": "No",
+        "Address": "407 Sandhill Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Pfh De1, Llc, A Delaware Limited Liabili",
+        "Final_License": "STR-025894-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 321,
+        "PIN": "10125 02005",
+        "Homestead": "No",
+        "Address": "500 Sandtown Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Waller Lindsay Constance",
+        "Final_License": "STR-025198-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 322,
+        "PIN": "10125 02006",
+        "Homestead": "No",
+        "Address": "502 Sandtown Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Vetter Jr John A",
+        "Final_License": "STR-026132-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 323,
+        "PIN": "10125 05012A",
+        "Homestead": "No",
+        "Address": "302 Sandy Springs Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Boehle Denise Ann",
+        "Final_License": "STR-025733-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 324,
+        "PIN": "10125 06002",
+        "Homestead": "No",
+        "Address": "302 Wendy Hill Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Truong Nancy",
+        "Final_License": "STR-025717-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 325,
+        "PIN": "10125 08010",
+        "Homestead": "No",
+        "Address": "514 Sandhill Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Campbell Shawn E.",
+        "Final_License": "STR-025429-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 326,
+        "PIN": "10125 10001",
+        "Homestead": "Yes",
+        "Address": "302 Burlington Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Gibson Christina G",
+        "Final_License": "STR-026445-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 327,
+        "PIN": "10125 11003",
+        "Homestead": "No",
+        "Address": "308 Holly Hill Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Luke Floyd S & Carla A",
+        "Final_License": "STR-026219-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 328,
+        "PIN": "10126 01004",
+        "Homestead": "No",
+        "Address": "1 W Penrose Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Lawrence Jordan L",
+        "Final_License": "STR-025816-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 329,
+        "PIN": "10126 01010",
+        "Homestead": "No",
+        "Address": "Unit 1: 3 W Penrose Dr Savannah GA 31410",
+        "Unit_Number": "1",
+        "Owner": "Lawrence Jordan & Jill Daddario*",
+        "Final_License": "STR-024970",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 330,
+        "PIN": "10126 01010",
+        "Homestead": "No",
+        "Address": "Unit 2: 3 W Penrose Dr Savannah GA 31410",
+        "Unit_Number": "2",
+        "Owner": "Lawrence Jordan & Jill Daddario*",
+        "Final_License": "STR-024969",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 331,
+        "PIN": "10126 02008",
+        "Homestead": "Yes",
+        "Address": "240 Oatland Island Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Smith Brian James & Patricia Higgs",
+        "Final_License": "STR-025726-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 332,
+        "PIN": "10126 02018",
+        "Homestead": "No",
+        "Address": "234 Oatland Island Rd #A Savannah GA 31410",
+        "Unit_Number": "1",
+        "Owner": "Stay Here, Llc",
+        "Final_License": "STR-025917-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 333,
+        "PIN": "10126 02018",
+        "Homestead": "No",
+        "Address": "234 Oatland Island Rd #A Savannah GA 31410",
+        "Unit_Number": "2",
+        "Owner": "Stay Here, Llc",
+        "Final_License": "STR-025918-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 334,
+        "PIN": "10127 01016",
+        "Homestead": "Yes",
+        "Address": "904 Reita St Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Crosby Charles",
+        "Final_License": "STR-026009-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 335,
+        "PIN": "10127 01016A",
+        "Homestead": "No",
+        "Address": "906 Reita St Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Schildknecht William C.",
+        "Final_License": "STR-025661-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 336,
+        "PIN": "10129 01006",
+        "Homestead": "No",
+        "Address": "1012 Wilma Ave Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Wang Meizhu",
+        "Final_License": "STR-025655-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 337,
+        "PIN": "10129 04019",
+        "Homestead": "Yes",
+        "Address": "1010 Juanita Ave Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Scott Steven N",
+        "Final_License": "STR-025695-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 338,
+        "PIN": "10129 06021",
+        "Homestead": "No",
+        "Address": "1014 Debbie Ave Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Karelia & Prajapati Tejas Arvind &",
+        "Final_License": "STR-024902",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 339,
+        "PIN": "10130 01009",
+        "Homestead": "Yes",
+        "Address": "87 Johnny Mercer Blvd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Finney Samuel & Anna K*",
+        "Final_License": "STR-025768-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 340,
+        "PIN": "10130 01026",
+        "Homestead": "No",
+        "Address": "29 Piney Point Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Martin Patricia",
+        "Final_License": "STR-026032-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 341,
+        "PIN": "10140 02028",
+        "Homestead": "No",
+        "Address": "4 Cuttysark Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Winzer Ishell",
+        "Final_License": "STR-025331-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 342,
+        "PIN": "10174 01006",
+        "Homestead": "No",
+        "Address": "1159 Mobley Dr Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Cordero Carlos A.",
+        "Final_License": "STR-025910-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 343,
+        "PIN": "10174 06014",
+        "Homestead": "Yes",
+        "Address": "Unit ADU: 1002 Perry Cv Savannah GA 31410",
+        "Unit_Number": "ADU",
+        "Owner": "Robertson James F Jr",
+        "Final_License": "STR-025626-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 344,
+        "PIN": "10176 01005",
+        "Homestead": "No",
+        "Address": "109 Riverview Rd Savannah GA 31410",
+        "Unit_Number": "",
+        "Owner": "Junahiley, Llc",
+        "Final_License": "STR-025599-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 345,
+        "PIN": "10235 01004",
+        "Homestead": "No",
+        "Address": "107 Back Shell Rd Savannah GA 31404",
+        "Unit_Number": "",
+        "Owner": "Catamount Properties 2018 Llc",
+        "Final_License": "STR-025308-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 346,
+        "PIN": "10235 01019",
+        "Homestead": "No",
+        "Address": "2 Delford Ct Savannah GA 31404",
+        "Unit_Number": "",
+        "Owner": "17 Thirty-Two Llc",
+        "Final_License": "STR-025111",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 347,
+        "PIN": "10235 02007",
+        "Homestead": "No",
+        "Address": "108 Back Shell Rd Savannah GA 31404",
+        "Unit_Number": "",
+        "Owner": "Forelli Patrick",
+        "Final_License": "STR-025843-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 348,
+        "PIN": "10235 02020",
+        "Homestead": "No",
+        "Address": "134 Back Shell Rd Savannah GA 31404",
+        "Unit_Number": "",
+        "Owner": "Roger Anna Joyce",
+        "Final_License": "STR-025440-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 349,
+        "PIN": "10235 03009",
+        "Homestead": "No",
+        "Address": "127 Back Shell Rd Savannah GA 31404",
+        "Unit_Number": "",
+        "Owner": "Loggerhead Nest, Llc",
+        "Final_License": "STR-025725-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 350,
+        "PIN": "10235 04002",
+        "Homestead": "No",
+        "Address": "101 Runaway Point Rd Savannah GA 31404",
+        "Unit_Number": "",
+        "Owner": "Tan Huoth B",
+        "Final_License": "STR-025961-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 351,
+        "PIN": "10235 04005",
+        "Homestead": "No",
+        "Address": "107 Runaway Point Rd Savannah GA 31404",
+        "Unit_Number": "",
+        "Owner": "Robbins Alexis E & Ettajane W",
+        "Final_License": "STR-026102-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 352,
+        "PIN": "10236 03027",
+        "Homestead": "No",
+        "Address": "414 Riverview Dr Savannah GA 31404",
+        "Unit_Number": "",
+        "Owner": "Lacienski Jason Andrew",
+        "Final_License": "STR-025962-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 353,
+        "PIN": "10266 01003",
+        "Homestead": "No",
+        "Address": "129 Jacquelyn Dr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Albert Geoffrey",
+        "Final_License": "STR-025785-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 354,
+        "PIN": "10267 01040",
+        "Homestead": "No",
+        "Address": "11 Government RD",
+        "Unit_Number": "",
+        "Owner": "Ioh 11 Llc",
+        "Final_License": "STR-026017-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 355,
+        "PIN": "10294 02014",
+        "Homestead": "No",
+        "Address": "5000 Taylor Rd Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "The Dock House Ga, Llc",
+        "Final_License": "STR-025749-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 356,
+        "PIN": "10296 02055",
+        "Homestead": "No",
+        "Address": "5808 Laroche Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "The John Christopher Johnson And Kelli M",
+        "Final_License": "STR-025637-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 357,
+        "PIN": "10299 03034",
+        "Homestead": "No",
+        "Address": "6 Silverleaf Ct Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Thirty7 Investments Llc",
+        "Final_License": "STR-025927-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 358,
+        "PIN": "10299 03075",
+        "Homestead": "No",
+        "Address": "20 Lansing Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "J W Properties Inc",
+        "Final_License": "STR-026285-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 359,
+        "PIN": "10300 03009",
+        "Homestead": "Yes",
+        "Address": "7416 Hemlock Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Berger Pamela J.",
+        "Final_License": "STR-026129-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 360,
+        "PIN": "10303 02081",
+        "Homestead": "No",
+        "Address": "Unit 1B: 1 Cardinal Rd Savannah GA 31406",
+        "Unit_Number": "1B",
+        "Owner": "Tuten William H Jr",
+        "Final_License": "STR-025275-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 361,
+        "PIN": "10303 02081",
+        "Homestead": "No",
+        "Address": "Unit 1A: 1 Cardinal Rd Savannah GA 31406",
+        "Unit_Number": "1A",
+        "Owner": "Tuten William H Jr",
+        "Final_License": "STR-025276-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 362,
+        "PIN": "10304 04011",
+        "Homestead": "No",
+        "Address": "9 Cramer Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Groover Pamela Ann",
+        "Final_License": "STR-025811-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 363,
+        "PIN": "10305 02016",
+        "Homestead": "Yes",
+        "Address": "306 Parkersburg Rd Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Tamarack Nancy M",
+        "Final_License": "STR-025570-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 364,
+        "PIN": "10356 01010",
+        "Homestead": "No",
+        "Address": "4 Fallowfield Dr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Lmasavannah Llc",
+        "Final_License": "STR-025681-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 365,
+        "PIN": "10360 04004",
+        "Homestead": "No",
+        "Address": "152 S Robin Hood Dr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Stryder Capital, Llc",
+        "Final_License": "STR-025938-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 366,
+        "PIN": "10360 07029",
+        "Homestead": "No",
+        "Address": "126 Hunt Club Ct Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Iddins Melanie C",
+        "Final_License": "STR-025109",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 367,
+        "PIN": "10361 07013",
+        "Homestead": "No",
+        "Address": "9 Cross Bow Ct Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Wright Treva J.",
+        "Final_License": "STR-026123-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 368,
+        "PIN": "10361 07016",
+        "Homestead": "No",
+        "Address": "111 Marian Cir Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Sperl & Sperl Karl J & Laurna C",
+        "Final_License": "STR-025738-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 369,
+        "PIN": "10361 07058",
+        "Homestead": "No",
+        "Address": "6 Earl Ct Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Casper Raymond &",
+        "Final_License": "STR-025313-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 370,
+        "PIN": "10361 07064",
+        "Homestead": "No",
+        "Address": "13 Earl Ct Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Cobb Daniel B.",
+        "Final_License": "STR-025830-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 371,
+        "PIN": "10362 01003",
+        "Homestead": "No",
+        "Address": "Unit 5: 8 Skinner Pl Savannah GA 31406",
+        "Unit_Number": "5",
+        "Owner": "Elisha'S Properties Ga1, Llc",
+        "Final_License": "STR-025893-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 372,
+        "PIN": "10362 01003",
+        "Homestead": "No",
+        "Address": "Unit 3: 8 Skinner Pl Savannah GA 31406",
+        "Unit_Number": "3",
+        "Owner": "Elisha'S Properties Ga1, Llc",
+        "Final_License": "STR-025884-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 373,
+        "PIN": "10362 01003",
+        "Homestead": "No",
+        "Address": "8 Skinner Pl Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Elisha'S Properties Ga1, Llc",
+        "Final_License": "STR-025889-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 374,
+        "PIN": "10362 01003",
+        "Homestead": "No",
+        "Address": "Unit 10: 8 Skinner Pl Savannah GA 31406",
+        "Unit_Number": "10",
+        "Owner": "Elisha'S Properties Ga1, Llc",
+        "Final_License": "STR-025888-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 375,
+        "PIN": "10362 01003",
+        "Homestead": "No",
+        "Address": "Unit 1: 8 Skinner Pl Savannah GA 31406",
+        "Unit_Number": "1",
+        "Owner": "Elisha'S Properties Ga1, Llc",
+        "Final_License": "STR-025890-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 376,
+        "PIN": "10362 01003",
+        "Homestead": "No",
+        "Address": "Unit 2: 8 Skinner Pl Savannah GA 31406",
+        "Unit_Number": "2",
+        "Owner": "Elisha'S Properties Ga1, Llc",
+        "Final_License": "STR-025892-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 377,
+        "PIN": "10362 01003",
+        "Homestead": "No",
+        "Address": "Unit 8: 8 Skinner Pl Savannah GA 31406",
+        "Unit_Number": "8",
+        "Owner": "Elisha'S Properties Ga1, Llc",
+        "Final_License": "STR-025883-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 378,
+        "PIN": "10362 01003",
+        "Homestead": "No",
+        "Address": "Unit 4: 8 Skinner Pl Savannah GA 31406",
+        "Unit_Number": "4",
+        "Owner": "Elisha'S Properties Ga1, Llc",
+        "Final_License": "STR-025891-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 379,
+        "PIN": "10362 01003",
+        "Homestead": "No",
+        "Address": "Unit 6: 8 Skinner Pl Savannah GA 31406",
+        "Unit_Number": "6",
+        "Owner": "Elisha'S Properties Ga1, Llc",
+        "Final_License": "STR-025885-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 380,
+        "PIN": "10362 01003",
+        "Homestead": "No",
+        "Address": "Unit 7: 8 Skinner Pl Savannah GA 31406",
+        "Unit_Number": "7",
+        "Owner": "Elisha'S Properties Ga1, Llc",
+        "Final_License": "STR-025887-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 381,
+        "PIN": "10362 01003",
+        "Homestead": "No",
+        "Address": "Unit 11: 8 Skinner Pl Savannah GA 31406",
+        "Unit_Number": "11",
+        "Owner": "Elisha'S Properties Ga1, Llc",
+        "Final_License": "STR-025886-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 382,
+        "PIN": "10362 06029",
+        "Homestead": "No",
+        "Address": "102 Neva Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Wells Trevor H",
+        "Final_License": "STR-025488-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 383,
+        "PIN": "10364 01007A",
+        "Homestead": "No",
+        "Address": "6101 Laroche Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Patel Vinay M & Jyoti V",
+        "Final_License": "STR-025831-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 384,
+        "PIN": "10365 01009C",
+        "Homestead": "No",
+        "Address": "5607 Laroche Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Pfh Propco Al1 Llc",
+        "Final_License": "STR-025783-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 385,
+        "PIN": "10366 01002",
+        "Homestead": "No",
+        "Address": "2623 Bismark Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Smith Maria",
+        "Final_License": "STR-024899",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 386,
+        "PIN": "10366 05031",
+        "Homestead": "Yes",
+        "Address": "5502 Jasmine Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Florio Rocky",
+        "Final_License": "STR-025483-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 387,
+        "PIN": "10375 03016",
+        "Homestead": "No",
+        "Address": "7315 Leghorn St Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Pfh Propco Al1, Llc",
+        "Final_License": "STR-025780-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 388,
+        "PIN": "10375 06030",
+        "Homestead": "No",
+        "Address": "7233 Grant St Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Walena Antonio",
+        "Final_License": "STR-025970-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 389,
+        "PIN": "10375 07016",
+        "Homestead": "No",
+        "Address": "7238 Grant St Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Mamer Logan",
+        "Final_License": "STR-025819-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 390,
+        "PIN": "10375 08023",
+        "Homestead": "No",
+        "Address": "7323 Garfield St Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Patriot Family Homes Georgia 4 Llc",
+        "Final_License": "STR-025868-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 391,
+        "PIN": "10375 10031",
+        "Homestead": "No",
+        "Address": "7305 Albert St Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Pfh Propco Al1 Llc",
+        "Final_License": "STR-025869-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 392,
+        "PIN": "10376 03005",
+        "Homestead": "No",
+        "Address": "7342 Leghorn St Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Pfh Propco Al1 Llc",
+        "Final_License": "STR-025870-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 393,
+        "PIN": "10376 06053",
+        "Homestead": "No",
+        "Address": "3 Doe Tail Ct Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "3 Doe Llc",
+        "Final_License": "STR-025857-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 394,
+        "PIN": "10423 02002B",
+        "Homestead": "Yes",
+        "Address": "9152 Ferguson Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Barrow Janet R",
+        "Final_License": "STR-025767-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 395,
+        "PIN": "10424 02006",
+        "Homestead": "No",
+        "Address": "9110 Ferguson Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "9110 Ferguson Ave Llc",
+        "Final_License": "STR-025913-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 396,
+        "PIN": "10426 01003",
+        "Homestead": "No",
+        "Address": "8827 Ferguson Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Shah Benil",
+        "Final_License": "STR-026053-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 397,
+        "PIN": "10426 01014",
+        "Homestead": "No",
+        "Address": "5 Tara Manor Dr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Happy Dig Investment Group, Llc",
+        "Final_License": "STR-025638-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 398,
+        "PIN": "10426 01018",
+        "Homestead": "No",
+        "Address": "13 Tara Manor Dr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Ralph Derek G",
+        "Final_License": "STR-026099-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 399,
+        "PIN": "10426 02031",
+        "Homestead": "No",
+        "Address": "8847 Ferguson Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Peterson Andrew Jack",
+        "Final_License": "STR-025625-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 400,
+        "PIN": "10438 06008",
+        "Homestead": "Yes",
+        "Address": "1715 E Montgomery Xr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Balfe Lori M",
+        "Final_License": "STR-025759-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 401,
+        "PIN": "10438 07003",
+        "Homestead": "No",
+        "Address": "104 Shamrock Cir Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "T & Mj Investment Properties, Llc",
+        "Final_License": "STR-025664-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 402,
+        "PIN": "10450 02012",
+        "Homestead": "No",
+        "Address": "28 Moon River Dr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Lanier Marion T Jr Etal Co-Trustees*",
+        "Final_License": "STR-025604-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 403,
+        "PIN": "10452 01035",
+        "Homestead": "Yes",
+        "Address": "336 Island Rd Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Fitzgerald & Gaudry Patrick",
+        "Final_License": "STR-025498-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 404,
+        "PIN": "10474 02035",
+        "Homestead": "No",
+        "Address": "1707 Kings Way Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Dreamy Destinations Realty Llc",
+        "Final_License": "STR-025184-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 405,
+        "PIN": "10475 02026",
+        "Homestead": "No",
+        "Address": "12 Queens Ct Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Moynihan, Llc Wendy",
+        "Final_License": "STR-025742-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 406,
+        "PIN": "10475 03036",
+        "Homestead": "No",
+        "Address": "107 Chapel Dr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Harper, Ii Gary Lamar",
+        "Final_License": "STR-025702-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 407,
+        "PIN": "10476 01009",
+        "Homestead": "No",
+        "Address": "8623 E Creighton Pl Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Hanna Griffin",
+        "Final_License": "STR-026030-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 408,
+        "PIN": "10477 04006",
+        "Homestead": "No",
+        "Address": "8521 Laberta Blvd Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Thomson Scott F.",
+        "Final_License": "STR-024857",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 409,
+        "PIN": "10477 07004",
+        "Homestead": "No",
+        "Address": "8426 Cresthill Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Paige Alexa R",
+        "Final_License": "STR-026198-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 410,
+        "PIN": "10496 02008B",
+        "Homestead": "No",
+        "Address": "8611 Whitefield Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Forelli Patrick",
+        "Final_License": "STR-025832-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 411,
+        "PIN": "10498 01018",
+        "Homestead": "No",
+        "Address": "9300 Melody Dr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Horning Melissa",
+        "Final_License": "STR-026034-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 412,
+        "PIN": "10498 04012",
+        "Homestead": "No",
+        "Address": "9240 Garland Dr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Holt-Smith Jonathan T.",
+        "Final_License": "STR-026007-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 413,
+        "PIN": "10498 05018",
+        "Homestead": "No",
+        "Address": "1305 Crossbrook Pl Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Vfh De1, Llc",
+        "Final_License": "STR-025876-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 414,
+        "PIN": "10498 08013",
+        "Homestead": "No",
+        "Address": "1507 Kings Way Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "The Chris C Beason & Deborah Lee Beason",
+        "Final_License": "STR-024930",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 415,
+        "PIN": "10499 03018",
+        "Homestead": "No",
+        "Address": "121 Kings Ct Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Vfh De1 Llc",
+        "Final_License": "STR-025791-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 416,
+        "PIN": "10500 01006",
+        "Homestead": "Yes",
+        "Address": "9219 Whitefield Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Swain Alton Trey",
+        "Final_License": "STR-025967-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 417,
+        "PIN": "10508 03027",
+        "Homestead": "No",
+        "Address": "258 Shipyard Rd Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Mcfarland Michael T & Sherry",
+        "Final_License": "STR-025636-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 418,
+        "PIN": "10519 02017",
+        "Homestead": "No",
+        "Address": "Unit B: 569 Mendel Ave Savannah GA 31406",
+        "Unit_Number": "B",
+        "Owner": "Hoyt Dodi",
+        "Final_License": "STR-025729-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 419,
+        "PIN": "10519 02017",
+        "Homestead": "No",
+        "Address": "Unit A: 569 Mendel Ave Savannah GA 31406",
+        "Unit_Number": "A",
+        "Owner": "Hoyt Dodi",
+        "Final_License": "STR-025728-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 420,
+        "PIN": "10520 12028",
+        "Homestead": "No",
+        "Address": "31 Rivers Bend Dr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Rivers Bend 31 Llc",
+        "Final_License": "STR-025660-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 421,
+        "PIN": "10527 02026",
+        "Homestead": "No",
+        "Address": "1125 Halcyon Dr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Wendy Moynihan Llc",
+        "Final_License": "STR-025746-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 422,
+        "PIN": "10527 02027",
+        "Homestead": "No",
+        "Address": "1119 Halcyon Dr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Wendy Moynihan Llc",
+        "Final_License": "STR-025745-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 423,
+        "PIN": "10572 01037",
+        "Homestead": "No",
+        "Address": "1338 Pine Ridge Dr Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Strazzella Russell M.",
+        "Final_License": "STR-026514-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 424,
+        "PIN": "10573 01001",
+        "Homestead": "Yes",
+        "Address": "9943 Whitefield Ave Savannah GA 31406",
+        "Unit_Number": "",
+        "Owner": "Waters Jennifer Jo & Linda Hickman*",
+        "Final_License": "STR-025818-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 425,
+        "PIN": "10745 03012",
+        "Homestead": "Yes",
+        "Address": "4810 Garrard Ave Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Miller & Miller Janet E & Max",
+        "Final_License": "STR-025277-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 426,
+        "PIN": "10747 10020",
+        "Homestead": "No",
+        "Address": "220 Sandlewood Dr Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Chapman Christian Thomas",
+        "Final_License": "STR-026012-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 427,
+        "PIN": "10788 02041",
+        "Homestead": "No",
+        "Address": "33 Brandle Way Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Tolbert Everett E & Sededra V*",
+        "Final_License": "STR-026232-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 428,
+        "PIN": "10788 04071",
+        "Homestead": "No",
+        "Address": "177 Mills Run Dr Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Rivers Steven Austin",
+        "Final_License": "STR-025708-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 429,
+        "PIN": "10788 04077",
+        "Homestead": "Yes",
+        "Address": "16 Mills Run Ct Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Porter Haley",
+        "Final_License": "STR-026040-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 430,
+        "PIN": "10788 04102",
+        "Homestead": "No",
+        "Address": "117 Blaine Ct Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Nguyen Tuan T",
+        "Final_License": "STR-026305-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 431,
+        "PIN": "10788 05028",
+        "Homestead": "No",
+        "Address": "105 Crossvine Ct Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Pfh Propco Al1 Llc",
+        "Final_License": "STR-025795-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 432,
+        "PIN": "10789 01046",
+        "Homestead": "No",
+        "Address": "2 Amelia Ct Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Bryant Maxine",
+        "Final_License": "STR-025801-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 433,
+        "PIN": "10837 01003",
+        "Homestead": "No",
+        "Address": "102 Red Gate Farms Trl Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "4G Rgf, Llc",
+        "Final_License": "STR-025814-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 434,
+        "PIN": "10838 01004V",
+        "Homestead": "No",
+        "Address": "105 Red Gate Farms Trl Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Smith-Mackey Family L P** Et A L*",
+        "Final_License": "STR-025815-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 435,
+        "PIN": "10954 03007",
+        "Homestead": "Yes",
+        "Address": "231 Buckhalter Rd Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Caren Cattani Bramhall, Trustee Of The C",
+        "Final_License": "STR-025682-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 436,
+        "PIN": "10954 03010",
+        "Homestead": "No",
+        "Address": "235 Buckhalter Rd Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Camp Cooz 2, Llc",
+        "Final_License": "STR-025758-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 437,
+        "PIN": "10991A01008",
+        "Homestead": "Yes",
+        "Address": "110 Cottonvale Rd Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Jones Keilah Dawson",
+        "Final_License": "STR-025579-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 438,
+        "PIN": "10991D01007",
+        "Homestead": "No",
+        "Address": "202 Fontenot Dr Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Shalavuta Ivan",
+        "Final_License": "STR-025848-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 439,
+        "PIN": "10991D01151",
+        "Homestead": "No",
+        "Address": "157 W Tahoe Dr Savannah GA 31405",
+        "Unit_Number": "",
+        "Owner": "Sammiez Properties Llc",
+        "Final_License": "STR-026306-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 440,
+        "PIN": "10993G01049",
+        "Homestead": "Yes",
+        "Address": "25 Leeward Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Bledsoe Jason C.",
+        "Final_License": "STR-025665-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 441,
+        "PIN": "10994 01056",
+        "Homestead": "Yes",
+        "Address": "2086 Grove Point Rd Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "The Jay Maupin And Stephanie L Maupin Li",
+        "Final_License": "STR-025856-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 442,
+        "PIN": "11003D01009",
+        "Homestead": "No",
+        "Address": "117 Wild Heron Rd Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Borisenko Evgueni",
+        "Final_License": "STR-025872-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 443,
+        "PIN": "11003D06011",
+        "Homestead": "No",
+        "Address": "173 Rice Mill Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Deane, Jr Jeffrey T.",
+        "Final_License": "STR-025790-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 444,
+        "PIN": "11004A01103",
+        "Homestead": "No",
+        "Address": "112 Laurens Ln Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Ng Wai Chik",
+        "Final_License": "STR-025203-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 445,
+        "PIN": "11004B01016",
+        "Homestead": "No",
+        "Address": "6 Brandy Ln Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Montenegro Carlos",
+        "Final_License": "STR-025879-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 446,
+        "PIN": "11004F02018",
+        "Homestead": "No",
+        "Address": "101 Habitat Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Vfh Ga1, Llc",
+        "Final_License": "STR-025786-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 447,
+        "PIN": "11004F04004",
+        "Homestead": "No",
+        "Address": "108 Trellis Way Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Scott Sabriya",
+        "Final_License": "STR-025667-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 448,
+        "PIN": "11004F04005",
+        "Homestead": "No",
+        "Address": "110 Trellis Way Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Scott Sabriya",
+        "Final_License": "STR-025666-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 449,
+        "PIN": "11004L01091",
+        "Homestead": "Yes",
+        "Address": "4 Sunset Way Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Wiggins Brett Etal'S",
+        "Final_License": "STR-024903",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 450,
+        "PIN": "11006A06002",
+        "Homestead": "No",
+        "Address": "113 Larchmont Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Outler Raymond",
+        "Final_License": "STR-025734-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 451,
+        "PIN": "11006A06014",
+        "Homestead": "No",
+        "Address": "132 Holiday Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Savaska Llc",
+        "Final_License": "STR-025631-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 452,
+        "PIN": "11007A01003",
+        "Homestead": "No",
+        "Address": "106 Holiday Cir Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Alfaro Hugo",
+        "Final_License": "STR-026091-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 453,
+        "PIN": "11007A03019",
+        "Homestead": "No",
+        "Address": "232 Larchmont Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Kotzev Deyan",
+        "Final_License": "STR-025677-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 454,
+        "PIN": "11007A04021",
+        "Homestead": "No",
+        "Address": "236 Holiday Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Ed Property Management, Llc",
+        "Final_License": "STR-025809-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 455,
+        "PIN": "11007B01018",
+        "Homestead": "No",
+        "Address": "133 Laurelwood Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Linker Brandon Michael",
+        "Final_License": "STR-025135",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 456,
+        "PIN": "11007B01035",
+        "Homestead": "No",
+        "Address": "167 Laurelwood Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Laurelwood 167 Llc",
+        "Final_License": "STR-025614-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 457,
+        "PIN": "11007B01066",
+        "Homestead": "No",
+        "Address": "222 Laurelwood Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Pfh Propco Al1 Llc",
+        "Final_License": "STR-025875-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 458,
+        "PIN": "11007B01083",
+        "Homestead": "No",
+        "Address": "116 Laurelwood Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Pfh Propco Llc",
+        "Final_License": "STR-025867-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 459,
+        "PIN": "11008A01004",
+        "Homestead": "No",
+        "Address": "113 Finn Cir Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Quality Coastal Homes, Llc",
+        "Final_License": "STR-025724-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 460,
+        "PIN": "11008A01027",
+        "Homestead": "No",
+        "Address": "10 Soling Ave Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Pfh Propco Al1 Llc",
+        "Final_License": "STR-025792-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 461,
+        "PIN": "11008B12121",
+        "Homestead": "No",
+        "Address": "40 Reese Way Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Ortega Raquel",
+        "Final_License": "STR-025845-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 462,
+        "PIN": "11008B12124",
+        "Homestead": "No",
+        "Address": "46 Reese Way Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Williams Rochelle B",
+        "Final_License": "STR-025668-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 463,
+        "PIN": "11008E02007",
+        "Homestead": "Yes",
+        "Address": "102 Willow Lakes Ct Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Reid Leonie & Errol*",
+        "Final_License": "STR-025688-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 464,
+        "PIN": "11008E02092",
+        "Homestead": "No",
+        "Address": "122 Wax Myrtle Ct Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Oliva Jose Roberto Mejia",
+        "Final_License": "STR-025983-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 465,
+        "PIN": "11008E02093",
+        "Homestead": "Yes",
+        "Address": "120 Wax Myrtle Ct Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Perez Jessica Maldonado",
+        "Final_License": "STR-025562-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 466,
+        "PIN": "11008E03026",
+        "Homestead": "Yes",
+        "Address": "217 Cherry Laural Ln Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Salmon Stacie Lynn",
+        "Final_License": "STR-026083-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 467,
+        "PIN": "11008E03050",
+        "Homestead": "No",
+        "Address": "178 Cherry Laural Ln Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Wing Jr & Wing Andrew Ted & Astrid Carol",
+        "Final_License": "STR-025796-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 468,
+        "PIN": "11008K01022",
+        "Homestead": "Yes",
+        "Address": "70 Chapel Lake N Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Wilson Samuel",
+        "Final_License": "STR-026117-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 469,
+        "PIN": "11008K04006",
+        "Homestead": "Yes",
+        "Address": "110 S Chapel Lake Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Harrington Alisha D.",
+        "Final_License": "STR-025703-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 470,
+        "PIN": "11009A01030",
+        "Homestead": "No",
+        "Address": "153 Berwick Lakes Blvd Pooler GA 31322",
+        "Unit_Number": "",
+        "Owner": "Barbara Bishop And Adolfo Dominguez",
+        "Final_License": "STR-026323-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 471,
+        "PIN": "11009D03048",
+        "Homestead": "No",
+        "Address": "7 Chadwick Ct Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Osborne & Osborne David Daniel & Stephan",
+        "Final_License": "STR-025859-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 472,
+        "PIN": "11009E02011",
+        "Homestead": "No",
+        "Address": "180 Berwick Lakes Blvd Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Cosby Shenita",
+        "Final_License": "STR-026352-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 473,
+        "PIN": "11009E03031",
+        "Homestead": "No",
+        "Address": "11 Victoria Ct Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Pfh Propco Al1 Llc",
+        "Final_License": "STR-025981-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 474,
+        "PIN": "11009E04006",
+        "Homestead": "No",
+        "Address": "11 Lanwick Ct Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Johnson & Affiliates Llc",
+        "Final_License": "STR-025730-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 475,
+        "PIN": "11009E04034",
+        "Homestead": "No",
+        "Address": "27 Stalwick Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Wiesner Julissa",
+        "Final_License": "STR-025805-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 476,
+        "PIN": "11009F01037",
+        "Homestead": "No",
+        "Address": "20 Bluelake Blvd Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Tellez Oscar",
+        "Final_License": "STR-025782-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 477,
+        "PIN": "11009F01046",
+        "Homestead": "Yes",
+        "Address": "109 Bluelake Blvd Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Richards William A",
+        "Final_License": "STR-025669-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 478,
+        "PIN": "11009F01052",
+        "Homestead": "No",
+        "Address": "121 Bluelake Blvd Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Luong Trinh",
+        "Final_License": "STR-025824-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 479,
+        "PIN": "11009F01072",
+        "Homestead": "No",
+        "Address": "130 Bluelake Blvd Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Espino Carmelo",
+        "Final_License": "STR-025309-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 480,
+        "PIN": "11009F01077",
+        "Homestead": "No",
+        "Address": "120 Bluelake Blvd Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Forrest & Forrest Carly & Shaun",
+        "Final_License": "STR-024957",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 481,
+        "PIN": "11009F01086",
+        "Homestead": "No",
+        "Address": "36 Aquinnah Dr Pooler GA 31322",
+        "Unit_Number": "",
+        "Owner": "Applebaum Howard R & Nancy L*",
+        "Final_License": "STR-025469-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 482,
+        "PIN": "11009F01123",
+        "Homestead": "No",
+        "Address": "134 W Tisbury Ln Pooler GA 31322",
+        "Unit_Number": "",
+        "Owner": "Malone, Justin C",
+        "Final_License": "STR-026235-2026",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 483,
+        "PIN": "11009F01127",
+        "Homestead": "No",
+        "Address": "142 W Tisbury Ln Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Pieringer Matthew",
+        "Final_License": "STR-025704-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 484,
+        "PIN": "11009F01141",
+        "Homestead": "No",
+        "Address": "119 W Tisbury Ln Pooler GA 31322",
+        "Unit_Number": "",
+        "Owner": "Luong Trinh",
+        "Final_License": "STR-025825-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 485,
+        "PIN": "11009F01157",
+        "Homestead": "No",
+        "Address": "197 Aquinnah Dr Pooler GA 31322",
+        "Unit_Number": "",
+        "Owner": "Gao Gelin",
+        "Final_License": "STR-025608-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 486,
+        "PIN": "11009F02014",
+        "Homestead": "No",
+        "Address": "129 Aquinnah Dr Pooler GA 31322",
+        "Unit_Number": "",
+        "Owner": "Rockhill Ventures Llc",
+        "Final_License": "STR-025117",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 487,
+        "PIN": "11009F02056",
+        "Homestead": "Yes",
+        "Address": "10 Bostwick Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Ball Donna M &",
+        "Final_License": "STR-025550-2025",
+        "Status": "Licensed STR"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 488,
+        "PIN": "11048E03030",
+        "Homestead": "No",
+        "Address": "225 Canvasback Dr Savannah GA 31419",
+        "Unit_Number": "",
+        "Owner": "Courtney Joseph L",
+        "Final_License": "STR-026155-2025",
+        "Status": "Licensed STR"
+      }
+    }
+  ]
+}

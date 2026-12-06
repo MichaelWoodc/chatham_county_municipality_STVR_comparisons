@@ -1,0 +1,9 @@
+﻿source_list,rows,review,output
+savannah_2026-12-06,1683,1090,city_of_savannah\normalized_addresses\savannah_2026-12-06_normalized.csv
+tybee_2026-09-08,1423,900,tybee_island\normalized_addresses\tybee_2026-09-08_normalized.csv
+pooler_2026-11-18,65,0,pooler\normalized_addresses\pooler_2026-11-18_normalized.csv
+garden_city_2026,15,0,garden_city\normalized_addresses\garden_city_2026_normalized.csv
+thunderbolt_2026-09-08,72,1,thunderbolt\normalized_addresses\thunderbolt_2026-09-08_normalized.csv
+county_map_downloaded_2026-12-06,462,23,unincorporated\normalized_addresses\county_map_downloaded_2026-12-06_normalized.csv
+county_renewal_2026,318,3,unincorporated\normalized_addresses\county_renewal_2026_normalized.csv
+county_history_2022_2023_2026,575,10,unincorporated\normalized_addresses\county_history_2022_2023_2026_normalized.csv
