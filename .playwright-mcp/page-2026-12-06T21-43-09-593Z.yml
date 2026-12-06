@@ -1,0 +1,1350 @@
+- generic [active] [ref=f49e1]:
+  - banner [ref=f49e2]:
+    - generic [ref=f49e3]:
+      - strong [ref=f49e4]: Chatham County
+      - text: · Short-term rental scenarios
+    - generic [ref=f49e5]:
+      - button "Copy map link" [ref=f49e6] [cursor=pointer]
+      - link "Sources and methods" [ref=f49e7] [cursor=pointer]:
+        - /url: ../COMPARISON_NOTES.md
+  - generic [ref=f49e8]:
+    - generic [ref=f49e9]:
+      - generic [ref=f49e10]:
+        - heading "Compare the rules" [level=1] [ref=f49e11]
+        - paragraph [ref=f49e12]: Explore how spacing and percentage caps change the number of possible rental parcels.
+      - generic [ref=f49e13]:
+        - text: Jurisdiction
+        - combobox "Jurisdiction" [ref=f49e14]:
+          - option "Unincorporated Chatham" [selected]
+          - option "Pooler"
+          - option "Savannah"
+          - option "Tybee Island"
+          - option "Garden City"
+          - option "Thunderbolt"
+          - option "Port Wentworth"
+          - option "Bloomingdale"
+          - option "Vernonburg"
+    - generic [ref=f49e15]:
+      - article [ref=f49e16]:
+        - button "Separation only 857 parcels 2.42% of residential parcels +503 vs lowest" [ref=f49e17] [cursor=pointer]:
+          - generic [ref=f49e18]: Separation only
+          - generic [ref=f49e19]: 857 parcels
+          - generic [ref=f49e20]: 2.42% of residential parcels
+          - generic [ref=f49e21]: +503 vs lowest
+        - generic [ref=f49e22]:
+          - text: Distance
+          - strong [ref=f49e23]: 1000 ft
+          - slider "Distance 1000 ft" [ref=f49e24]: "1000"
+      - article [ref=f49e25]:
+        - button "Separation + cap 354 parcels 1.00% of residential parcels 🏆 Lowest count" [ref=f49e26] [cursor=pointer]:
+          - generic [ref=f49e27]: Separation + cap
+          - generic [ref=f49e28]: 354 parcels
+          - generic [ref=f49e29]: 1.00% of residential parcels
+          - generic [ref=f49e30]: 🏆 Lowest count
+        - generic [ref=f49e31]:
+          - generic [ref=f49e32]:
+            - text: Distance
+            - strong [ref=f49e33]: 1000 ft
+            - slider "Distance 1000 ft" [ref=f49e34]: "1000"
+          - generic [ref=f49e35]:
+            - text: Cap
+            - strong [ref=f49e36]: 1%
+            - slider "Cap 1%" [ref=f49e37]: "1"
+      - article [ref=f49e38]:
+        - button "Percentage cap only 2,100 parcels 5.92% of residential parcels +1,746 vs lowest" [ref=f49e39] [cursor=pointer]:
+          - generic [ref=f49e40]: Percentage cap only
+          - generic [ref=f49e41]: 2,100 parcels
+          - generic [ref=f49e42]: 5.92% of residential parcels
+          - generic [ref=f49e43]: +1,746 vs lowest
+        - generic [ref=f49e44]:
+          - text: Cap
+          - strong [ref=f49e45]: 6%
+          - slider "Cap 6%" [ref=f49e46]: "6"
+    - paragraph [ref=f49e47]:
+      - text: Scenario placements are hypothetical, order-dependent and not a proven maximum. Identified owner-occupied licenses are excluded by default; county homestead status is only a proxy. Existing counted licenses remain even above a cap. Distance uses parcel exterior borders where available.
+      - link "Read limitations" [ref=f49e48] [cursor=pointer]:
+        - /url: ../COMPARISON_NOTES.md
+      - text: .
+  - main [ref=f49e49]:
+    - complementary [ref=f49e50]:
+      - generic [ref=f49e51]:
+        - heading "Jurisdiction comparison" [level=2] [ref=f49e52]
+        - paragraph [ref=f49e53]: Percentages use mapped residential licensed parcels divided by GIS residential parcels, unless otherwise noted. Unmatched licenses are excluded; unknown occupancy is included. This is not a single-family-only comparison.
+        - table [ref=f49e54]:
+          - rowgroup [ref=f49e55]:
+            - row [ref=f49e56]:
+              - columnheader "Jurisdiction" [ref=f49e57]
+              - columnheader "Current" [ref=f49e58]
+              - columnheader "Potential" [ref=f49e59]
+          - rowgroup [ref=f49e60]:
+            - row [ref=f49e61]:
+              - cell [ref=f49e62]:
+                - group [ref=f49e63]:
+                  - generic "Unincorporated Chatham" [ref=f49e64]
+              - cell "317 parcels 317 / 35,462 = 0.89% residential parcels; homestead proxy" [ref=f49e65]: 317 parcels317 / 35,462 = 0.89% residential parcels; homestead proxy
+              - cell "2,100 parcels 2,100 / 35,462 = 5.92% residential parcels" [ref=f49e66]: 2,100 parcels2,100 / 35,462 = 5.92% residential parcels
+            - row [ref=f49e67]:
+              - cell [ref=f49e68]:
+                - button "Pooler" [ref=f49e69] [cursor=pointer]
+              - cell "58 parcels 58 / 12,153 = 0.48% residential parcels; occupancy unknown" [ref=f49e70]: 58 parcels58 / 12,153 = 0.48% residential parcels; occupancy unknown
+              - cell "444 parcels 444 / 12,153 = 3.65% residential parcels; 500-ft scenario" [ref=f49e71]: 444 parcels444 / 12,153 = 3.65% residential parcels; 500-ft scenario
+            - row [ref=f49e72]:
+              - cell [ref=f49e73]:
+                - button "Thunderbolt" [ref=f49e74] [cursor=pointer]
+              - cell "48 parcels 48 / 1,044 = 4.60% residential parcels; occupancy unknown" [ref=f49e75]: 48 parcels48 / 1,044 = 4.60% residential parcels; occupancy unknown
+              - cell "70 registrations 70 / 1,389 = 5.04 per 100 estimated housing units; non-owner cap" [ref=f49e76]: 70 registrations70 / 1,389 = 5.04 per 100 estimated housing units; non-owner cap
+            - row [ref=f49e77]:
+              - cell [ref=f49e78]:
+                - button "Bloomingdale" [ref=f49e79] [cursor=pointer]
+              - cell "Unknown" [ref=f49e80]
+              - cell "Unknown" [ref=f49e81]
+            - row [ref=f49e82]:
+              - cell [ref=f49e83]:
+                - button "Garden City" [ref=f49e84] [cursor=pointer]
+              - cell "11 parcels 11 / 2,272 = 0.48% residential parcels; occupancy unknown" [ref=f49e85]: 11 parcels11 / 2,272 = 0.48% residential parcels; occupancy unknown
+              - cell "Unknown" [ref=f49e86]
+            - row [ref=f49e87]:
+              - cell [ref=f49e88]:
+                - button "Port Wentworth" [ref=f49e89] [cursor=pointer]
+              - cell "Unknown" [ref=f49e90]
+              - cell "Unknown" [ref=f49e91]
+            - row [ref=f49e92]:
+              - cell [ref=f49e93]:
+                - group [ref=f49e94]:
+                  - generic "Savannah" [ref=f49e95]
+              - cell "857 parcels 857 / 50,805 = 1.69% residential parcels" [ref=f49e96]: 857 parcels857 / 50,805 = 1.69% residential parcels
+              - cell "995 parcels 995 / 43,899 = 2.27% known built residential parcels; illustrative 20% overlay screening, not a legal maximum" [ref=f49e97]: 995 parcels995 / 43,899 = 2.27% known built residential parcels; illustrative 20% overlay screening, not a legal maximum
+            - row [ref=f49e98]:
+              - cell [ref=f49e99]:
+                - button "Tybee Island" [ref=f49e100] [cursor=pointer]
+              - cell "1,018 parcels 1,018 / 3,628 = 28.06% residential parcels; occupancy unknown" [ref=f49e101]: 1,018 parcels1,018 / 3,628 = 28.06% residential parcels; occupancy unknown
+              - cell "Not established sector limits begin 2027" [ref=f49e102]: Not establishedsector limits begin 2027
+            - row [ref=f49e103]:
+              - cell [ref=f49e104]:
+                - button "Vernonburg" [ref=f49e105] [cursor=pointer]
+              - cell "Unknown" [ref=f49e106]
+              - cell "Unknown" [ref=f49e107]
+        - heading "Unincorporated Chatham" [level=2] [ref=f49e108]
+        - status [ref=f49e109]: Precomputed scenarios ready · 0 license records not located
+      - generic [ref=f49e110]:
+        - generic [ref=f49e111]:
+          - generic [ref=f49e112]: Legal limit
+          - generic [ref=f49e113]: 5% of residential parcels per police response neighborhood for non-owner-occupied STRs; number varies by district.
+        - generic [ref=f49e114]:
+          - generic [ref=f49e115]: Licensed list
+          - generic [ref=f49e116]: 320 non-homestead mapped parcels (317 residential; 0.89% of residential parcels). Homestead is an owner-occupancy proxy; all unit types.
+        - generic [ref=f49e117]:
+          - generic [ref=f49e118]: Airbnb observations
+          - generic [ref=f49e119]: 508 saved centers · 1.43 per 100 residential parcels; owner-occupancy and single-family status unknown
+      - paragraph [ref=f49e120]: "License snapshot: 2026-09-24 data. *Savannah housing estimate: 70,632 units, 2022 ACS; different date. Listing centers are mostly November 2026 observations, incomplete and not live. Single-family status is not established."
+      - generic [ref=f49e121]:
+        - text: County boundary outlines
+        - combobox "County boundary outlines" [ref=f49e122]:
+          - option "Police response neighborhoods" [selected]
+          - option "County commission districts"
+          - option "Municipalities only"
+      - paragraph [ref=f49e123]: "County circles show the selected scenario, current counted licenses, and current plus potential-unlicensed review parcels; current and review shares above 5% appear red. Review flags are leads, not confirmed violations. Click a county neighborhood or district to pulse its saved parcels: green means a counted license; dark means no counted license, not proof it is unlicensed. Savannah's Downtown and Victorian border circles show the 20% ward cap; Streetcar has no 20% ward cap, and its TN-2 rule requires two or more units with one owner-occupied. At zoom 16+, smaller Savannah ward circles show current mapped licenses divided by residential parcels, not the cap. Yellow-area 0% circles are an outside-overlay screening assumption. Zoom in to reveal Savannah wards and click one for parcel outlines and counts."
+      - generic [ref=f49e124]:
+        - text: Police response neighborhood
+        - combobox "Police response neighborhood" [ref=f49e125]:
+          - option "All neighborhoods" [selected]
+          - option "Azalea Plaza/Buckhalter Road"
+          - option "Battery Point"
+          - option "Belford"
+          - option "Berwick"
+          - option "Berwick Lakes"
+          - option "Betz Creek/Angel Oaks/River Oaks"
+          - option "Bona Bella/Majestic Oaks"
+          - option "Bradley Point South"
+          - option "Bradley Point/Commodore Point/Turner's Rock"
+          - option "Brandlewood/Lamarville"
+          - option "Burnside Island"
+          - option "Causton Bluff"
+          - option "Chevis Road/Ogeechee Farms"
+          - option "Cottonvale Road"
+          - option "Dean Forest Landfill"
+          - option "Dutch Island/Parkersburg"
+          - option "East Pines"
+          - option "Fort Argyle"
+          - option "Garrard Ave"
+          - option "Gateway North"
+          - option "Gateway South"
+          - option "Gateway West"
+          - option "Georgetown"
+          - option "Gray's Park/The Marshes"
+          - option "Grove Hill"
+          - option "Halcyon Bluff"
+          - option "Harbor Creek"
+          - option "Heatherwood"
+          - option "Henderson"
+          - option "Hwy 80 McQueen's Island"
+          - option "Isle of Hope"
+          - option "Little Neck Road"
+          - option "Long Point"
+          - option "New Hampstead"
+          - option "New Hampstead East"
+          - option "Newton"
+          - option "Norwood Avenue/Wylly Island"
+          - option "Nottingham Woods"
+          - option "Oatland Island"
+          - option "Oemler Pointe"
+          - option "Olde Towne/Buccaneer Trace/Wilmington Park"
+          - option "Orendorff"
+          - option "Penrose"
+          - option "Pinpoint"
+          - option "Quacco Road/Laurelwood"
+          - option "Rivers End/Lyndhurst"
+          - option "Runaway Point"
+          - option "Sandfly"
+          - option "Sandy Bluff"
+          - option "Savannah State/Glynnwood"
+          - option "Skidaway Island/The Landings"
+          - option "Southbridge"
+          - option "St James Place"
+          - option "Sugar Mill"
+          - option "Sweetwater Plantation"
+          - option "Talahi Island"
+          - option "Whitfield Park"
+          - option "Wild Heron/Southern Woods/Habersham Plantation"
+          - option "Wilmington Island South"
+          - option "Wormsloe"
+          - option "Wymberly"
+      - generic [ref=f49e126]:
+        - generic [ref=f49e127]: Licensed parcel
+        - generic [ref=f49e129]: Hypothetical addition
+        - generic [ref=f49e131]: Non-residential parcel
+        - generic [ref=f49e133]: ⚠ Potentially unlicensed / review
+        - generic [ref=f49e135]: Saved Airbnb map center
+        - generic [ref=f49e137]: Savannah STVR overlay
+        - generic [ref=f49e139]: Streetcar district
+        - generic [ref=f49e141]: Savannah outside overlay
+        - generic [ref=f49e143]: Historic district outline
+        - generic [ref=f49e145]: County / municipal percentage
+        - generic [ref=f49e147]: Savannah district rule
+      - group "Map layers" [ref=f49e149]:
+        - generic [ref=f49e151]:
+          - checkbox "Licensed parcels" [checked] [ref=f49e152]
+          - text: Licensed parcels
+        - generic [ref=f49e153]:
+          - checkbox "Include owner-occupied and homestead-proxy licenses" [ref=f49e154]
+          - text: Include owner-occupied and homestead-proxy licenses
+        - group [ref=f49e155]:
+          - generic "Licensed jurisdictions" [ref=f49e156]
+          - generic [ref=f49e157]:
+            - generic [ref=f49e158]:
+              - checkbox "Chatham County — unincorporated (always on)" [checked] [disabled] [ref=f49e159]
+              - text: Chatham County — unincorporated (always on)
+            - generic [ref=f49e160]:
+              - checkbox "Savannah" [checked] [ref=f49e161]
+              - text: Savannah
+            - generic [ref=f49e162]:
+              - checkbox "Pooler" [checked] [ref=f49e163]
+              - text: Pooler
+            - generic [ref=f49e164]:
+              - checkbox "Tybee Island" [checked] [ref=f49e165]
+              - text: Tybee Island
+            - generic [ref=f49e166]:
+              - checkbox "Garden City" [checked] [ref=f49e167]
+              - text: Garden City
+            - generic [ref=f49e168]:
+              - checkbox "Thunderbolt" [checked] [ref=f49e169]
+              - text: Thunderbolt
+            - generic [ref=f49e170]:
+              - checkbox "Port Wentworth" [checked] [ref=f49e171]
+              - text: Port Wentworth
+            - generic [ref=f49e172]:
+              - checkbox "Bloomingdale" [checked] [ref=f49e173]
+              - text: Bloomingdale
+            - generic [ref=f49e174]:
+              - checkbox "Vernonburg" [checked] [ref=f49e175]
+              - text: Vernonburg
+        - generic [ref=f49e176]:
+          - checkbox "Hypothetical additions" [checked] [ref=f49e177]
+          - text: Hypothetical additions
+        - generic [ref=f49e178]:
+          - checkbox "Potentially unlicensed / review" [checked] [ref=f49e179]
+          - text: Potentially unlicensed / review
+        - generic [ref=f49e180]:
+          - checkbox "All saved Airbnb centers" [ref=f49e181]
+          - text: All saved Airbnb centers
+        - generic [ref=f49e182]:
+          - checkbox "Airbnb privacy radii" [checked] [ref=f49e183]
+          - text: Airbnb privacy radii
+        - generic [ref=f49e184]:
+          - checkbox "Airbnb observation heatmap" [ref=f49e185]
+          - text: Airbnb observation heatmap
+        - generic [ref=f49e186]:
+          - checkbox "County response neighborhoods" [checked] [ref=f49e187]
+          - text: County response neighborhoods
+        - generic [ref=f49e188]:
+          - checkbox "Savannah STVR overlay and wards" [checked] [ref=f49e189]
+          - text: Savannah STVR overlay and wards
+        - generic [ref=f49e190]:
+          - checkbox "Parcel boundaries when zoomed in" [checked] [ref=f49e191]
+          - text: Parcel boundaries when zoomed in
+      - generic [ref=f49e192]:
+        - heading "Police response neighborhood counts" [level=3] [ref=f49e193]
+        - paragraph [ref=f49e194]:
+          - text: Residential GIS parcels; current and added counts are parcels in the selected scenario. The cap is rounded down separately for each neighborhood. Existing licenses remain even where already over the cap. Unassigned parcels cannot receive cap-model additions.
+          - link "County table" [ref=f49e195] [cursor=pointer]:
+            - /url: ../unincorporated/STR Neighborhoods011813.pdf
+          - text: ·
+          - link "OCR (review)" [ref=f49e196] [cursor=pointer]:
+            - /url: ../unincorporated/STR_Neighborhoods011813_ocr_rows.csv
+        - table [ref=f49e198]:
+          - rowgroup [ref=f49e199]:
+            - row [ref=f49e200]:
+              - columnheader "Neighborhood" [ref=f49e201]
+              - columnheader "Residential" [ref=f49e202]
+              - columnheader "Cap" [ref=f49e203]
+              - columnheader "Current" [ref=f49e204]
+              - columnheader "Added" [ref=f49e205]
+              - columnheader "Total" [ref=f49e206]
+              - columnheader "Share" [ref=f49e207]
+          - rowgroup [ref=f49e208]:
+            - row [ref=f49e209]:
+              - cell "Skidaway Island/The Landings" [ref=f49e210]
+              - cell "4,756" [ref=f49e211]
+              - cell "285" [ref=f49e212]
+              - cell "7" [ref=f49e213]
+              - cell "278" [ref=f49e214]
+              - cell "285" [ref=f49e215]
+              - cell "5.99%" [ref=f49e216]
+            - row [ref=f49e217]:
+              - cell "Berwick" [ref=f49e218]
+              - cell "2,283" [ref=f49e219]
+              - cell "136" [ref=f49e220]
+              - cell "2" [ref=f49e221]
+              - cell "134" [ref=f49e222]
+              - cell "136" [ref=f49e223]
+              - cell "5.96%" [ref=f49e224]
+            - row [ref=f49e225]:
+              - cell "Olde Towne/Buccaneer Trace/Wilmington Park" [ref=f49e226]
+              - cell "2,156" [ref=f49e227]
+              - cell "129" [ref=f49e228]
+              - cell "19" [ref=f49e229]
+              - cell "110" [ref=f49e230]
+              - cell "129" [ref=f49e231]
+              - cell "5.98%" [ref=f49e232]
+            - row [ref=f49e233]:
+              - cell "Georgetown" [ref=f49e234]
+              - cell "2,106" [ref=f49e235]
+              - cell "126" [ref=f49e236]
+              - cell "6" [ref=f49e237]
+              - cell "120" [ref=f49e238]
+              - cell "126" [ref=f49e239]
+              - cell "5.98%" [ref=f49e240]
+            - row [ref=f49e241]:
+              - cell "Southbridge" [ref=f49e242]
+              - cell "1,542" [ref=f49e243]
+              - cell "92" [ref=f49e244]
+              - cell "0" [ref=f49e245]
+              - cell "92" [ref=f49e246]
+              - cell "92" [ref=f49e247]
+              - cell "5.97%" [ref=f49e248]
+            - row [ref=f49e249]:
+              - cell "Betz Creek/Angel Oaks/River Oaks" [ref=f49e250]
+              - cell "1,359" [ref=f49e251]
+              - cell "81" [ref=f49e252]
+              - cell "16" [ref=f49e253]
+              - cell "65" [ref=f49e254]
+              - cell "81" [ref=f49e255]
+              - cell "5.96%" [ref=f49e256]
+            - row [ref=f49e257]:
+              - cell "Oemler Pointe" [ref=f49e258]
+              - cell "1,334" [ref=f49e259]
+              - cell "80" [ref=f49e260]
+              - cell "30" [ref=f49e261]
+              - cell "50" [ref=f49e262]
+              - cell "80" [ref=f49e263]
+              - cell "6.00%" [ref=f49e264]
+            - row [ref=f49e265]:
+              - cell "Cottonvale Road" [ref=f49e266]
+              - cell "1,313" [ref=f49e267]
+              - cell "78" [ref=f49e268]
+              - cell "2" [ref=f49e269]
+              - cell "76" [ref=f49e270]
+              - cell "78" [ref=f49e271]
+              - cell "5.94%" [ref=f49e272]
+            - row [ref=f49e273]:
+              - cell "Long Point" [ref=f49e274]
+              - cell "1,014" [ref=f49e275]
+              - cell "60" [ref=f49e276]
+              - cell "0" [ref=f49e277]
+              - cell "60" [ref=f49e278]
+              - cell "60" [ref=f49e279]
+              - cell "5.92%" [ref=f49e280]
+            - row [ref=f49e281]:
+              - cell "Dutch Island/Parkersburg" [ref=f49e282]
+              - cell "958" [ref=f49e283]
+              - cell "57" [ref=f49e284]
+              - cell "2" [ref=f49e285]
+              - cell "55" [ref=f49e286]
+              - cell "57" [ref=f49e287]
+              - cell "5.95%" [ref=f49e288]
+            - row [ref=f49e289]:
+              - cell "Battery Point" [ref=f49e290]
+              - cell "883" [ref=f49e291]
+              - cell "52" [ref=f49e292]
+              - cell "52" [ref=f49e293]
+              - cell "0" [ref=f49e294]
+              - cell "52" [ref=f49e295]
+              - cell "5.89%" [ref=f49e296]
+            - row [ref=f49e297]:
+              - cell "Nottingham Woods" [ref=f49e298]
+              - cell "877" [ref=f49e299]
+              - cell "52" [ref=f49e300]
+              - cell "12" [ref=f49e301]
+              - cell "40" [ref=f49e302]
+              - cell "52" [ref=f49e303]
+              - cell "5.93%" [ref=f49e304]
+            - row [ref=f49e305]:
+              - cell "Berwick Lakes" [ref=f49e306]
+              - cell "775" [ref=f49e307]
+              - cell "46" [ref=f49e308]
+              - cell "20" [ref=f49e309]
+              - cell "26" [ref=f49e310]
+              - cell "46" [ref=f49e311]
+              - cell "5.94%" [ref=f49e312]
+            - row [ref=f49e313]:
+              - cell "Whitfield Park" [ref=f49e314]
+              - cell "765" [ref=f49e315]
+              - cell "45" [ref=f49e316]
+              - cell "3" [ref=f49e317]
+              - cell "42" [ref=f49e318]
+              - cell "45" [ref=f49e319]
+              - cell "5.88%" [ref=f49e320]
+            - row [ref=f49e321]:
+              - cell "Sugar Mill" [ref=f49e322]
+              - cell "760" [ref=f49e323]
+              - cell "45" [ref=f49e324]
+              - cell "0" [ref=f49e325]
+              - cell "45" [ref=f49e326]
+              - cell "45" [ref=f49e327]
+              - cell "5.92%" [ref=f49e328]
+            - row [ref=f49e329]:
+              - cell "Quacco Road/Laurelwood" [ref=f49e330]
+              - cell "746" [ref=f49e331]
+              - cell "44" [ref=f49e332]
+              - cell "13" [ref=f49e333]
+              - cell "31" [ref=f49e334]
+              - cell "44" [ref=f49e335]
+              - cell "5.90%" [ref=f49e336]
+            - row [ref=f49e337]:
+              - cell "Wilmington Island South" [ref=f49e338]
+              - cell "741" [ref=f49e339]
+              - cell "44" [ref=f49e340]
+              - cell "7" [ref=f49e341]
+              - cell "37" [ref=f49e342]
+              - cell "44" [ref=f49e343]
+              - cell "5.94%" [ref=f49e344]
+            - row [ref=f49e345]:
+              - cell "Norwood Avenue/Wylly Island" [ref=f49e346]
+              - cell "715" [ref=f49e347]
+              - cell "42" [ref=f49e348]
+              - cell "4" [ref=f49e349]
+              - cell "38" [ref=f49e350]
+              - cell "42" [ref=f49e351]
+              - cell "5.87%" [ref=f49e352]
+            - row [ref=f49e353]:
+              - cell "Brandlewood/Lamarville" [ref=f49e354]
+              - cell "633" [ref=f49e355]
+              - cell "37" [ref=f49e356]
+              - cell "6" [ref=f49e357]
+              - cell "31" [ref=f49e358]
+              - cell "37" [ref=f49e359]
+              - cell "5.85%" [ref=f49e360]
+            - row [ref=f49e361]:
+              - cell "Harbor Creek" [ref=f49e362]
+              - cell "586" [ref=f49e363]
+              - cell "35" [ref=f49e364]
+              - cell "13" [ref=f49e365]
+              - cell "22" [ref=f49e366]
+              - cell "35" [ref=f49e367]
+              - cell "5.97%" [ref=f49e368]
+            - row [ref=f49e369]:
+              - cell "Talahi Island" [ref=f49e370]
+              - cell "566" [ref=f49e371]
+              - cell "33" [ref=f49e372]
+              - cell "18" [ref=f49e373]
+              - cell "15" [ref=f49e374]
+              - cell "33" [ref=f49e375]
+              - cell "5.83%" [ref=f49e376]
+            - row [ref=f49e377]:
+              - cell "Henderson" [ref=f49e378]
+              - cell "562" [ref=f49e379]
+              - cell "33" [ref=f49e380]
+              - cell "0" [ref=f49e381]
+              - cell "33" [ref=f49e382]
+              - cell "33" [ref=f49e383]
+              - cell "5.87%" [ref=f49e384]
+            - row [ref=f49e385]:
+              - cell "Pinpoint" [ref=f49e386]
+              - cell "490" [ref=f49e387]
+              - cell "29" [ref=f49e388]
+              - cell "1" [ref=f49e389]
+              - cell "28" [ref=f49e390]
+              - cell "29" [ref=f49e391]
+              - cell "5.92%" [ref=f49e392]
+            - row [ref=f49e393]:
+              - cell "St James Place" [ref=f49e394]
+              - cell "475" [ref=f49e395]
+              - cell "28" [ref=f49e396]
+              - cell "6" [ref=f49e397]
+              - cell "22" [ref=f49e398]
+              - cell "28" [ref=f49e399]
+              - cell "5.89%" [ref=f49e400]
+            - row [ref=f49e401]:
+              - cell "Bona Bella/Majestic Oaks" [ref=f49e402]
+              - cell "459" [ref=f49e403]
+              - cell "27" [ref=f49e404]
+              - cell "4" [ref=f49e405]
+              - cell "23" [ref=f49e406]
+              - cell "27" [ref=f49e407]
+              - cell "5.88%" [ref=f49e408]
+            - row [ref=f49e409]:
+              - cell "Sandfly" [ref=f49e410]
+              - cell "453" [ref=f49e411]
+              - cell "27" [ref=f49e412]
+              - cell "5" [ref=f49e413]
+              - cell "22" [ref=f49e414]
+              - cell "27" [ref=f49e415]
+              - cell "5.96%" [ref=f49e416]
+            - row [ref=f49e417]:
+              - cell "Chevis Road/Ogeechee Farms" [ref=f49e418]
+              - cell "440" [ref=f49e419]
+              - cell "26" [ref=f49e420]
+              - cell "0" [ref=f49e421]
+              - cell "26" [ref=f49e422]
+              - cell "26" [ref=f49e423]
+              - cell "5.91%" [ref=f49e424]
+            - row [ref=f49e425]:
+              - cell "Gray's Park/The Marshes" [ref=f49e426]
+              - cell "435" [ref=f49e427]
+              - cell "26" [ref=f49e428]
+              - cell "4" [ref=f49e429]
+              - cell "22" [ref=f49e430]
+              - cell "26" [ref=f49e431]
+              - cell "5.98%" [ref=f49e432]
+            - row [ref=f49e433]:
+              - cell "Wymberly" [ref=f49e434]
+              - cell "390" [ref=f49e435]
+              - cell "23" [ref=f49e436]
+              - cell "3" [ref=f49e437]
+              - cell "20" [ref=f49e438]
+              - cell "23" [ref=f49e439]
+              - cell "5.90%" [ref=f49e440]
+            - row [ref=f49e441]:
+              - cell "Burnside Island" [ref=f49e442]
+              - cell "374" [ref=f49e443]
+              - cell "22" [ref=f49e444]
+              - cell "1" [ref=f49e445]
+              - cell "21" [ref=f49e446]
+              - cell "22" [ref=f49e447]
+              - cell "5.88%" [ref=f49e448]
+            - row [ref=f49e449]:
+              - cell "Penrose" [ref=f49e450]
+              - cell "367" [ref=f49e451]
+              - cell "22" [ref=f49e452]
+              - cell "12" [ref=f49e453]
+              - cell "10" [ref=f49e454]
+              - cell "22" [ref=f49e455]
+              - cell "5.99%" [ref=f49e456]
+            - row [ref=f49e457]:
+              - cell "Heatherwood" [ref=f49e458]
+              - cell "360" [ref=f49e459]
+              - cell "21" [ref=f49e460]
+              - cell "4" [ref=f49e461]
+              - cell "17" [ref=f49e462]
+              - cell "21" [ref=f49e463]
+              - cell "5.83%" [ref=f49e464]
+            - row [ref=f49e465]:
+              - cell "Bradley Point/Commodore Point/Turner's Rock" [ref=f49e466]
+              - cell "308" [ref=f49e467]
+              - cell "18" [ref=f49e468]
+              - cell "1" [ref=f49e469]
+              - cell "17" [ref=f49e470]
+              - cell "18" [ref=f49e471]
+              - cell "5.84%" [ref=f49e472]
+            - row [ref=f49e473]:
+              - cell "Halcyon Bluff" [ref=f49e474]
+              - cell "305" [ref=f49e475]
+              - cell "18" [ref=f49e476]
+              - cell "5" [ref=f49e477]
+              - cell "13" [ref=f49e478]
+              - cell "18" [ref=f49e479]
+              - cell "5.90%" [ref=f49e480]
+            - row [ref=f49e481]:
+              - cell "Little Neck Road" [ref=f49e482]
+              - cell "258" [ref=f49e483]
+              - cell "15" [ref=f49e484]
+              - cell "0" [ref=f49e485]
+              - cell "15" [ref=f49e486]
+              - cell "15" [ref=f49e487]
+              - cell "5.81%" [ref=f49e488]
+            - row [ref=f49e489]:
+              - cell "Sandy Bluff" [ref=f49e490]
+              - cell "253" [ref=f49e491]
+              - cell "15" [ref=f49e492]
+              - cell "0" [ref=f49e493]
+              - cell "15" [ref=f49e494]
+              - cell "15" [ref=f49e495]
+              - cell "5.93%" [ref=f49e496]
+            - row [ref=f49e497]:
+              - cell "Fort Argyle" [ref=f49e498]
+              - cell "250" [ref=f49e499]
+              - cell "15" [ref=f49e500]
+              - cell "1" [ref=f49e501]
+              - cell "14" [ref=f49e502]
+              - cell "15" [ref=f49e503]
+              - cell "6.00%" [ref=f49e504]
+            - row [ref=f49e505]:
+              - cell "Isle of Hope" [ref=f49e506]
+              - cell "249" [ref=f49e507]
+              - cell "14" [ref=f49e508]
+              - cell "0" [ref=f49e509]
+              - cell "14" [ref=f49e510]
+              - cell "14" [ref=f49e511]
+              - cell "5.62%" [ref=f49e512]
+            - row [ref=f49e513]:
+              - cell "Garrard Ave" [ref=f49e514]
+              - cell "247" [ref=f49e515]
+              - cell "14" [ref=f49e516]
+              - cell "1" [ref=f49e517]
+              - cell "13" [ref=f49e518]
+              - cell "14" [ref=f49e519]
+              - cell "5.67%" [ref=f49e520]
+            - row [ref=f49e521]:
+              - cell "Grove Hill" [ref=f49e522]
+              - cell "234" [ref=f49e523]
+              - cell "14" [ref=f49e524]
+              - cell "1" [ref=f49e525]
+              - cell "13" [ref=f49e526]
+              - cell "14" [ref=f49e527]
+              - cell "5.98%" [ref=f49e528]
+            - row [ref=f49e529]:
+              - cell "Runaway Point" [ref=f49e530]
+              - cell "228" [ref=f49e531]
+              - cell "13" [ref=f49e532]
+              - cell "10" [ref=f49e533]
+              - cell "3" [ref=f49e534]
+              - cell "13" [ref=f49e535]
+              - cell "5.70%" [ref=f49e536]
+            - row [ref=f49e537]:
+              - cell "Hwy 80 McQueen's Island" [ref=f49e538]
+              - cell "214" [ref=f49e539]
+              - cell "12" [ref=f49e540]
+              - cell "10" [ref=f49e541]
+              - cell "2" [ref=f49e542]
+              - cell "12" [ref=f49e543]
+              - cell "5.61%" [ref=f49e544]
+            - row [ref=f49e545]:
+              - cell "Azalea Plaza/Buckhalter Road" [ref=f49e546]
+              - cell "189" [ref=f49e547]
+              - cell "11" [ref=f49e548]
+              - cell "1" [ref=f49e549]
+              - cell "10" [ref=f49e550]
+              - cell "11" [ref=f49e551]
+              - cell "5.82%" [ref=f49e552]
+            - row [ref=f49e553]:
+              - cell "Wild Heron/Southern Woods/Habersham Plantation" [ref=f49e554]
+              - cell "172" [ref=f49e555]
+              - cell "10" [ref=f49e556]
+              - cell "1" [ref=f49e557]
+              - cell "9" [ref=f49e558]
+              - cell "10" [ref=f49e559]
+              - cell "5.81%" [ref=f49e560]
+            - row [ref=f49e561]:
+              - cell "Causton Bluff" [ref=f49e562]
+              - cell "170" [ref=f49e563]
+              - cell "10" [ref=f49e564]
+              - cell "0" [ref=f49e565]
+              - cell "10" [ref=f49e566]
+              - cell "10" [ref=f49e567]
+              - cell "5.88%" [ref=f49e568]
+            - row [ref=f49e569]:
+              - cell "Savannah State/Glynnwood" [ref=f49e570]
+              - cell "118" [ref=f49e571]
+              - cell "7" [ref=f49e572]
+              - cell "1" [ref=f49e573]
+              - cell "6" [ref=f49e574]
+              - cell "7" [ref=f49e575]
+              - cell "5.93%" [ref=f49e576]
+            - row [ref=f49e577]:
+              - cell "Oatland Island" [ref=f49e578]
+              - cell "112" [ref=f49e579]
+              - cell "6" [ref=f49e580]
+              - cell "8" [ref=f49e581]
+              - cell "0" [ref=f49e582]
+              - cell "8*" [ref=f49e583]
+              - cell "7.14%" [ref=f49e584]
+            - row [ref=f49e585]:
+              - cell "New Hampstead" [ref=f49e586]
+              - cell "89" [ref=f49e587]
+              - cell "5" [ref=f49e588]
+              - cell "0" [ref=f49e589]
+              - cell "5" [ref=f49e590]
+              - cell "5" [ref=f49e591]
+              - cell "5.62%" [ref=f49e592]
+            - row [ref=f49e593]:
+              - cell "East Pines" [ref=f49e594]
+              - cell "68" [ref=f49e595]
+              - cell "4" [ref=f49e596]
+              - cell "3" [ref=f49e597]
+              - cell "1" [ref=f49e598]
+              - cell "4" [ref=f49e599]
+              - cell "5.88%" [ref=f49e600]
+            - row [ref=f49e601]:
+              - cell "Gateway West" [ref=f49e602]
+              - cell "60" [ref=f49e603]
+              - cell "3" [ref=f49e604]
+              - cell "0" [ref=f49e605]
+              - cell "3" [ref=f49e606]
+              - cell "3" [ref=f49e607]
+              - cell "5.00%" [ref=f49e608]
+            - row [ref=f49e609]:
+              - cell "Belford" [ref=f49e610]
+              - cell "51" [ref=f49e611]
+              - cell "3" [ref=f49e612]
+              - cell "0" [ref=f49e613]
+              - cell "3" [ref=f49e614]
+              - cell "3" [ref=f49e615]
+              - cell "5.88%" [ref=f49e616]
+            - row [ref=f49e617]:
+              - cell "Newton" [ref=f49e618]
+              - cell "35" [ref=f49e619]
+              - cell "2" [ref=f49e620]
+              - cell "0" [ref=f49e621]
+              - cell "2" [ref=f49e622]
+              - cell "2" [ref=f49e623]
+              - cell "5.71%" [ref=f49e624]
+            - row [ref=f49e625]:
+              - cell "Gateway South" [ref=f49e626]
+              - cell "33" [ref=f49e627]
+              - cell "1" [ref=f49e628]
+              - cell "0" [ref=f49e629]
+              - cell "1" [ref=f49e630]
+              - cell "1" [ref=f49e631]
+              - cell "3.03%" [ref=f49e632]
+            - row [ref=f49e633]:
+              - cell "New Hampstead East" [ref=f49e634]
+              - cell "27" [ref=f49e635]
+              - cell "1" [ref=f49e636]
+              - cell "0" [ref=f49e637]
+              - cell "1" [ref=f49e638]
+              - cell "1" [ref=f49e639]
+              - cell "3.70%" [ref=f49e640]
+            - row [ref=f49e641]:
+              - cell "Unassigned" [ref=f49e642]
+              - cell "22" [ref=f49e643]
+              - cell "—" [ref=f49e644]
+              - cell "1" [ref=f49e645]
+              - cell "0" [ref=f49e646]
+              - cell "1" [ref=f49e647]
+              - cell "4.55%" [ref=f49e648]
+            - row [ref=f49e649]:
+              - cell "Bradley Point South" [ref=f49e650]
+              - cell "22" [ref=f49e651]
+              - cell "1" [ref=f49e652]
+              - cell "0" [ref=f49e653]
+              - cell "1" [ref=f49e654]
+              - cell "1" [ref=f49e655]
+              - cell "4.55%" [ref=f49e656]
+            - row [ref=f49e657]:
+              - cell "Orendorff" [ref=f49e658]
+              - cell "21" [ref=f49e659]
+              - cell "1" [ref=f49e660]
+              - cell "0" [ref=f49e661]
+              - cell "1" [ref=f49e662]
+              - cell "1" [ref=f49e663]
+              - cell "4.76%" [ref=f49e664]
+            - row [ref=f49e665]:
+              - cell "Rivers End/Lyndhurst" [ref=f49e666]
+              - cell "20" [ref=f49e667]
+              - cell "1" [ref=f49e668]
+              - cell "1" [ref=f49e669]
+              - cell "0" [ref=f49e670]
+              - cell "1" [ref=f49e671]
+              - cell "5.00%" [ref=f49e672]
+            - row [ref=f49e673]:
+              - cell "Sweetwater Plantation" [ref=f49e674]
+              - cell "14" [ref=f49e675]
+              - cell "0" [ref=f49e676]
+              - cell "0" [ref=f49e677]
+              - cell "0" [ref=f49e678]
+              - cell "0" [ref=f49e679]
+              - cell "0.00%" [ref=f49e680]
+            - row [ref=f49e681]:
+              - cell "Gateway North" [ref=f49e682]
+              - cell "13" [ref=f49e683]
+              - cell "0" [ref=f49e684]
+              - cell "0" [ref=f49e685]
+              - cell "0" [ref=f49e686]
+              - cell "0" [ref=f49e687]
+              - cell "0.00%" [ref=f49e688]
+            - row [ref=f49e689]:
+              - cell "Dean Forest Landfill" [ref=f49e690]
+              - cell "5" [ref=f49e691]
+              - cell "0" [ref=f49e692]
+              - cell "0" [ref=f49e693]
+              - cell "0" [ref=f49e694]
+              - cell "0" [ref=f49e695]
+              - cell "0.00%" [ref=f49e696]
+            - row [ref=f49e697]:
+              - cell "Wormsloe" [ref=f49e698]
+              - cell "2" [ref=f49e699]
+              - cell "0" [ref=f49e700]
+              - cell "0" [ref=f49e701]
+              - cell "0" [ref=f49e702]
+              - cell "0" [ref=f49e703]
+              - cell "0.00%" [ref=f49e704]
+        - paragraph [ref=f49e705]: "* Existing licenses already exceed this neighborhood’s modeled cap; no additions are allowed there."
+      - paragraph [ref=f49e706]: ⚠ means a saved source flagged a property for review; it is not a finding of a violation. Airbnb coordinates may be deliberately shifted. The observed inventory is incomplete and not live.
+      - paragraph [ref=f49e707]: Click a place for its available percentage and comparison. Gray hatching marks parcels with a saved non-residential property-use classification; blank or unknown classifications are not hatched. A dark boundary identifies each municipality.
+    - generic [ref=f49e708]:
+      - generic:
+        - generic:
+          - button "⚠️" [ref=f49e716] [cursor=pointer]
+          - button "⚠️" [ref=f49e717] [cursor=pointer]
+          - button "⚠️" [ref=f49e718] [cursor=pointer]
+          - button "⚠️" [ref=f49e719] [cursor=pointer]
+          - button "⚠️" [ref=f49e720] [cursor=pointer]
+          - button "⚠️" [ref=f49e721] [cursor=pointer]
+          - button "⚠️" [ref=f49e722] [cursor=pointer]
+          - button "⚠️" [ref=f49e723] [cursor=pointer]
+          - button "⚠️" [ref=f49e724] [cursor=pointer]
+          - button "⚠️" [ref=f49e725] [cursor=pointer]
+          - button "⚠️" [ref=f49e726] [cursor=pointer]
+          - button "⚠️" [ref=f49e727] [cursor=pointer]
+          - button "⚠️" [ref=f49e728] [cursor=pointer]
+          - button "⚠️" [ref=f49e729] [cursor=pointer]
+          - button "⚠️" [ref=f49e730] [cursor=pointer]
+          - button "⚠️" [ref=f49e731] [cursor=pointer]
+          - button "⚠️" [ref=f49e732] [cursor=pointer]
+          - button "⚠️" [ref=f49e733] [cursor=pointer]
+          - button "⚠️" [ref=f49e734] [cursor=pointer]
+          - button "⚠️" [ref=f49e735] [cursor=pointer]
+          - button "⚠️" [ref=f49e736] [cursor=pointer]
+          - button "⚠️" [ref=f49e737] [cursor=pointer]
+          - button "⚠️" [ref=f49e738] [cursor=pointer]
+          - button "⚠️" [ref=f49e739] [cursor=pointer]
+          - button "⚠️" [ref=f49e740] [cursor=pointer]
+          - button "⚠️" [ref=f49e741] [cursor=pointer]
+          - button "⚠️" [ref=f49e742] [cursor=pointer]
+          - button "⚠️" [ref=f49e743] [cursor=pointer]
+          - button "⚠️" [ref=f49e744] [cursor=pointer]
+          - button "⚠️" [ref=f49e745] [cursor=pointer]
+          - button "⚠️" [ref=f49e746] [cursor=pointer]
+          - button "⚠️" [ref=f49e747] [cursor=pointer]
+          - button "⚠️" [ref=f49e748] [cursor=pointer]
+          - button "⚠️" [ref=f49e749] [cursor=pointer]
+          - button "⚠️" [ref=f49e750] [cursor=pointer]
+          - button "⚠️" [ref=f49e751] [cursor=pointer]
+          - button "⚠️" [ref=f49e752] [cursor=pointer]
+          - button "⚠️" [ref=f49e753] [cursor=pointer]
+          - button "⚠️" [ref=f49e754] [cursor=pointer]
+          - button "⚠️" [ref=f49e755] [cursor=pointer]
+          - button "⚠️" [ref=f49e756] [cursor=pointer]
+          - button "⚠️" [ref=f49e757] [cursor=pointer]
+          - button "⚠️" [ref=f49e758] [cursor=pointer]
+          - button "⚠️" [ref=f49e759] [cursor=pointer]
+          - button "⚠️" [ref=f49e760] [cursor=pointer]
+          - button "⚠️" [ref=f49e761] [cursor=pointer]
+          - button "⚠️" [ref=f49e762] [cursor=pointer]
+          - button "⚠️" [ref=f49e763] [cursor=pointer]
+          - button "⚠️" [ref=f49e764] [cursor=pointer]
+          - button "⚠️" [ref=f49e765] [cursor=pointer]
+          - button "⚠️" [ref=f49e766] [cursor=pointer]
+          - button "⚠️" [ref=f49e767] [cursor=pointer]
+          - button "⚠️" [ref=f49e768] [cursor=pointer]
+          - button "⚠️" [ref=f49e769] [cursor=pointer]
+          - button "⚠️" [ref=f49e770] [cursor=pointer]
+          - button "⚠️" [ref=f49e771] [cursor=pointer]
+          - button "⚠️" [ref=f49e772] [cursor=pointer]
+          - button "⚠️" [ref=f49e773] [cursor=pointer]
+          - button "⚠️" [ref=f49e774] [cursor=pointer]
+          - button "⚠️" [ref=f49e775] [cursor=pointer]
+          - button "⚠️" [ref=f49e776] [cursor=pointer]
+          - button "⚠️" [ref=f49e777] [cursor=pointer]
+          - button "⚠️" [ref=f49e778] [cursor=pointer]
+          - button "⚠️" [ref=f49e779] [cursor=pointer]
+          - button "⚠️" [ref=f49e780] [cursor=pointer]
+          - button "⚠️" [ref=f49e781] [cursor=pointer]
+          - button "⚠️" [ref=f49e782] [cursor=pointer]
+          - button "⚠️" [ref=f49e783] [cursor=pointer]
+          - button "⚠️" [ref=f49e784] [cursor=pointer]
+          - button "⚠️" [ref=f49e785] [cursor=pointer]
+          - button "⚠️" [ref=f49e786] [cursor=pointer]
+          - button "⚠️" [ref=f49e787] [cursor=pointer]
+          - button "⚠️" [ref=f49e788] [cursor=pointer]
+          - button "⚠️" [ref=f49e789] [cursor=pointer]
+          - button "⚠️" [ref=f49e790] [cursor=pointer]
+          - button "⚠️" [ref=f49e791] [cursor=pointer]
+          - button "⚠️" [ref=f49e792] [cursor=pointer]
+          - button "⚠️" [ref=f49e793] [cursor=pointer]
+          - button "⚠️" [ref=f49e794] [cursor=pointer]
+          - button "⚠️" [ref=f49e795] [cursor=pointer]
+          - button "⚠️" [ref=f49e796] [cursor=pointer]
+          - button "⚠️" [ref=f49e797] [cursor=pointer]
+          - button "⚠️" [ref=f49e798] [cursor=pointer]
+          - button "⚠️" [ref=f49e799] [cursor=pointer]
+          - button "⚠️" [ref=f49e800] [cursor=pointer]
+          - button "⚠️" [ref=f49e801] [cursor=pointer]
+          - button "⚠️" [ref=f49e802] [cursor=pointer]
+          - button "⚠️" [ref=f49e803] [cursor=pointer]
+          - button "⚠️" [ref=f49e804] [cursor=pointer]
+          - button "⚠️" [ref=f49e805] [cursor=pointer]
+          - button "⚠️" [ref=f49e806] [cursor=pointer]
+          - button "⚠️" [ref=f49e807] [cursor=pointer]
+          - button "⚠️" [ref=f49e808] [cursor=pointer]
+          - button "⚠️" [ref=f49e809] [cursor=pointer]
+          - button "⚠️" [ref=f49e810] [cursor=pointer]
+          - button "⚠️" [ref=f49e811] [cursor=pointer]
+          - button "⚠️" [ref=f49e812] [cursor=pointer]
+          - button "⚠️" [ref=f49e813] [cursor=pointer]
+          - button "⚠️" [ref=f49e814] [cursor=pointer]
+          - button "⚠️" [ref=f49e815] [cursor=pointer]
+          - button "⚠️" [ref=f49e816] [cursor=pointer]
+          - button "⚠️" [ref=f49e817] [cursor=pointer]
+          - button "⚠️" [ref=f49e818] [cursor=pointer]
+          - button "⚠️" [ref=f49e819] [cursor=pointer]
+          - button "⚠️" [ref=f49e820] [cursor=pointer]
+          - button "⚠️" [ref=f49e821] [cursor=pointer]
+          - button "⚠️" [ref=f49e822] [cursor=pointer]
+          - button "⚠️" [ref=f49e823] [cursor=pointer]
+          - button "⚠️" [ref=f49e824] [cursor=pointer]
+          - button "⚠️" [ref=f49e825] [cursor=pointer]
+          - button "⚠️" [ref=f49e826] [cursor=pointer]
+          - button "⚠️" [ref=f49e827] [cursor=pointer]
+          - button "⚠️" [ref=f49e828] [cursor=pointer]
+          - button "⚠️" [ref=f49e829] [cursor=pointer]
+          - button "⚠️" [ref=f49e830] [cursor=pointer]
+          - button "⚠️" [ref=f49e831] [cursor=pointer]
+          - button "⚠️" [ref=f49e832] [cursor=pointer]
+          - button "⚠️" [ref=f49e833] [cursor=pointer]
+          - button "⚠️" [ref=f49e834] [cursor=pointer]
+          - button "⚠️" [ref=f49e835] [cursor=pointer]
+          - button "⚠️" [ref=f49e836] [cursor=pointer]
+          - button "⚠️" [ref=f49e837] [cursor=pointer]
+          - button "⚠️" [ref=f49e838] [cursor=pointer]
+          - button "⚠️" [ref=f49e839] [cursor=pointer]
+          - button "⚠️" [ref=f49e840] [cursor=pointer]
+          - button "⚠️" [ref=f49e841] [cursor=pointer]
+          - button "⚠️" [ref=f49e842] [cursor=pointer]
+          - button "⚠️" [ref=f49e843] [cursor=pointer]
+          - button "⚠️" [ref=f49e844] [cursor=pointer]
+          - button "⚠️" [ref=f49e845] [cursor=pointer]
+          - button "⚠️" [ref=f49e846] [cursor=pointer]
+          - button "⚠️" [ref=f49e847] [cursor=pointer]
+          - button "⚠️" [ref=f49e848] [cursor=pointer]
+          - button "⚠️" [ref=f49e849] [cursor=pointer]
+          - button "⚠️" [ref=f49e850] [cursor=pointer]
+          - button "⚠️" [ref=f49e851] [cursor=pointer]
+          - button "⚠️" [ref=f49e852] [cursor=pointer]
+          - button "⚠️" [ref=f49e853] [cursor=pointer]
+          - button "20%" [ref=f49e854]
+          - button "20%" [ref=f49e856]
+          - button "No 20%" [ref=f49e858]
+          - button "0%" [ref=f49e860]
+          - button "0%" [ref=f49e862]
+          - button "0%" [ref=f49e864]
+          - button "0%" [ref=f49e866]
+          - button "0%" [ref=f49e868]
+          - button "49.46%" [ref=f49e870]
+          - button "2.26%" [ref=f49e872]
+          - button "30.66%" [ref=f49e874]
+          - button "?" [ref=f49e876]
+          - button "11.93%" [ref=f49e878]
+          - button "7.96%" [ref=f49e880]
+          - button "20.90%" [ref=f49e882]
+          - button "25.00%" [ref=f49e884]
+          - button "17.44%" [ref=f49e886]
+          - button "?" [ref=f49e888]
+          - button "18.75%" [ref=f49e890]
+          - button "22.50%" [ref=f49e892]
+          - button "3.57%" [ref=f49e894]
+          - button "9.09%" [ref=f49e896]
+          - button "33.80%" [ref=f49e898]
+          - button "0.00%" [ref=f49e900]
+          - button "0.00%" [ref=f49e902]
+          - button "19.07%" [ref=f49e904]
+          - button "23.64%" [ref=f49e906]
+          - button "?" [ref=f49e908]
+          - button "15.38%" [ref=f49e910]
+          - button "?" [ref=f49e912]
+          - button "22.22%" [ref=f49e914]
+          - button "0.98%" [ref=f49e916]
+          - button "3.17%" [ref=f49e918]
+          - button "0.00%" [ref=f49e920]
+          - button "23.48%" [ref=f49e922]
+          - button "73.17%" [ref=f49e924]
+          - button "22.81%" [ref=f49e926]
+          - button "?" [ref=f49e928]
+          - button "0.00%" [ref=f49e930]
+          - button "28.42%" [ref=f49e932]
+          - button "22.78%" [ref=f49e934]
+          - button "0.00%" [ref=f49e936]
+          - button "20.00%" [ref=f49e938]
+          - button "47.62%" [ref=f49e940]
+          - button "35.90%" [ref=f49e942]
+          - button "9.68%" [ref=f49e944]
+          - button "22.08%" [ref=f49e946]
+          - button "21.33%" [ref=f49e948]
+          - button "18.52%" [ref=f49e950]
+          - button "2.27%" [ref=f49e952]
+          - button "0.00%" [ref=f49e954]
+          - button "24.16%" [ref=f49e956]
+          - button "0.00%" [ref=f49e958]
+          - button "?" [ref=f49e960]
+          - button "0.00%" [ref=f49e962]
+          - button "23.33%" [ref=f49e964]
+          - button "?" [ref=f49e966]
+          - button "?" [ref=f49e968]
+          - button "20.55%" [ref=f49e970]
+          - button "0.00%" [ref=f49e972]
+          - button "?" [ref=f49e974]
+          - button "21.74%" [ref=f49e976]
+          - button "0.00%" [ref=f49e978]
+          - button "44.26%" [ref=f49e980]
+          - button "36.36%" [ref=f49e982]
+          - button "0.00%" [ref=f49e984]
+          - button "9.09%" [ref=f49e986]
+          - button "?" [ref=f49e988]
+          - button "?" [ref=f49e990]
+          - button "?" [ref=f49e992]
+          - button "0.00%" [ref=f49e994]
+          - button "?" [ref=f49e996]
+          - button "11.69%" [ref=f49e998]
+          - button "23.89%" [ref=f49e1000]
+          - button "0.69%" [ref=f49e1002]
+          - button "3.45%" [ref=f49e1004]
+          - button "18.39%" [ref=f49e1006]
+          - button "40.00%" [ref=f49e1008]
+          - button "?" [ref=f49e1010]
+          - button "0.00%" [ref=f49e1012]
+          - button "0.00%" [ref=f49e1014]
+          - button "17.78%" [ref=f49e1016]
+          - button "37.93%" [ref=f49e1018]
+          - button "39.22%" [ref=f49e1020]
+          - button "25.00%" [ref=f49e1022]
+          - button "88.89%" [ref=f49e1024]
+          - button "0.00%" [ref=f49e1026]
+          - button "60.00%" [ref=f49e1028]
+          - button "20.73%" [ref=f49e1030]
+          - button "0.00%" [ref=f49e1032]
+          - button "Scenario 5.61% Current 4.67% Review 6.54%" [ref=f49e1034]:
+            - generic [ref=f49e1035]:
+              - generic [ref=f49e1036]: Scenario 5.61%
+              - generic [ref=f49e1037]: Current 4.67%
+              - generic [ref=f49e1038]: Review 6.54%
+          - button "Scenario 5.96% Current 1.18% Review 1.55%" [ref=f49e1039]:
+            - generic [ref=f49e1040]:
+              - generic [ref=f49e1041]: Scenario 5.96%
+              - generic [ref=f49e1042]: Current 1.18%
+              - generic [ref=f49e1043]: Review 1.55%
+          - button "Scenario 6.00% Current 2.25% Review 2.47%" [ref=f49e1044]:
+            - generic [ref=f49e1045]:
+              - generic [ref=f49e1046]: Scenario 6.00%
+              - generic [ref=f49e1047]: Current 2.25%
+              - generic [ref=f49e1048]: Review 2.47%
+          - button "Scenario 5.97% Current 2.22% Review 2.73%" [ref=f49e1049]:
+            - generic [ref=f49e1050]:
+              - generic [ref=f49e1051]: Scenario 5.97%
+              - generic [ref=f49e1052]: Current 2.22%
+              - generic [ref=f49e1053]: Review 2.73%
+          - button "Scenario 5.83% Current 3.18% Review 3.89%" [ref=f49e1054]:
+            - generic [ref=f49e1055]:
+              - generic [ref=f49e1056]: Scenario 5.83%
+              - generic [ref=f49e1057]: Current 3.18%
+              - generic [ref=f49e1058]: Review 3.89%
+          - button "Scenario 5.98% Current 0.88% Review 1.25%" [ref=f49e1059]:
+            - generic [ref=f49e1060]:
+              - generic [ref=f49e1061]: Scenario 5.98%
+              - generic [ref=f49e1062]: Current 0.88%
+              - generic [ref=f49e1063]: Review 1.25%
+          - button "Scenario 5.94% Current 0.94% Review 1.21%" [ref=f49e1064]:
+            - generic [ref=f49e1065]:
+              - generic [ref=f49e1066]: Scenario 5.94%
+              - generic [ref=f49e1067]: Current 0.94%
+              - generic [ref=f49e1068]: Review 1.21%
+          - button "Scenario 5.99% Current 3.27% Review 4.90%" [ref=f49e1069]:
+            - generic [ref=f49e1070]:
+              - generic [ref=f49e1071]: Scenario 5.99%
+              - generic [ref=f49e1072]: Current 3.27%
+              - generic [ref=f49e1073]: Review 4.90%
+          - button "Scenario 5.89% Current 5.89% Review 6.91%" [ref=f49e1074]:
+            - generic [ref=f49e1075]:
+              - generic [ref=f49e1076]: Scenario 5.89%
+              - generic [ref=f49e1077]: Current 5.89%
+              - generic [ref=f49e1078]: Review 6.91%
+          - button "Scenario 5.84% Current 0.32% Review 0.32%" [ref=f49e1079]:
+            - generic [ref=f49e1080]:
+              - generic [ref=f49e1081]: Scenario 5.84%
+              - generic [ref=f49e1082]: Current 0.32%
+              - generic [ref=f49e1083]: Review 0.32%
+          - button "Scenario 5.88% Current 0.00% Review 0.00%" [ref=f49e1084]:
+            - generic [ref=f49e1085]:
+              - generic [ref=f49e1086]: Scenario 5.88%
+              - generic [ref=f49e1087]: Current 0.00%
+              - generic [ref=f49e1088]: Review 0.00%
+          - button "Scenario 5.88% Current 4.41% Review 4.41%" [ref=f49e1089]:
+            - generic [ref=f49e1090]:
+              - generic [ref=f49e1091]: Scenario 5.88%
+              - generic [ref=f49e1092]: Current 4.41%
+              - generic [ref=f49e1093]: Review 4.41%
+          - button "Scenario 7.14% Current 7.14% Review 7.14%" [ref=f49e1094]:
+            - generic [ref=f49e1095]:
+              - generic [ref=f49e1096]: Scenario 7.14%
+              - generic [ref=f49e1097]: Current 7.14%
+              - generic [ref=f49e1098]: Review 7.14%
+          - button "Scenario 5.98% Current 0.92% Review 0.92%" [ref=f49e1099]:
+            - generic [ref=f49e1100]:
+              - generic [ref=f49e1101]: Scenario 5.98%
+              - generic [ref=f49e1102]: Current 0.92%
+              - generic [ref=f49e1103]: Review 0.92%
+          - button "Scenario 5.92% Current 0.00% Review 0.00%" [ref=f49e1104]:
+            - generic [ref=f49e1105]:
+              - generic [ref=f49e1106]: Scenario 5.92%
+              - generic [ref=f49e1107]: Current 0.00%
+              - generic [ref=f49e1108]: Review 0.00%
+          - button "Scenario 5.99% Current 0.15% Review 0.15%" [ref=f49e1109]:
+            - generic [ref=f49e1110]:
+              - generic [ref=f49e1111]: Scenario 5.99%
+              - generic [ref=f49e1112]: Current 0.15%
+              - generic [ref=f49e1113]: Review 0.15%
+          - button "Scenario 5.95% Current 0.21% Review 0.21%" [ref=f49e1114]:
+            - generic [ref=f49e1115]:
+              - generic [ref=f49e1116]: Scenario 5.95%
+              - generic [ref=f49e1117]: Current 0.21%
+              - generic [ref=f49e1118]: Review 0.21%
+          - button "Scenario 5.70% Current 4.39% Review 5.70%" [ref=f49e1119]:
+            - generic [ref=f49e1120]:
+              - generic [ref=f49e1121]: Scenario 5.70%
+              - generic [ref=f49e1122]: Current 4.39%
+              - generic [ref=f49e1123]: Review 5.70%
+          - button "Scenario 5.87% Current 0.56% Review 1.12%" [ref=f49e1124]:
+            - generic [ref=f49e1125]:
+              - generic [ref=f49e1126]: Scenario 5.87%
+              - generic [ref=f49e1127]: Current 0.56%
+              - generic [ref=f49e1128]: Review 1.12%
+          - button "Scenario 5.88% Current 0.87% Review 1.09%" [ref=f49e1129]:
+            - generic [ref=f49e1130]:
+              - generic [ref=f49e1131]: Scenario 5.88%
+              - generic [ref=f49e1132]: Current 0.87%
+              - generic [ref=f49e1133]: Review 1.09%
+          - button "Scenario 5.93% Current 0.85% Review 0.85%" [ref=f49e1134]:
+            - generic [ref=f49e1135]:
+              - generic [ref=f49e1136]: Scenario 5.93%
+              - generic [ref=f49e1137]: Current 0.85%
+              - generic [ref=f49e1138]: Review 0.85%
+          - button "Scenario 5.90% Current 0.77% Review 1.54%" [ref=f49e1139]:
+            - generic [ref=f49e1140]:
+              - generic [ref=f49e1141]: Scenario 5.90%
+              - generic [ref=f49e1142]: Current 0.77%
+              - generic [ref=f49e1143]: Review 1.54%
+          - button "Scenario 5.62% Current 0.00% Review 0.00%" [ref=f49e1144]:
+            - generic [ref=f49e1145]:
+              - generic [ref=f49e1146]: Scenario 5.62%
+              - generic [ref=f49e1147]: Current 0.00%
+              - generic [ref=f49e1148]: Review 0.00%
+          - button "Scenario 0.00% Current 0.00% Review 0.00%" [ref=f49e1149]:
+            - generic [ref=f49e1150]:
+              - generic [ref=f49e1151]: Scenario 0.00%
+              - generic [ref=f49e1152]: Current 0.00%
+              - generic [ref=f49e1153]: Review 0.00%
+          - button "Scenario 5.93% Current 1.37% Review 1.60%" [ref=f49e1154]:
+            - generic [ref=f49e1155]:
+              - generic [ref=f49e1156]: Scenario 5.93%
+              - generic [ref=f49e1157]: Current 1.37%
+              - generic [ref=f49e1158]: Review 1.60%
+          - button "Scenario 5.96% Current 1.10% Review 1.10%" [ref=f49e1159]:
+            - generic [ref=f49e1160]:
+              - generic [ref=f49e1161]: Scenario 5.96%
+              - generic [ref=f49e1162]: Current 1.10%
+              - generic [ref=f49e1163]: Review 1.10%
+          - button "Scenario 5.88% Current 0.27% Review 0.27%" [ref=f49e1164]:
+            - generic [ref=f49e1165]:
+              - generic [ref=f49e1166]: Scenario 5.88%
+              - generic [ref=f49e1167]: Current 0.27%
+              - generic [ref=f49e1168]: Review 0.27%
+          - button "Scenario 5.83% Current 1.11% Review 1.11%" [ref=f49e1169]:
+            - generic [ref=f49e1170]:
+              - generic [ref=f49e1171]: Scenario 5.83%
+              - generic [ref=f49e1172]: Current 1.11%
+              - generic [ref=f49e1173]: Review 1.11%
+          - button "Scenario 5.92% Current 0.20% Review 0.20%" [ref=f49e1174]:
+            - generic [ref=f49e1175]:
+              - generic [ref=f49e1176]: Scenario 5.92%
+              - generic [ref=f49e1177]: Current 0.20%
+              - generic [ref=f49e1178]: Review 0.20%
+          - button "Scenario 5.89% Current 1.26% Review 1.47%" [ref=f49e1179]:
+            - generic [ref=f49e1180]:
+              - generic [ref=f49e1181]: Scenario 5.89%
+              - generic [ref=f49e1182]: Current 1.26%
+              - generic [ref=f49e1183]: Review 1.47%
+          - button "Scenario 5.00% Current 5.00% Review 5.00%" [ref=f49e1184]:
+            - generic [ref=f49e1185]:
+              - generic [ref=f49e1186]: Scenario 5.00%
+              - generic [ref=f49e1187]: Current 5.00%
+              - generic [ref=f49e1188]: Review 5.00%
+          - button "Scenario 5.90% Current 1.64% Review 1.64%" [ref=f49e1189]:
+            - generic [ref=f49e1190]:
+              - generic [ref=f49e1191]: Scenario 5.90%
+              - generic [ref=f49e1192]: Current 1.64%
+              - generic [ref=f49e1193]: Review 1.64%
+          - button "Scenario 5.88% Current 0.39% Review 0.52%" [ref=f49e1194]:
+            - generic [ref=f49e1195]:
+              - generic [ref=f49e1196]: Scenario 5.88%
+              - generic [ref=f49e1197]: Current 0.39%
+              - generic [ref=f49e1198]: Review 0.52%
+          - button "Scenario 5.85% Current 0.95% Review 1.58%" [ref=f49e1199]:
+            - generic [ref=f49e1200]:
+              - generic [ref=f49e1201]: Scenario 5.85%
+              - generic [ref=f49e1202]: Current 0.95%
+              - generic [ref=f49e1203]: Review 1.58%
+          - button "Scenario 5.67% Current 0.40% Review 0.81%" [ref=f49e1204]:
+            - generic [ref=f49e1205]:
+              - generic [ref=f49e1206]: Scenario 5.67%
+              - generic [ref=f49e1207]: Current 0.40%
+              - generic [ref=f49e1208]: Review 0.81%
+          - button "Scenario 5.82% Current 0.53% Review 0.53%" [ref=f49e1209]:
+            - generic [ref=f49e1210]:
+              - generic [ref=f49e1211]: Scenario 5.82%
+              - generic [ref=f49e1212]: Current 0.53%
+              - generic [ref=f49e1213]: Review 0.53%
+          - button "Scenario 5.96% Current 0.09% Review 0.13%" [ref=f49e1214]:
+            - generic [ref=f49e1215]:
+              - generic [ref=f49e1216]: Scenario 5.96%
+              - generic [ref=f49e1217]: Current 0.09%
+              - generic [ref=f49e1218]: Review 0.13%
+          - button "Scenario 5.94% Current 0.15% Review 0.38%" [ref=f49e1219]:
+            - generic [ref=f49e1220]:
+              - generic [ref=f49e1221]: Scenario 5.94%
+              - generic [ref=f49e1222]: Current 0.15%
+              - generic [ref=f49e1223]: Review 0.38%
+          - button "Scenario 5.98% Current 0.43% Review 0.43%" [ref=f49e1224]:
+            - generic [ref=f49e1225]:
+              - generic [ref=f49e1226]: Scenario 5.98%
+              - generic [ref=f49e1227]: Current 0.43%
+              - generic [ref=f49e1228]: Review 0.43%
+          - button "Scenario 5.92% Current 0.00% Review 0.13%" [ref=f49e1229]:
+            - generic [ref=f49e1230]:
+              - generic [ref=f49e1231]: Scenario 5.92%
+              - generic [ref=f49e1232]: Current 0.00%
+              - generic [ref=f49e1233]: Review 0.13%
+          - button "Scenario 5.98% Current 0.28% Review 0.43%" [ref=f49e1234]:
+            - generic [ref=f49e1235]:
+              - generic [ref=f49e1236]: Scenario 5.98%
+              - generic [ref=f49e1237]: Current 0.28%
+              - generic [ref=f49e1238]: Review 0.43%
+          - button "Scenario 5.81% Current 0.58% Review 1.16%" [ref=f49e1239]:
+            - generic [ref=f49e1240]:
+              - generic [ref=f49e1241]: Scenario 5.81%
+              - generic [ref=f49e1242]: Current 0.58%
+              - generic [ref=f49e1243]: Review 1.16%
+          - button "Scenario 0.00% Current 0.00% Review 0.00%" [ref=f49e1244]:
+            - generic [ref=f49e1245]:
+              - generic [ref=f49e1246]: Scenario 0.00%
+              - generic [ref=f49e1247]: Current 0.00%
+              - generic [ref=f49e1248]: Review 0.00%
+          - button "Scenario 5.91% Current 0.00% Review 0.00%" [ref=f49e1249]:
+            - generic [ref=f49e1250]:
+              - generic [ref=f49e1251]: Scenario 5.91%
+              - generic [ref=f49e1252]: Current 0.00%
+              - generic [ref=f49e1253]: Review 0.00%
+          - button "Scenario 5.81% Current 0.00% Review 0.39%" [ref=f49e1254]:
+            - generic [ref=f49e1255]:
+              - generic [ref=f49e1256]: Scenario 5.81%
+              - generic [ref=f49e1257]: Current 0.00%
+              - generic [ref=f49e1258]: Review 0.39%
+          - button "Scenario 5.90% Current 1.74% Review 2.28%" [ref=f49e1259]:
+            - generic [ref=f49e1260]:
+              - generic [ref=f49e1261]: Scenario 5.90%
+              - generic [ref=f49e1262]: Current 1.74%
+              - generic [ref=f49e1263]: Review 2.28%
+          - button "Scenario 3.70% Current 0.00% Review 0.00%" [ref=f49e1264]:
+            - generic [ref=f49e1265]:
+              - generic [ref=f49e1266]: Scenario 3.70%
+              - generic [ref=f49e1267]: Current 0.00%
+              - generic [ref=f49e1268]: Review 0.00%
+          - button "Scenario 5.88% Current 0.00% Review 0.00%" [ref=f49e1269]:
+            - generic [ref=f49e1270]:
+              - generic [ref=f49e1271]: Scenario 5.88%
+              - generic [ref=f49e1272]: Current 0.00%
+              - generic [ref=f49e1273]: Review 0.00%
+          - button "Scenario 5.00% Current 0.00% Review 0.00%" [ref=f49e1274]:
+            - generic [ref=f49e1275]:
+              - generic [ref=f49e1276]: Scenario 5.00%
+              - generic [ref=f49e1277]: Current 0.00%
+              - generic [ref=f49e1278]: Review 0.00%
+          - button "Scenario 0.00% Current 0.00% Review 0.00%" [ref=f49e1279]:
+            - generic [ref=f49e1280]:
+              - generic [ref=f49e1281]: Scenario 0.00%
+              - generic [ref=f49e1282]: Current 0.00%
+              - generic [ref=f49e1283]: Review 0.00%
+          - button "Scenario 5.87% Current 0.00% Review 0.00%" [ref=f49e1284]:
+            - generic [ref=f49e1285]:
+              - generic [ref=f49e1286]: Scenario 5.87%
+              - generic [ref=f49e1287]: Current 0.00%
+              - generic [ref=f49e1288]: Review 0.00%
+          - button "Scenario 3.03% Current 0.00% Review 0.00%" [ref=f49e1289]:
+            - generic [ref=f49e1290]:
+              - generic [ref=f49e1291]: Scenario 3.03%
+              - generic [ref=f49e1292]: Current 0.00%
+              - generic [ref=f49e1293]: Review 0.00%
+          - button "Scenario 4.55% Current 0.00% Review 0.00%" [ref=f49e1294]:
+            - generic [ref=f49e1295]:
+              - generic [ref=f49e1296]: Scenario 4.55%
+              - generic [ref=f49e1297]: Current 0.00%
+              - generic [ref=f49e1298]: Review 0.00%
+          - button "Scenario 6.00% Current 0.40% Review 0.40%" [ref=f49e1299]:
+            - generic [ref=f49e1300]:
+              - generic [ref=f49e1301]: Scenario 6.00%
+              - generic [ref=f49e1302]: Current 0.40%
+              - generic [ref=f49e1303]: Review 0.40%
+          - button "Scenario 5.62% Current 0.00% Review 1.12%" [ref=f49e1304]:
+            - generic [ref=f49e1305]:
+              - generic [ref=f49e1306]: Scenario 5.62%
+              - generic [ref=f49e1307]: Current 0.00%
+              - generic [ref=f49e1308]: Review 1.12%
+          - button "Scenario 5.71% Current 0.00% Review 0.00%" [ref=f49e1309]:
+            - generic [ref=f49e1310]:
+              - generic [ref=f49e1311]: Scenario 5.71%
+              - generic [ref=f49e1312]: Current 0.00%
+              - generic [ref=f49e1313]: Review 0.00%
+          - button "Scenario 4.76% Current 0.00% Review 0.00%" [ref=f49e1314]:
+            - generic [ref=f49e1315]:
+              - generic [ref=f49e1316]: Scenario 4.76%
+              - generic [ref=f49e1317]: Current 0.00%
+              - generic [ref=f49e1318]: Review 0.00%
+          - button "Scenario 5.93% Current 0.00% Review 0.00%" [ref=f49e1319]:
+            - generic [ref=f49e1320]:
+              - generic [ref=f49e1321]: Scenario 5.93%
+              - generic [ref=f49e1322]: Current 0.00%
+              - generic [ref=f49e1323]: Review 0.00%
+          - button "?" [ref=f49e1324]
+          - button "Scenario 5.94% Current 2.58% Review 2.84%" [ref=f49e1326]:
+            - generic [ref=f49e1327]:
+              - generic [ref=f49e1328]: Scenario 5.94%
+              - generic [ref=f49e1329]: Current 2.58%
+              - generic [ref=f49e1330]: Review 2.84%
+          - button "Scenario 5.97% Current 0.00% Review 0.00%" [ref=f49e1331]:
+            - generic [ref=f49e1332]:
+              - generic [ref=f49e1333]: Scenario 5.97%
+              - generic [ref=f49e1334]: Current 0.00%
+              - generic [ref=f49e1335]: Review 0.00%
+          - button "28.06%" [ref=f49e1336]
+          - button "?" [ref=f49e1338]
+          - button "?" [ref=f49e1340]
+          - button "?" [ref=f49e1342]
+          - button "3.65%" [ref=f49e1344]
+          - button "0.48%" [ref=f49e1346]
+          - button "4.60%" [ref=f49e1348]
+      - generic:
+        - generic [ref=f49e1350]:
+          - button "Zoom in" [ref=f49e1351] [cursor=pointer]: +
+          - button "Zoom out" [ref=f49e1352] [cursor=pointer]: −
+        - generic [ref=f49e1353]:
+          - link "Leaflet" [ref=f49e1354] [cursor=pointer]:
+            - /url: https://leafletjs.com
+          - text: "| © OpenStreetMap contributors"

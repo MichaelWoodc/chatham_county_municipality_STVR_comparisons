@@ -1,0 +1,65 @@
+﻿source_page,page_y,neighborhood,parcels,licensed_str,active_str,active_str_pct,average_acres,min_ocr_confidence
+1,345.5,Battery Point,881,52,57,6.47%,0.30,0.582
+1,379.0,Oatland Island,112,,,6.25%,0.33,0.626
+1,413.0,Hwy80McQueen'sisland,212,,11,5.19%,0.47,0.623
+1,447.0,Penrose,367,16,17,4.63%,0.71,0.637
+1,481.0,East Pines,68,,,4.41%,0.53,0.541
+1,515.5,Runaway Point,219,,,4.11%,0.50,0.716
+1,547.5,Talahi Island,562,20,22,3.91%,0.91,0.587
+1,582.0,Harbor Creek,590,17,20,3.39%,0.38,0.546
+1,615.5,OemierPointe,1327,35,68,2.94%,4.03,0.569
+1,649.0,Wymberly,394,,,2.28%,0.47,0.598
+1,683.0,Haicyon Bluff,307,,,1.95%,0.44,0.689
+1,715.0,Brandlewood/Lamarville,631,,12,1.90%,0.31,0.536
+1,751.0,St James Place,492,,,1.63%,0.30,0.679
+1,785.0,QuaccoRoad/Laurelwood,1118,15,18,1.61%,0.58,0.646
+1,819.0,Gray'sPark/TheMarshes,435,,,1.61%,0.32,0.597
+1,852.5,Wild Heron/Southern Woods/Habersham Plantation,125,,,1.60%,1.47,0.627
+1,886.5,Wilmington Island South,741,10,11,1.48%,0.72,0.587
+1,920.0,Nottingham Woods,882,13,13,1.47%,0.18,0.592
+1,953.0,BetzCreek/AngelOaks/RiverOaks,1367,14,19,1.39%,0.23,0.666
+1,986.5,Sandfly,452,,,1.33%,0.72,0.578
+1,1019.2,Norwood Avenue/Wylly Island,719,,,1.25%,0.50,0.75
+1,1056.8,OldeTowne/BuccaneerTrace/WilmingtonPark,2156,25,25,1.16%,0.65,0.574
+1,1090.0,Heatherwood,361,,,1.11%,0.40,0.686
+1,1122.5,Bona Bella/Majestic Oaks,453,,,1.10%,0.88,0.749
+1,1156.0,AzaleaPlaza/BuckhalterRoad,182,,,1.10%,2.11,0.551
+1,1190.0,NewHampstead,101,,,0.99%,3.23,0.749
+1,1224.0,Savannah State/Glynnwood,118,,,0.85%,0.40,0.717
+1,1256.5,Garrard Ave,244,,,0.82%,1.82,0.644
+1,1289.5,Southbridge,2205,16,16,0.73%,0.40,0.604
+1,1324.0,Whitfield Park,765,,,0.65%,0.78,0.635
+1,1358.0,Georgetown,2111,10,12,0.57%,0.46,0.553
+1,1391.0,Burnside Island,374,,,0.53%,1.10,0.547
+1,1425.0,LittleNeckRoad,234,,,0.43%,1.31,0.537
+1,1459.0,Fort Argyle,251,,,0.40%,3.47,0.619
+1,1492.0,Sugar Mill,760,,,0.39%,0.19,0.684
+1,1524.5,Cottonvale Road,1313,,,0.38%,0.70,0.644
+1,1559.0,Berwick,1939,,,0.36%,0.52,0.716
+1,1593.0,BradleyPoint/CommodorePoint/Turner'sRock,308,,,0.32%,2.19,0.75
+1,1620.2,Dutch Island/Parkersburg,955,,,0.31%,1.82,0.628
+1,1653.0,Pinpoint,489,,,0.20%,1.67,0.582
+1,1687.0,Henderson,477,,,0.00%,0.25,0.748
+1,1719.5,Harvey's Island,,,,0.00%,7300.83,0.832
+1,1753.5,Gateway West,40,,,0.00%,2.48,0.56
+1,1787.0,Orendorff,19,,,0.00%,7.49,0.509
+1,1821.5,Gateway North,98,,,0.00%,0.56,0.666
+1,1854.0,Belford,48,,,0.00%,1.56,0.565
+1,1888.0,"Wassaw,Ossabaw&LittleTybeeIsland",,,,0.00%,168.15,0.779
+1,1922.0,Gateway South,26,,,0.00%,2.04,0.594
+1,1955.0,ChevisRoad/OgeecheeFarms,446,,,0.00%,1.36,0.687
+1,1989.0,SkidawayIsland/TheLandings,4756,,,0.00%,0.65,0.687
+1,2022.5,New Hampstead East,25,,,0.00%,4.41,0.606
+1,2055.5,Newton,19,,,0.00%,6.94,0.502
+1,2089.5,Rivers End/Lyndhurst,,,,0.00%,1.00,0.679
+1,2123.0,SweetwaterPlantation,15,,,0.00%,3.53,0.578
+1,2156.5,Isle of Hope,244,,,0.00%,0.51,0.711
+1,2190.5,Vallambrosa,,,,0.00%,1.06,0.8
+1,2220.5,Mlnrmclna,,,,YoUU U,10 10,0.51
+2,213.0,Dean Forest Landfill,12,,,0.00%,0.84,0.528
+2,247.5,Bradley Point South,14,,,0.00%,1.20,0.562
+2,281.5,Savannan Gardens,,,,0.00%,0.38,0.697
+2,314.5,Grove Hill,208,,,0.00%,1.94,0.701
+2,349.5,Long Point,1013,,,0.00%,0.25,0.785
+2,382.5,Causton Bluff,170,,,0.00%,0.34,0.749
+2,416.0,SandyBluff,242,,,0.00%,2.59,0.692

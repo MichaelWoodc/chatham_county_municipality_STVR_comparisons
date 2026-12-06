@@ -1,0 +1,284 @@
+--- PAGE 1 ---
+NEIGHBORHOOD
+Parcels
+Licensed STR
+Active STR
+Active STR%
+Average of Acres
+881
+52
+Battery Point
+57
+6.47%
+0.30
+Oatland Island
+112
+6.25%
+0.33
+Hwy80McQueen's island
+212
+11
+5.19%
+0.47
+Penrose
+367
+16
+17
+4.63%
+0.71
+East Pines
+68
+4.41%
+0.53
+Runaway Point
+219
+4.11%
+0.50
+Talahi island
+562
+20
+22
+3.91%
+0.91
+Harbor Creek
+590
+17
+20
+3.39%
+0.38
+Oemler Pointe
+35
+68
+1327
+2.94%
+4.03
+Wymberly
+394
+2.28%
+0.47
+Halcyon Bluff
+307
+1.95%
+0.44
+Brandlewood/Lamarville
+631
+12
+1.90%
+0.31
+St James Place
+492
+1.63%
+0.30
+1118
+QuaccoRoad/Laurelwood
+15
+18
+1.61%
+0.58
+435
+Gray'sPark/TheMarshes
+1.61%
+0.32
+Wild Heron/Southern Woods/Habersham Plantation
+125
+1.60%
+1.47
+741
+10
+Wiimington Island South
+11
+1.48%
+0.72
+882
+Nottingham Woods
+13
+13
+1.47%
+0.18
+BetzCreek/AngelOaks/RiverOaks
+14
+19
+1367
+1.39%
+0.23
+Sandfly
+452
+1.33%
+0.72
+NorwoodAvenue/Wyllyisland
+719
+1.25%
+0.50
+Olde Towne/Buccaneer Trace/Wilmington Park
+25
+2156
+25
+1.16%
+0.65
+Heatherwood
+361
+1.11%
+0.40
+Bona Bella/Majestic Oaks
+453
+1.10%
+0.88
+Azalea Plaza/BuckhalterRoad
+182
+1.10%
+2.11
+New Hampstead
+101
+%660
+3.23
+Savannah State/Glynnwood
+118
+0.85%
+0.40
+Garrard Ave
+244
+0.82%
+1.82
+Southbridge
+16
+2205
+16
+0.73%
+0.40
+Whitfield Park
+765
+0.65%
+0.78
+2111
+10
+Georgetown
+12
+0.57%
+0.46
+Burnside Island
+374
+0.53%
+1.10
+LittleNeck Road
+234
+0.43%
+1.31
+251
+Fort Argyle
+0.40%
+3.47
+Sugar Mill
+760
+%6'0
+0.19
+Cottonvale Road
+1313
+0.38%
+0.70
+Berwick
+1939
+0.36%
+0.52
+BradleyPoint/CommodorePoint/Turner'sRock
+308
+0.32%
+2.19
+Dutch Island/Parkersburg
+955
+0.31%
+1.82
+Pinpoint
+489
+0.20%
+1.67
+Henderson
+477
+0.00%
+0.25
+Harvey's Island
+0.00%
+7300.83
+Gateway West
+40
+0.00%
+2.48
+Orendorff
+19
+0.00%
+7.49
+98
+Gateway North
+0.00%
+0.56
+Belford
+48
+0.00%
+1.56
+Wassaw,Ossabaw&LittleTybeeIsland
+0.00%
+168.15
+26
+Gateway South
+0.00%
+2.04
+446
+0.00%
+Chevis Road/OgeecheeFarms
+1.36
+Skidaway Island/TheLandings
+4756
+0.00%
+0.65
+25
+New Hampstead East
+0.00%
+4.41
+Newton
+19
+0.00%
+6.94
+Rivers End/Lyndhurst
+0.00%
+1.00
+0.00%
+15
+SweetwaterPlantation
+3.53
+0.00%
+244
+Isle of Hope
+0.51
+Vallambrosa
+0.00%
+1.06
+Mnrmclna
+10 10
+
+--- PAGE 2 ---
+DeanForest Landfill
+12
+0.00%
+0.84
+BradleyPoint South
+14
+0.00%
+1.20
+Savannan Gardens
+0.00%
+0.38
+Grove Hill
+208
+0.00%
+1.94
+Long Point
+1013
+0.00%
+0.25
+Causton Bluff
+170
+0.00%
+0.34
+Sandy Bluff
+242
+0.00%
+2.59

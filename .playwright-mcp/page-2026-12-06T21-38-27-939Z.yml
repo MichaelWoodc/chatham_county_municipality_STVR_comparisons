@@ -1,0 +1,526 @@
+- generic [active] [ref=f46e1]:
+  - banner [ref=f46e2]:
+    - generic [ref=f46e3]:
+      - strong [ref=f46e4]: Chatham County
+      - text: · Short-term rental scenarios
+    - generic [ref=f46e5]:
+      - button "Copy map link" [ref=f46e6] [cursor=pointer]
+      - link "Sources and methods" [ref=f46e7] [cursor=pointer]:
+        - /url: ../COMPARISON_NOTES.md
+  - generic [ref=f46e8]:
+    - generic [ref=f46e9]:
+      - generic [ref=f46e10]:
+        - heading "Compare the rules" [level=1] [ref=f46e11]
+        - paragraph [ref=f46e12]: Explore how spacing and percentage caps change the number of possible rental parcels.
+      - generic [ref=f46e13]:
+        - text: Jurisdiction
+        - combobox "Jurisdiction" [ref=f46e14]:
+          - option "Unincorporated Chatham" [selected]
+          - option "Pooler"
+          - option "Savannah"
+          - option "Tybee Island"
+          - option "Garden City"
+          - option "Thunderbolt"
+          - option "Port Wentworth"
+          - option "Bloomingdale"
+          - option "Vernonburg"
+    - generic [ref=f46e15]:
+      - article [ref=f46e16]:
+        - button "Separation only Unavailable" [ref=f46e17] [cursor=pointer]:
+          - generic [ref=f46e18]: Separation only
+          - generic [ref=f46e19]: Unavailable
+        - generic [ref=f46e20]:
+          - text: Distance
+          - strong [ref=f46e21]: 1000 ft
+          - slider "Distance 1000 ft" [ref=f46e22]: "1000"
+      - article [ref=f46e23]:
+        - button "Separation + cap Unavailable" [ref=f46e24] [cursor=pointer]:
+          - generic [ref=f46e25]: Separation + cap
+          - generic [ref=f46e26]: Unavailable
+        - generic [ref=f46e27]:
+          - generic [ref=f46e28]:
+            - text: Distance
+            - strong [ref=f46e29]: 1000 ft
+            - slider "Distance 1000 ft" [ref=f46e30]: "1000"
+          - generic [ref=f46e31]:
+            - text: Cap
+            - strong [ref=f46e32]: 1%
+            - slider "Cap 1%" [ref=f46e33]: "1"
+      - article [ref=f46e34]:
+        - button "Percentage cap only Unavailable" [ref=f46e35] [cursor=pointer]:
+          - generic [ref=f46e36]: Percentage cap only
+          - generic [ref=f46e37]: Unavailable
+        - generic [ref=f46e38]:
+          - text: Cap
+          - strong [ref=f46e39]: 6%
+          - slider "Cap 6%" [ref=f46e40]: "6"
+    - paragraph [ref=f46e41]:
+      - text: Scenario placements are hypothetical, order-dependent and not a proven maximum. Identified owner-occupied licenses are excluded by default; county homestead status is only a proxy. Existing counted licenses remain even above a cap. Distance uses parcel exterior borders where available.
+      - link "Read limitations" [ref=f46e42] [cursor=pointer]:
+        - /url: ../COMPARISON_NOTES.md
+      - text: .
+  - main [ref=f46e43]:
+    - complementary [ref=f46e44]:
+      - generic [ref=f46e45]:
+        - heading "Jurisdiction comparison" [level=2] [ref=f46e46]
+        - paragraph [ref=f46e47]: Percentages use mapped residential licensed parcels divided by GIS residential parcels, unless otherwise noted. Unmatched licenses are excluded; unknown occupancy is included. This is not a single-family-only comparison.
+        - table [ref=f46e48]:
+          - rowgroup [ref=f46e49]:
+            - row [ref=f46e50]:
+              - columnheader "Jurisdiction" [ref=f46e51]
+              - columnheader "Current" [ref=f46e52]
+              - columnheader "Potential" [ref=f46e53]
+          - rowgroup [ref=f46e54]:
+            - row [ref=f46e55]:
+              - cell [ref=f46e56]:
+                - button "Thunderbolt" [ref=f46e57] [cursor=pointer]
+              - cell "48 parcels 48 / 1,044 = 4.60% residential parcels; occupancy unknown" [ref=f46e58]: 48 parcels48 / 1,044 = 4.60% residential parcels; occupancy unknown
+              - cell "70 registrations 70 / 1,389 = 5.04 per 100 estimated housing units; non-owner cap" [ref=f46e59]: 70 registrations70 / 1,389 = 5.04 per 100 estimated housing units; non-owner cap
+            - row [ref=f46e60]:
+              - cell [ref=f46e61]:
+                - button "Bloomingdale" [ref=f46e62] [cursor=pointer]
+              - cell "Unknown" [ref=f46e63]
+              - cell "Unknown" [ref=f46e64]
+            - row [ref=f46e65]:
+              - cell [ref=f46e66]:
+                - button "Garden City" [ref=f46e67] [cursor=pointer]
+              - cell "11 parcels 11 / 2,272 = 0.48% residential parcels; occupancy unknown" [ref=f46e68]: 11 parcels11 / 2,272 = 0.48% residential parcels; occupancy unknown
+              - cell "Unknown" [ref=f46e69]
+            - row [ref=f46e70]:
+              - cell [ref=f46e71]:
+                - button "Pooler" [ref=f46e72] [cursor=pointer]
+              - cell "58 parcels 58 / 12,153 = 0.48% residential parcels; occupancy unknown" [ref=f46e73]: 58 parcels58 / 12,153 = 0.48% residential parcels; occupancy unknown
+              - cell "Unavailable" [ref=f46e74]
+            - row [ref=f46e75]:
+              - cell [ref=f46e76]:
+                - button "Port Wentworth" [ref=f46e77] [cursor=pointer]
+              - cell "Unknown" [ref=f46e78]
+              - cell "Unknown" [ref=f46e79]
+            - row [ref=f46e80]:
+              - cell [ref=f46e81]:
+                - group [ref=f46e82]:
+                  - generic "Savannah" [ref=f46e83]
+              - cell "857 parcels 857 / 50,805 = 1.69% residential parcels" [ref=f46e84]: 857 parcels857 / 50,805 = 1.69% residential parcels
+              - cell "995 parcels 995 / 43,899 = 2.27% known built residential parcels; illustrative 20% overlay screening, not a legal maximum" [ref=f46e85]: 995 parcels995 / 43,899 = 2.27% known built residential parcels; illustrative 20% overlay screening, not a legal maximum
+            - row [ref=f46e86]:
+              - cell [ref=f46e87]:
+                - button "Tybee Island" [ref=f46e88] [cursor=pointer]
+              - cell "1,018 parcels 1,018 / 3,628 = 28.06% residential parcels; occupancy unknown" [ref=f46e89]: 1,018 parcels1,018 / 3,628 = 28.06% residential parcels; occupancy unknown
+              - cell "Not established sector limits begin 2027" [ref=f46e90]: Not establishedsector limits begin 2027
+            - row [ref=f46e91]:
+              - cell [ref=f46e92]:
+                - group [ref=f46e93]:
+                  - generic "Unincorporated Chatham" [ref=f46e94]
+              - cell "317 parcels 317 / 35,462 = 0.89% residential parcels; homestead proxy" [ref=f46e95]: 317 parcels317 / 35,462 = 0.89% residential parcels; homestead proxy
+              - cell "Unavailable" [ref=f46e96]
+            - row [ref=f46e97]:
+              - cell [ref=f46e98]:
+                - button "Vernonburg" [ref=f46e99] [cursor=pointer]
+              - cell "Unknown" [ref=f46e100]
+              - cell "Unknown" [ref=f46e101]
+        - heading "Unincorporated Chatham" [level=2] [ref=f46e102]
+        - status [ref=f46e103]: "Scenario error: Precomputed scenarios are missing or incompatible; run precompute_scenarios.ipynb."
+      - generic [ref=f46e104]:
+        - generic [ref=f46e105]:
+          - generic [ref=f46e106]: Legal limit
+          - generic [ref=f46e107]: 5% of residential parcels per police response neighborhood for non-owner-occupied STRs; number varies by district.
+        - generic [ref=f46e108]:
+          - generic [ref=f46e109]: Licensed list
+          - generic [ref=f46e110]: 320 non-homestead mapped parcels (317 residential; 0.89% of residential parcels). Homestead is an owner-occupancy proxy; all unit types.
+        - generic [ref=f46e111]:
+          - generic [ref=f46e112]: Airbnb observations
+          - generic [ref=f46e113]: 508 saved centers · 1.43 per 100 residential parcels; owner-occupancy and single-family status unknown
+      - paragraph [ref=f46e114]: "License snapshot: 2026-09-24 data. *Savannah housing estimate: 70,632 units, 2022 ACS; different date. Listing centers are mostly November 2026 observations, incomplete and not live. Single-family status is not established."
+      - generic [ref=f46e115]:
+        - text: County boundary outlines
+        - combobox "County boundary outlines" [ref=f46e116]:
+          - option "Police response neighborhoods" [selected]
+          - option "County commission districts"
+          - option "Municipalities only"
+      - paragraph [ref=f46e117]: "County circles show the selected scenario, current counted licenses, and current plus potential-unlicensed review parcels; current and review shares above 5% appear red. Review flags are leads, not confirmed violations. Click a county neighborhood or district to pulse its saved parcels: green means a counted license; dark means no counted license, not proof it is unlicensed. Savannah's Downtown and Victorian border circles show the 20% ward cap; Streetcar has no 20% ward cap, and its TN-2 rule requires two or more units with one owner-occupied. At zoom 16+, smaller Savannah ward circles show current mapped licenses divided by residential parcels, not the cap. Yellow-area 0% circles are an outside-overlay screening assumption. Zoom in to reveal Savannah wards and click one for parcel outlines and counts."
+      - generic [ref=f46e118]:
+        - text: Police response neighborhood
+        - combobox "Police response neighborhood" [ref=f46e119]:
+          - option "All neighborhoods" [selected]
+          - option "Azalea Plaza/Buckhalter Road"
+          - option "Battery Point"
+          - option "Belford"
+          - option "Berwick"
+          - option "Berwick Lakes"
+          - option "Betz Creek/Angel Oaks/River Oaks"
+          - option "Bona Bella/Majestic Oaks"
+          - option "Bradley Point South"
+          - option "Bradley Point/Commodore Point/Turner's Rock"
+          - option "Brandlewood/Lamarville"
+          - option "Burnside Island"
+          - option "Causton Bluff"
+          - option "Chevis Road/Ogeechee Farms"
+          - option "Cottonvale Road"
+          - option "Dean Forest Landfill"
+          - option "Dutch Island/Parkersburg"
+          - option "East Pines"
+          - option "Fort Argyle"
+          - option "Garrard Ave"
+          - option "Gateway North"
+          - option "Gateway South"
+          - option "Gateway West"
+          - option "Georgetown"
+          - option "Gray's Park/The Marshes"
+          - option "Grove Hill"
+          - option "Halcyon Bluff"
+          - option "Harbor Creek"
+          - option "Heatherwood"
+          - option "Henderson"
+          - option "Hwy 80 McQueen's Island"
+          - option "Isle of Hope"
+          - option "Little Neck Road"
+          - option "Long Point"
+          - option "New Hampstead"
+          - option "New Hampstead East"
+          - option "Newton"
+          - option "Norwood Avenue/Wylly Island"
+          - option "Nottingham Woods"
+          - option "Oatland Island"
+          - option "Oemler Pointe"
+          - option "Olde Towne/Buccaneer Trace/Wilmington Park"
+          - option "Orendorff"
+          - option "Penrose"
+          - option "Pinpoint"
+          - option "Quacco Road/Laurelwood"
+          - option "Rivers End/Lyndhurst"
+          - option "Runaway Point"
+          - option "Sandfly"
+          - option "Sandy Bluff"
+          - option "Savannah State/Glynnwood"
+          - option "Skidaway Island/The Landings"
+          - option "Southbridge"
+          - option "St James Place"
+          - option "Sugar Mill"
+          - option "Sweetwater Plantation"
+          - option "Talahi Island"
+          - option "Whitfield Park"
+          - option "Wild Heron/Southern Woods/Habersham Plantation"
+          - option "Wilmington Island South"
+          - option "Wormsloe"
+          - option "Wymberly"
+      - generic [ref=f46e120]:
+        - generic [ref=f46e121]: Licensed parcel
+        - generic [ref=f46e123]: Hypothetical addition
+        - generic [ref=f46e125]: Non-residential parcel
+        - generic [ref=f46e127]: ⚠ Potentially unlicensed / review
+        - generic [ref=f46e129]: Saved Airbnb map center
+        - generic [ref=f46e131]: Savannah STVR overlay
+        - generic [ref=f46e133]: Streetcar district
+        - generic [ref=f46e135]: Savannah outside overlay
+        - generic [ref=f46e137]: Historic district outline
+        - generic [ref=f46e139]: County / municipal percentage
+        - generic [ref=f46e141]: Savannah district rule
+      - group "Map layers" [ref=f46e143]:
+        - generic [ref=f46e145]:
+          - checkbox "Licensed parcels" [checked] [ref=f46e146]
+          - text: Licensed parcels
+        - generic [ref=f46e147]:
+          - checkbox "Include owner-occupied and homestead-proxy licenses" [ref=f46e148]
+          - text: Include owner-occupied and homestead-proxy licenses
+        - group [ref=f46e149]:
+          - generic "Licensed jurisdictions" [ref=f46e150]
+          - generic [ref=f46e151]:
+            - generic [ref=f46e152]:
+              - checkbox "Chatham County — unincorporated (always on)" [checked] [disabled] [ref=f46e153]
+              - text: Chatham County — unincorporated (always on)
+            - generic [ref=f46e154]:
+              - checkbox "Savannah" [checked] [ref=f46e155]
+              - text: Savannah
+            - generic [ref=f46e156]:
+              - checkbox "Pooler" [checked] [ref=f46e157]
+              - text: Pooler
+            - generic [ref=f46e158]:
+              - checkbox "Tybee Island" [checked] [ref=f46e159]
+              - text: Tybee Island
+            - generic [ref=f46e160]:
+              - checkbox "Garden City" [checked] [ref=f46e161]
+              - text: Garden City
+            - generic [ref=f46e162]:
+              - checkbox "Thunderbolt" [checked] [ref=f46e163]
+              - text: Thunderbolt
+            - generic [ref=f46e164]:
+              - checkbox "Port Wentworth" [checked] [ref=f46e165]
+              - text: Port Wentworth
+            - generic [ref=f46e166]:
+              - checkbox "Bloomingdale" [checked] [ref=f46e167]
+              - text: Bloomingdale
+            - generic [ref=f46e168]:
+              - checkbox "Vernonburg" [checked] [ref=f46e169]
+              - text: Vernonburg
+        - generic [ref=f46e170]:
+          - checkbox "Hypothetical additions" [checked] [ref=f46e171]
+          - text: Hypothetical additions
+        - generic [ref=f46e172]:
+          - checkbox "Potentially unlicensed / review" [checked] [ref=f46e173]
+          - text: Potentially unlicensed / review
+        - generic [ref=f46e174]:
+          - checkbox "All saved Airbnb centers" [ref=f46e175]
+          - text: All saved Airbnb centers
+        - generic [ref=f46e176]:
+          - checkbox "Airbnb privacy radii" [checked] [ref=f46e177]
+          - text: Airbnb privacy radii
+        - generic [ref=f46e178]:
+          - checkbox "Airbnb observation heatmap" [ref=f46e179]
+          - text: Airbnb observation heatmap
+        - generic [ref=f46e180]:
+          - checkbox "County response neighborhoods" [checked] [ref=f46e181]
+          - text: County response neighborhoods
+        - generic [ref=f46e182]:
+          - checkbox "Savannah STVR overlay and wards" [checked] [ref=f46e183]
+          - text: Savannah STVR overlay and wards
+        - generic [ref=f46e184]:
+          - checkbox "Parcel boundaries when zoomed in" [checked] [ref=f46e185]
+          - text: Parcel boundaries when zoomed in
+      - paragraph [ref=f46e186]: ⚠ means a saved source flagged a property for review; it is not a finding of a violation. Airbnb coordinates may be deliberately shifted. The observed inventory is incomplete and not live.
+      - paragraph [ref=f46e187]: Click a place for its available percentage and comparison. Gray hatching marks parcels with a saved non-residential property-use classification; blank or unknown classifications are not hatched. A dark boundary identifies each municipality.
+    - generic [ref=f46e188]:
+      - generic:
+        - generic:
+          - button "⚠️" [ref=f46e196] [cursor=pointer]
+          - button "⚠️" [ref=f46e197] [cursor=pointer]
+          - button "⚠️" [ref=f46e198] [cursor=pointer]
+          - button "⚠️" [ref=f46e199] [cursor=pointer]
+          - button "⚠️" [ref=f46e200] [cursor=pointer]
+          - button "⚠️" [ref=f46e201] [cursor=pointer]
+          - button "⚠️" [ref=f46e202] [cursor=pointer]
+          - button "⚠️" [ref=f46e203] [cursor=pointer]
+          - button "⚠️" [ref=f46e204] [cursor=pointer]
+          - button "⚠️" [ref=f46e205] [cursor=pointer]
+          - button "⚠️" [ref=f46e206] [cursor=pointer]
+          - button "⚠️" [ref=f46e207] [cursor=pointer]
+          - button "⚠️" [ref=f46e208] [cursor=pointer]
+          - button "⚠️" [ref=f46e209] [cursor=pointer]
+          - button "⚠️" [ref=f46e210] [cursor=pointer]
+          - button "⚠️" [ref=f46e211] [cursor=pointer]
+          - button "⚠️" [ref=f46e212] [cursor=pointer]
+          - button "⚠️" [ref=f46e213] [cursor=pointer]
+          - button "⚠️" [ref=f46e214] [cursor=pointer]
+          - button "⚠️" [ref=f46e215] [cursor=pointer]
+          - button "⚠️" [ref=f46e216] [cursor=pointer]
+          - button "⚠️" [ref=f46e217] [cursor=pointer]
+          - button "⚠️" [ref=f46e218] [cursor=pointer]
+          - button "⚠️" [ref=f46e219] [cursor=pointer]
+          - button "⚠️" [ref=f46e220] [cursor=pointer]
+          - button "⚠️" [ref=f46e221] [cursor=pointer]
+          - button "⚠️" [ref=f46e222] [cursor=pointer]
+          - button "⚠️" [ref=f46e223] [cursor=pointer]
+          - button "⚠️" [ref=f46e224] [cursor=pointer]
+          - button "⚠️" [ref=f46e225] [cursor=pointer]
+          - button "⚠️" [ref=f46e226] [cursor=pointer]
+          - button "⚠️" [ref=f46e227] [cursor=pointer]
+          - button "⚠️" [ref=f46e228] [cursor=pointer]
+          - button "⚠️" [ref=f46e229] [cursor=pointer]
+          - button "⚠️" [ref=f46e230] [cursor=pointer]
+          - button "⚠️" [ref=f46e231] [cursor=pointer]
+          - button "⚠️" [ref=f46e232] [cursor=pointer]
+          - button "⚠️" [ref=f46e233] [cursor=pointer]
+          - button "⚠️" [ref=f46e234] [cursor=pointer]
+          - button "⚠️" [ref=f46e235] [cursor=pointer]
+          - button "⚠️" [ref=f46e236] [cursor=pointer]
+          - button "⚠️" [ref=f46e237] [cursor=pointer]
+          - button "⚠️" [ref=f46e238] [cursor=pointer]
+          - button "⚠️" [ref=f46e239] [cursor=pointer]
+          - button "⚠️" [ref=f46e240] [cursor=pointer]
+          - button "⚠️" [ref=f46e241] [cursor=pointer]
+          - button "⚠️" [ref=f46e242] [cursor=pointer]
+          - button "⚠️" [ref=f46e243] [cursor=pointer]
+          - button "⚠️" [ref=f46e244] [cursor=pointer]
+          - button "⚠️" [ref=f46e245] [cursor=pointer]
+          - button "⚠️" [ref=f46e246] [cursor=pointer]
+          - button "⚠️" [ref=f46e247] [cursor=pointer]
+          - button "⚠️" [ref=f46e248] [cursor=pointer]
+          - button "⚠️" [ref=f46e249] [cursor=pointer]
+          - button "⚠️" [ref=f46e250] [cursor=pointer]
+          - button "⚠️" [ref=f46e251] [cursor=pointer]
+          - button "⚠️" [ref=f46e252] [cursor=pointer]
+          - button "⚠️" [ref=f46e253] [cursor=pointer]
+          - button "⚠️" [ref=f46e254] [cursor=pointer]
+          - button "⚠️" [ref=f46e255] [cursor=pointer]
+          - button "⚠️" [ref=f46e256] [cursor=pointer]
+          - button "⚠️" [ref=f46e257] [cursor=pointer]
+          - button "⚠️" [ref=f46e258] [cursor=pointer]
+          - button "⚠️" [ref=f46e259] [cursor=pointer]
+          - button "⚠️" [ref=f46e260] [cursor=pointer]
+          - button "⚠️" [ref=f46e261] [cursor=pointer]
+          - button "⚠️" [ref=f46e262] [cursor=pointer]
+          - button "⚠️" [ref=f46e263] [cursor=pointer]
+          - button "⚠️" [ref=f46e264] [cursor=pointer]
+          - button "⚠️" [ref=f46e265] [cursor=pointer]
+          - button "⚠️" [ref=f46e266] [cursor=pointer]
+          - button "⚠️" [ref=f46e267] [cursor=pointer]
+          - button "⚠️" [ref=f46e268] [cursor=pointer]
+          - button "⚠️" [ref=f46e269] [cursor=pointer]
+          - button "⚠️" [ref=f46e270] [cursor=pointer]
+          - button "⚠️" [ref=f46e271] [cursor=pointer]
+          - button "⚠️" [ref=f46e272] [cursor=pointer]
+          - button "⚠️" [ref=f46e273] [cursor=pointer]
+          - button "⚠️" [ref=f46e274] [cursor=pointer]
+          - button "⚠️" [ref=f46e275] [cursor=pointer]
+          - button "⚠️" [ref=f46e276] [cursor=pointer]
+          - button "⚠️" [ref=f46e277] [cursor=pointer]
+          - button "⚠️" [ref=f46e278] [cursor=pointer]
+          - button "⚠️" [ref=f46e279] [cursor=pointer]
+          - button "⚠️" [ref=f46e280] [cursor=pointer]
+          - button "⚠️" [ref=f46e281] [cursor=pointer]
+          - button "⚠️" [ref=f46e282] [cursor=pointer]
+          - button "⚠️" [ref=f46e283] [cursor=pointer]
+          - button "⚠️" [ref=f46e284] [cursor=pointer]
+          - button "⚠️" [ref=f46e285] [cursor=pointer]
+          - button "⚠️" [ref=f46e286] [cursor=pointer]
+          - button "⚠️" [ref=f46e287] [cursor=pointer]
+          - button "⚠️" [ref=f46e288] [cursor=pointer]
+          - button "⚠️" [ref=f46e289] [cursor=pointer]
+          - button "⚠️" [ref=f46e290] [cursor=pointer]
+          - button "⚠️" [ref=f46e291] [cursor=pointer]
+          - button "⚠️" [ref=f46e292] [cursor=pointer]
+          - button "⚠️" [ref=f46e293] [cursor=pointer]
+          - button "⚠️" [ref=f46e294] [cursor=pointer]
+          - button "⚠️" [ref=f46e295] [cursor=pointer]
+          - button "⚠️" [ref=f46e296] [cursor=pointer]
+          - button "⚠️" [ref=f46e297] [cursor=pointer]
+          - button "⚠️" [ref=f46e298] [cursor=pointer]
+          - button "⚠️" [ref=f46e299] [cursor=pointer]
+          - button "⚠️" [ref=f46e300] [cursor=pointer]
+          - button "⚠️" [ref=f46e301] [cursor=pointer]
+          - button "⚠️" [ref=f46e302] [cursor=pointer]
+          - button "⚠️" [ref=f46e303] [cursor=pointer]
+          - button "⚠️" [ref=f46e304] [cursor=pointer]
+          - button "⚠️" [ref=f46e305] [cursor=pointer]
+          - button "⚠️" [ref=f46e306] [cursor=pointer]
+          - button "⚠️" [ref=f46e307] [cursor=pointer]
+          - button "⚠️" [ref=f46e308] [cursor=pointer]
+          - button "⚠️" [ref=f46e309] [cursor=pointer]
+          - button "⚠️" [ref=f46e310] [cursor=pointer]
+          - button "⚠️" [ref=f46e311] [cursor=pointer]
+          - button "⚠️" [ref=f46e312] [cursor=pointer]
+          - button "⚠️" [ref=f46e313] [cursor=pointer]
+          - button "⚠️" [ref=f46e314] [cursor=pointer]
+          - button "⚠️" [ref=f46e315] [cursor=pointer]
+          - button "⚠️" [ref=f46e316] [cursor=pointer]
+          - button "⚠️" [ref=f46e317] [cursor=pointer]
+          - button "⚠️" [ref=f46e318] [cursor=pointer]
+          - button "⚠️" [ref=f46e319] [cursor=pointer]
+          - button "⚠️" [ref=f46e320] [cursor=pointer]
+          - button "⚠️" [ref=f46e321] [cursor=pointer]
+          - button "⚠️" [ref=f46e322] [cursor=pointer]
+          - button "⚠️" [ref=f46e323] [cursor=pointer]
+          - button "⚠️" [ref=f46e324] [cursor=pointer]
+          - button "⚠️" [ref=f46e325] [cursor=pointer]
+          - button "⚠️" [ref=f46e326] [cursor=pointer]
+          - button "⚠️" [ref=f46e327] [cursor=pointer]
+          - button "⚠️" [ref=f46e328] [cursor=pointer]
+          - button "⚠️" [ref=f46e329] [cursor=pointer]
+          - button "⚠️" [ref=f46e330] [cursor=pointer]
+          - button "⚠️" [ref=f46e331] [cursor=pointer]
+          - button "⚠️" [ref=f46e332] [cursor=pointer]
+          - button "⚠️" [ref=f46e333] [cursor=pointer]
+          - button "20%" [ref=f46e334]
+          - button "20%" [ref=f46e336]
+          - button "No 20%" [ref=f46e338]
+          - button "0%" [ref=f46e340]
+          - button "0%" [ref=f46e342]
+          - button "0%" [ref=f46e344]
+          - button "0%" [ref=f46e346]
+          - button "0%" [ref=f46e348]
+          - button "49.46%" [ref=f46e350]
+          - button "2.26%" [ref=f46e352]
+          - button "30.66%" [ref=f46e354]
+          - button "?" [ref=f46e356]
+          - button "11.93%" [ref=f46e358]
+          - button "7.96%" [ref=f46e360]
+          - button "20.90%" [ref=f46e362]
+          - button "25.00%" [ref=f46e364]
+          - button "17.44%" [ref=f46e366]
+          - button "?" [ref=f46e368]
+          - button "18.75%" [ref=f46e370]
+          - button "22.50%" [ref=f46e372]
+          - button "3.57%" [ref=f46e374]
+          - button "9.09%" [ref=f46e376]
+          - button "33.80%" [ref=f46e378]
+          - button "0.00%" [ref=f46e380]
+          - button "0.00%" [ref=f46e382]
+          - button "19.07%" [ref=f46e384]
+          - button "23.64%" [ref=f46e386]
+          - button "?" [ref=f46e388]
+          - button "15.38%" [ref=f46e390]
+          - button "?" [ref=f46e392]
+          - button "22.22%" [ref=f46e394]
+          - button "0.98%" [ref=f46e396]
+          - button "3.17%" [ref=f46e398]
+          - button "0.00%" [ref=f46e400]
+          - button "23.48%" [ref=f46e402]
+          - button "73.17%" [ref=f46e404]
+          - button "22.81%" [ref=f46e406]
+          - button "?" [ref=f46e408]
+          - button "0.00%" [ref=f46e410]
+          - button "28.42%" [ref=f46e412]
+          - button "22.78%" [ref=f46e414]
+          - button "0.00%" [ref=f46e416]
+          - button "20.00%" [ref=f46e418]
+          - button "47.62%" [ref=f46e420]
+          - button "35.90%" [ref=f46e422]
+          - button "9.68%" [ref=f46e424]
+          - button "22.08%" [ref=f46e426]
+          - button "21.33%" [ref=f46e428]
+          - button "18.52%" [ref=f46e430]
+          - button "2.27%" [ref=f46e432]
+          - button "0.00%" [ref=f46e434]
+          - button "24.16%" [ref=f46e436]
+          - button "0.00%" [ref=f46e438]
+          - button "?" [ref=f46e440]
+          - button "0.00%" [ref=f46e442]
+          - button "23.33%" [ref=f46e444]
+          - button "?" [ref=f46e446]
+          - button "?" [ref=f46e448]
+          - button "20.55%" [ref=f46e450]
+          - button "0.00%" [ref=f46e452]
+          - button "?" [ref=f46e454]
+          - button "21.74%" [ref=f46e456]
+          - button "0.00%" [ref=f46e458]
+          - button "44.26%" [ref=f46e460]
+          - button "36.36%" [ref=f46e462]
+          - button "0.00%" [ref=f46e464]
+          - button "9.09%" [ref=f46e466]
+          - button "?" [ref=f46e468]
+          - button "?" [ref=f46e470]
+          - button "?" [ref=f46e472]
+          - button "0.00%" [ref=f46e474]
+          - button "?" [ref=f46e476]
+          - button "11.69%" [ref=f46e478]
+          - button "23.89%" [ref=f46e480]
+          - button "0.69%" [ref=f46e482]
+          - button "3.45%" [ref=f46e484]
+          - button "18.39%" [ref=f46e486]
+          - button "40.00%" [ref=f46e488]
+          - button "?" [ref=f46e490]
+          - button "0.00%" [ref=f46e492]
+          - button "0.00%" [ref=f46e494]
+          - button "17.78%" [ref=f46e496]
+          - button "37.93%" [ref=f46e498]
+          - button "39.22%" [ref=f46e500]
+          - button "25.00%" [ref=f46e502]
+          - button "88.89%" [ref=f46e504]
+          - button "0.00%" [ref=f46e506]
+          - button "60.00%" [ref=f46e508]
+          - button "20.73%" [ref=f46e510]
+          - button "0.00%" [ref=f46e512]
+          - button "28.06%" [ref=f46e514]
+          - button "?" [ref=f46e516]
+          - button "?" [ref=f46e518]
+          - button "?" [ref=f46e520]
+          - button "0.48%" [ref=f46e522]
+          - button "0.48%" [ref=f46e524]
+          - button "4.60%" [ref=f46e526]
+      - generic:
+        - generic [ref=f46e528]:
+          - button "Zoom in" [ref=f46e529] [cursor=pointer]: +
+          - button "Zoom out" [ref=f46e530] [cursor=pointer]: −
+        - generic [ref=f46e531]:
+          - link "Leaflet" [ref=f46e532] [cursor=pointer]:
+            - /url: https://leafletjs.com
+          - text: "| © OpenStreetMap contributors"
