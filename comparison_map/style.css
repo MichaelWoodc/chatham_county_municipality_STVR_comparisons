@@ -29,3 +29,5 @@
 #map ::selection,.top ::selection,#map::selection,.top::selection{background:transparent;color:inherit}.leaflet-popup-content ::selection{background:transparent}.leaflet-interactive:focus,.leaflet-container:focus,.leaflet-marker-icon:focus{outline:none!important}
 
 .model-line{justify-content:flex-start!important;gap:10px!important}
+
+.area-rate-icon.county-multi-rate>span{width:56px;height:56px;justify-content:center}.area-rate-icon.county-multi-rate .county-rate-label{font-size:10px;font-weight:700;white-space:nowrap}.rate-legend{background:rgba(255,255,255,.92);padding:6px 8px;border-radius:6px;font-size:11px;line-height:1.35;max-width:210px;box-shadow:0 1px 4px rgba(0,0,0,.3)}.rate-legend .rl-red{color:#b42318;font-weight:700}
