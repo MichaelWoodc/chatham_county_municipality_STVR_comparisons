@@ -38,3 +38,7 @@
 
 .addr-label span{display:inline-block;transform:translate(-50%,-50%);background:rgba(255,255,255,.82);border:1px solid #9fb3b6;border-radius:3px;padding:0 3px;font:600 10px/14px system-ui;color:#12303a;white-space:nowrap;pointer-events:auto;cursor:pointer}
 .addr-big>span{display:inline-block;transform:translate(-50%,-50%);color:rgba(18,48,58,.3);font:800 40px/1 system-ui;white-space:nowrap;pointer-events:none}
+
+.ranking-percent{font-size:16px;line-height:1.2;color:#174f49}
+
+.leaflet-control-zoom-home{font-size:24px!important;line-height:28px!important}

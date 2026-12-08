@@ -31,6 +31,12 @@ def main():
     for feature in hoods['features']:
         name = feature['properties']['name']
         area = shape(feature['geometry']).buffer(0)
+        if name == 'Battery Point':
+            center = area.centroid
+            if not area.covers(center):
+                center = area.representative_point()
+            markers[name] = [round(center.y, 6), round(center.x, 6)]
+            continue
         land = area.difference(wet)
         if land.is_empty:
             land = area
