@@ -72,14 +72,16 @@ function savannahScreeningScenario(parcels, wardFeatures) {
   total: wards.reduce((sum, group) => sum + group.existing + group.selected, 0)};
 }
 function savannahWardComparison(parcels, scenario, includeOwner, selectedName, includeAll = false) {
- const groups = new Map(scenario.groups.map(group => [group.name, {...group, residential: 0, counted: 0}]));
+ const groups = new Map(scenario.groups.map(group => [group.name, {...group, residential: 0, counted: 0, allParcels: 0, allCounted: 0}]));
  for (const parcel of parcels) {
   if (!parcel.eligible || !parcel.g) continue;
   let group = groups.get(parcel.g);
   if (!group) {
-   group = {name: parcel.g, parcels: 0, existing: 0, selected: 0, residential: 0, counted: 0};
+   group = {name: parcel.g, parcels: 0, existing: 0, selected: 0, residential: 0, counted: 0, allParcels: 0, allCounted: 0};
    groups.set(parcel.g, group);
   }
+  group.allParcels++;
+  if (parcel.lic.some(license => includeOwner || !['owner', 'owner_proxy'].includes(license.occupancy))) group.allCounted++;
   if (parcel.r) {
    group.residential++;
    if (parcel.lic.some(license => includeOwner || !['owner', 'owner_proxy'].includes(license.occupancy))) group.counted++;

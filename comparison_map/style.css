@@ -9,7 +9,7 @@
 .district-border{background:#fff;border:3px solid #111}
 .streetcar{background:#70b9ae}
 .area-rate-icon.streetcar-rate span{background:#116a62;font-size:10px}
-.area-rate-icon.ward-rate span{width:24px;height:24px;background:#563282;font-size:8px;border-width:1.5px}
+.area-rate-icon.ward-rate span{width:48px;height:48px;background:#563282;font-size:12px}.area-rate-icon.ward-rate.ward-high-rate span{background:#b42318}
 .pulse-selection{animation:pulseSelection 1.8s ease-in-out infinite}@keyframes pulseSelection{0%,100%{opacity:.42}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.pulse-selection{animation:none}}
 .non-residential{border-color:#89918d;background:repeating-linear-gradient(45deg,transparent 0 4px,#aeb5b1 5px,transparent 6px),repeating-linear-gradient(-45deg,#e2e4e3 0 4px,#aeb5b1 5px,#e2e4e3 6px)}
 .neighborhood-table tr.selected-area td{background:#d8f0e9;box-shadow:inset 0 1px #37917e,inset 0 -1px #37917e}
