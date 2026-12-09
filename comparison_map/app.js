@@ -102,13 +102,19 @@ const validatedScenarioData=new WeakSet();
 function cachedScenario(name,d,selectedMode,distance,cap){let cache=window.PRECOMPUTED_SCENARIOS;if(!cache||cache.version!==1)throw new Error('Precomputed scenarios are missing or incompatible; run precompute_scenarios.ipynb.');if(!validatedScenarioData.has(d)){if(cache.engine!==scenarioEngineSignature(scenarioWorkerMain)||cache.signatures[name]!==scenarioDataSignature(d.parcels))throw new Error('Precomputed scenarios are out of date for '+labels[name]+'; rerun precompute_scenarios.ipynb.');validatedScenarioData.add(d)}return loadCachedScenario(cache,name,d.parcels,$('include-owner').checked,selectedMode,distance,cap)}
 function scenarioError(error){console.error(error);$('load-status').textContent='Scenario error: '+error.message}
 function scheduleRanking(){rankResults={};try{for(const name of ['unincorporated','pooler']){if(name===region||!otherData[name])continue;let selectedMode=name==='pooler'?'spacing':mode,distance=name==='pooler'?500:Number($(selectedMode==='mixed'?'mixed-distance':'distance').value),cap=Number($(selectedMode==='mixed'?'mixed-cap':'cap').value);rankResults[name]=cachedScenario(name,otherData[name],selectedMode,distance,cap)}}catch(error){scenarioError(error)}updateRanking()}
+function warningAddressKey(value){return String(value||'').toUpperCase().replace(/[^A-Z0-9]+/g,' ').trim()}
 function drawWarningIcons(){
  warningIconLayer.clearLayers();if(!data||!$('show-warning').checked)return;
  const size=26,icon=L.divIcon({className:'warning-icon',html:'<span style="font-size:20px;line-height:26px">⚠️</span>',iconSize:[size,size],iconAnchor:[size/2,size/2]});
- for(const item of Object.values({...otherData,[region]:data}).flatMap(d=>[...(d.listings||[]).filter(x=>x.potential),...(d.county_flags||[])])){
-  const lat=Number(item.lat),lon=Number(item.lon);if(item.lat==null||item.lon==null||!Number.isFinite(lat)||!Number.isFinite(lon))continue;
-  const details='<div><b>'+esc(item.title||'Saved location')+'</b><br>'+esc(item.basis||'Saved source')+(item.source?'<br><a target="_blank" rel="noopener" href="'+esc(item.source)+'">County ArcGIS source</a>':'')+(item.id?'<br><a target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/'+encodeURIComponent(item.id)+'">Airbnb listing</a>':'')+'</div>';
-  L.marker([lat,lon],{pane:'warning-icons',icon}).bindPopup('<b>Potentially unlicensed: review</b><br><small>Review leads are not confirmed violations.</small><div class="warning-details">'+details+'</div>',{maxHeight:260}).addTo(warningIconLayer);
+ for(const d of Object.values({...otherData,[region]:data})){
+  const addresses=new Map();for(const p of d.parcels||[]){let key=warningAddressKey(p.a);if(!key)continue;let matches=addresses.get(key)||[];matches.push(p);addresses.set(key,matches)}
+  for(const item of [...(d.listings||[]).filter(x=>x.potential),...(d.county_flags||[])]){
+   let lat=Number(item.lat),lon=Number(item.lon);if(item.lat==null||item.lon==null||!Number.isFinite(lat)||!Number.isFinite(lon))continue;
+   const matches=addresses.get(warningAddressKey(item.title))||[];
+   if(matches.length===1){lat=matches[0].lat;lon=matches[0].lon}
+   const details='<div><b>'+esc(item.title||'Saved location')+'</b><br>'+esc(item.basis||'Saved source')+(item.source?'<br><a target="_blank" rel="noopener" href="'+esc(item.source)+'">County ArcGIS source</a>':'')+(item.id?'<br><a target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/'+encodeURIComponent(item.id)+'">Airbnb listing</a>':'')+'</div>';
+   L.marker([lat,lon],{pane:'warning-icons',icon}).bindPopup('<b>Potentially unlicensed: review</b><br><small>Review leads are not confirmed violations.</small><div class="warning-details">'+details+'</div>',{maxHeight:260}).addTo(warningIconLayer);
+  }
  }
 }
 function drawCurrent(){if(!data)return;licensedLayer.clearLayers();flagLayer.clearLayers();warningIconLayer.clearLayers();listingLayer.clearLayers();const neighborhood=$('neighborhood').value;
@@ -220,9 +226,18 @@ if(matchMedia('(max-width:780px)').matches){document.querySelector('main').class
 {const waterRenderer=L.canvas({pane:'water',padding:.1}),waterLayer=L.layerGroup().addTo(map),styles={water:{color:'#2b8fd1',weight:.6,fillColor:'#7fc4f0',fillOpacity:.48},marsh:{color:'#6fae9a',weight:.4,fillColor:'#b9e0d2',fillOpacity:.92},wetland:{color:'#7ab8a4',weight:.3,fillColor:'#cdeadf',fillOpacity:.9}},script=document.createElement('script');script.src='data/water.js';script.onload=()=>{script.remove();for(const kind of ['wetland','marsh','water'])for(const poly of window.WATER[kind]||[])L.polygon(poly.map(ring=>ring.map(c=>[c[1],c[0]])),{renderer:waterRenderer,interactive:false,fill:true,...styles[kind]}).addTo(waterLayer)};document.body.appendChild(script)}
 {const labelLayer=L.layerGroup().addTo(map);
 function slowZoom(){let z=map.getZoom(),slow=Math.min(5,1+Math.max(0,z-16)*.8);map.options.wheelPxPerZoomLevel=60*slow;map.options.zoomDelta=slow>1?.25:.5}
-function drawAddressLabels(){labelLayer.clearLayers();slowZoom();map.getContainer().classList.toggle('addresses-visible',map.getZoom()>=18&&$('show-parcels').checked);if(map.getZoom()<18||!$('show-parcels').checked)return;let vb=map.getBounds(),n=0,near=vb.pad(1.5),groups=new Map();for(const d of Object.values(otherData))for(const p of d.parcels){if(!p.a||!/^\s*[1-9]\d*/.test(p.a)||!near.contains([p.lat,p.lon]))continue;let pts=polygonCoords(p).flatMap(poly=>poly[0]||[]);if(!pts.length)pts=[[p.lat,p.lon]];let lat0=Math.max(Math.min(...pts.map(c=>c[0])),vb.getSouth()),lat1=Math.min(Math.max(...pts.map(c=>c[0])),vb.getNorth()),lng0=Math.max(Math.min(...pts.map(c=>c[1])),vb.getWest()),lng1=Math.min(Math.max(...pts.map(c=>c[1])),vb.getEast());if(lat0>lat1||lng0>lng1)continue;let base=String(p.a).replace(/\s*#.*$/,'').trim(),unit=p.u?String(p.u).replace(/^#/,''):'',g=groups.get(base)||groups.set(base,{items:[],b:[90,181,-90,-181]}).get(base);g.items.push({p,unit,c:[(lat0+lat1)/2,(lng0+lng1)/2]});g.b=[Math.min(g.b[0],lat0),Math.min(g.b[1],lng0),Math.max(g.b[2],lat1),Math.max(g.b[3],lng1)]}
-const mk=(c,cls,html,title)=>L.marker(c,{pane:'address-labels',interactive:false,keyboard:false,icon:L.divIcon({className:cls,html:'<span'+(title?' data-lat="'+title[0]+'" data-lon="'+title[1]+'" data-address="'+esc(title[2])+'" title="'+esc(title[2])+'"':'')+'>'+html+'</span>',iconSize:null})}).addTo(labelLayer);
-for(const [base,g] of groups){let units=g.items.filter(i=>i.unit);if(units.length>1){let px=Math.abs(map.latLngToLayerPoint([g.b[0],g.b[1]]).x-map.latLngToLayerPoint([g.b[2],g.b[3]]).x);mk([(g.b[0]+g.b[2])/2,(g.b[1]+g.b[3])/2],'addr-big','<span style="font-size:'+Math.round(Math.max(28,Math.min(150,px*.5)))+'px">'+esc(base.split(/\s+/)[0])+'</span>');let used=[];for(const i of g.items){let xy=map.latLngToLayerPoint(i.c);if(used.some(q=>Math.abs(q.x-xy.x)<36&&Math.abs(q.y-xy.y)<16))continue;used.push(xy);mk(i.c,'addr-label','#'+esc(i.unit),[i.p.lat,i.p.lon,i.p.a]);n++}n++}else for(const i of g.items){mk(i.c,'addr-label',esc(String(i.p.a).trim().split(/\s+/)[0]),[i.p.lat,i.p.lon,i.p.a]);n++}if(n>400)return}}map.on('moveend zoomend',drawAddressLabels);$('show-parcels').addEventListener('change',drawAddressLabels);setTimeout(drawAddressLabels,2500);setTimeout(drawAddressLabels,6000)}
+function drawAddressLabels(){
+ labelLayer.clearLayers();slowZoom();map.getContainer().classList.toggle('addresses-visible',map.getZoom()>=18&&$('show-parcels').checked);
+ if(map.getZoom()<18||!$('show-parcels').checked)return;
+ const visible=map.getBounds().pad(.1);
+ for(const d of Object.values(otherData))for(const p of d.parcels){
+  if(!p.a||!/^\s*[1-9]\d*/.test(p.a)||!visible.contains([p.lat,p.lon]))continue;
+  const address=String(p.a).trim(),label=address.split(/\s+/)[0]+(p.u?' #'+String(p.u).replace(/^#/,''):'');
+  const html='<span data-lat="'+p.lat+'" data-lon="'+p.lon+'" data-address="'+esc(address)+'" title="'+esc(address)+'">'+esc(label)+'</span>';
+  L.marker([p.lat,p.lon],{pane:'address-labels',interactive:false,keyboard:false,icon:L.divIcon({className:'addr-label',html,iconSize:null})}).addTo(labelLayer);
+ }
+}
+map.on('moveend zoomend',drawAddressLabels);$('show-parcels').addEventListener('change',drawAddressLabels);setTimeout(drawAddressLabels,2500);setTimeout(drawAddressLabels,6000)}
 // Resize the comparison panel with a pointer or keyboard.
 const splitter=$('side-resizer'),mainLayout=document.querySelector('main');
 function updateSplitterOrientation(){splitter.setAttribute('aria-orientation',matchMedia('(max-width:780px)').matches?'horizontal':'vertical')}
