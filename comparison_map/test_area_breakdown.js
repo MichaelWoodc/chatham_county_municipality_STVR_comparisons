@@ -70,3 +70,6 @@ assert.equal(context.countyOverFive(50, 1001), false);
 assert.equal(context.countyOverFive(50, 999), true);
 assert.equal(context.countyOverFive(1, 0), false);
 console.log('District assignment and scenario reconciliation checks passed.');
+
+const unorderedNeighborhoods = context.areaGeometry(context.window.COUNTY_NEIGHBORHOODS.features, feature => feature.properties.name, true);
+assert.deepEqual(Array.from(unorderedNeighborhoods.filter(area => context.areaContains(area, -81.063207, 32.012353)), area => area.name), ['Bona Bella/Majestic Oaks']);

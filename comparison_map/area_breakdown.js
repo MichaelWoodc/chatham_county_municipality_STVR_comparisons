@@ -1,4 +1,4 @@
-function areaGeometry(features, nameOf) {
+function areaGeometry(features, nameOf, evenOdd = false) {
  return features.map((feature, index) => {
   const geometry = feature.geometry;
   const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates;
@@ -6,7 +6,7 @@ function areaGeometry(features, nameOf) {
   for (const polygon of polygons) for (const ring of polygon) for (const [x, y] of ring) {
    minX = Math.min(minX, x); minY = Math.min(minY, y); maxX = Math.max(maxX, x); maxY = Math.max(maxY, y);
   }
-  return {name: nameOf(feature, index), polygons, minX, minY, maxX, maxY};
+  return {name: nameOf(feature, index), polygons, minX, minY, maxX, maxY, evenOdd};
  });
 }
 function areaContains(area, x, y) {
@@ -19,7 +19,7 @@ function areaContains(area, x, y) {
   }
   return inside;
  }
- return area.polygons.some(polygon => inRing(polygon[0]) && !polygon.slice(1).some(inRing));
+ return area.polygons.some(polygon => area.evenOdd ? polygon.reduce((inside, ring) => inside !== inRing(ring), false) : inRing(polygon[0]) && !polygon.slice(1).some(inRing));
 }
 function savannahDistrictAt(areas, x, y) {
  const matches = areas.filter(area => areaContains(area, x, y));
