@@ -3,8 +3,7 @@ const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g
 L.Popup.mergeOptions({autoPan:false});
 const map=L.map('map',{preferCanvas:true,maxZoom:23,zoomSnap:.5,zoomDelta:.5}).setView([32.01,-81.08],10);
 const countyBounds=L.geoJSON(window.MUNICIPALITIES).getBounds();
-function constrainMap(){map.setMaxBounds(countyBounds.pad(.5));map.options.maxBoundsViscosity=1;let c=countyBounds.getCenter(),h=countyBounds.getNorth()-countyBounds.getSouth();map.setMinZoom(Math.max(1,1+map.getBoundsZoom(L.latLngBounds([c.lat-2*h,countyBounds.getWest()],[c.lat+2*h,countyBounds.getEast()]))))}
-constrainMap();map.on('resize',constrainMap);
+map.setMaxBounds(countyBounds.pad(.5));map.options.maxBoundsViscosity=1;map.setMinZoom(8);
 const unincorporatedBounds=L.geoJSON(window.MUNICIPALITIES,{filter:f=>f.properties.NAME==='UNINCORPORATED'}).getBounds();
 const homeButton=L.DomUtil.create('a','leaflet-control-zoom-home',map.zoomControl.getContainer());
 homeButton.href='#';homeButton.title='Fit unincorporated Chatham in view';homeButton.setAttribute('aria-label',homeButton.title);homeButton.setAttribute('role','button');homeButton.innerHTML='&#8962;';
@@ -242,8 +241,8 @@ map.on('moveend zoomend',drawAddressLabels);$('show-parcels').addEventListener('
 const splitter=$('side-resizer'),mainLayout=document.querySelector('main');
 function updateSplitterOrientation(){splitter.setAttribute('aria-orientation',matchMedia('(max-width:780px)').matches?'horizontal':'vertical')}
 updateSplitterOrientation();window.addEventListener('resize',updateSplitterOrientation);
-new ResizeObserver(()=>map.invalidateSize({pan:false})).observe(mapContainer);
-function resizeSide(value){let mobile=matchMedia('(max-width:780px)').matches,limit=mobile?mainLayout.clientHeight:mainLayout.clientWidth,min=mobile?120:240,max=Math.max(min,limit-150),size=Math.max(min,Math.min(max,value));mainLayout.style.setProperty(mobile?'--side-height':'--side-width',size+'px');splitter.setAttribute('aria-valuenow',Math.round(size));map.invalidateSize({pan:false})}
+new ResizeObserver(()=>map.invalidateSize({pan:true})).observe(mapContainer);
+function resizeSide(value){let mobile=matchMedia('(max-width:780px)').matches,limit=mobile?mainLayout.clientHeight:mainLayout.clientWidth,min=mobile?120:240,max=Math.max(min,limit-150),size=Math.max(min,Math.min(max,value));mainLayout.style.setProperty(mobile?'--side-height':'--side-width',size+'px');splitter.setAttribute('aria-valuenow',Math.round(size));map.invalidateSize({pan:true})}
 splitter.addEventListener('pointerdown',e=>{e.preventDefault();splitter.setPointerCapture(e.pointerId)});
 splitter.addEventListener('pointermove',e=>{if(!splitter.hasPointerCapture(e.pointerId))return;let rect=mainLayout.getBoundingClientRect();resizeSide(matchMedia('(max-width:780px)').matches?rect.bottom-e.clientY:e.clientX-rect.left)});
 splitter.addEventListener('keydown',e=>{let mobile=matchMedia('(max-width:780px)').matches,delta=mobile?(e.key==='ArrowUp'?10:e.key==='ArrowDown'?-10:0):(e.key==='ArrowRight'?10:e.key==='ArrowLeft'?-10:0);if(delta){e.preventDefault();let aside=document.querySelector('aside');resizeSide((mobile?aside.offsetHeight:aside.offsetWidth)+delta)}});
