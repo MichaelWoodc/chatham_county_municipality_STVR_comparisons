@@ -1,0 +1,160 @@
+type,name,residential_parcels,method,latitude,longitude
+municipalities,unincorporated,35458,nearest residential point,31.9921393,-81.1014876
+municipalities,city_of_savannah,50796,residential mean,32.0424731,-81.1326695
+municipalities,pooler,12153,residential mean,32.1048259,-81.2639035
+municipalities,tybee_island,3628,residential mean,32.007549,-80.8490695
+municipalities,garden_city,2272,residential mean,32.0978783,-81.1644913
+municipalities,thunderbolt,1043,residential mean,32.0318306,-81.0529854
+municipalities,port_wentworth,5378,residential mean,32.1974631,-81.194638
+municipalities,bloomingdale,1221,residential mean,32.1273032,-81.2992339
+municipalities,vernonburg,88,nearest residential point,31.9643203,-81.12589
+neighborhoods,Hwy 80 McQueen's Island,212,residential mean,32.0081193,-80.8654201
+neighborhoods,Betz Creek/Angel Oaks/River Oaks,1357,residential mean,32.0246224,-80.9626521
+neighborhoods,Oemler Pointe,0,boundary fallback,32.00378,-80.9604907
+neighborhoods,Harbor Creek,586,residential mean,32.0228595,-80.9733976
+neighborhoods,Talahi Island,565,residential mean,32.0332059,-80.974604
+neighborhoods,Olde Towne/Buccaneer Trace/Wilmington Park,2156,residential mean,32.003172,-80.9814666
+neighborhoods,Wilmington Island South,741,residential mean,31.9858625,-80.9924246
+neighborhoods,Penrose,367,residential mean,32.0425225,-80.9954587
+neighborhoods,Battery Point,883,residential mean,32.0379082,-81.002702
+neighborhoods,Bradley Point/Commodore Point/Turner's Rock,308,residential mean,32.0244559,-81.0087027
+neighborhoods,Causton Bluff,170,residential mean,32.0660397,-81.0291732
+neighborhoods,East Pines,68,residential mean,32.0570335,-81.0163487
+neighborhoods,Oatland Island,112,residential mean,32.053523,-81.0175726
+neighborhoods,Gray's Park/The Marshes,435,residential mean,32.0451326,-81.0149254
+neighborhoods,Long Point,1013,residential mean,32.0350273,-81.0183835
+neighborhoods,Skidaway Island/The Landings,4756,residential mean,31.9292067,-81.0464827
+neighborhoods,Dutch Island/Parkersburg,958,residential mean,31.9966176,-81.0406424
+neighborhoods,Runaway Point,225,residential mean,32.0610522,-81.0403524
+neighborhoods,Norwood Avenue/Wylly Island,713,residential mean,31.9929476,-81.0671372
+neighborhoods,Bona Bella/Majestic Oaks,0,boundary fallback,32.0136894,-81.0590644
+neighborhoods,Savannah State/Glynnwood,118,residential mean,32.0177565,-81.0624845
+neighborhoods,Wymberly,390,residential mean,31.9841152,-81.0618592
+neighborhoods,Isle of Hope,249,residential mean,31.9771226,-81.0603742
+neighborhoods,Wormsloe,2,residential mean,31.9668754,-81.0678448
+neighborhoods,Nottingham Woods,876,residential mean,31.9963567,-81.0714848
+neighborhoods,Sandfly,0,boundary fallback,31.9688837,-81.0787869
+neighborhoods,Burnside Island,374,residential mean,31.9302079,-81.0910247
+neighborhoods,Heatherwood,360,residential mean,31.9833347,-81.096439
+neighborhoods,Pinpoint,490,residential mean,31.9460052,-81.1059151
+neighborhoods,St James Place,475,residential mean,31.9857348,-81.1005629
+neighborhoods,Rivers End/Lyndhurst,18,nearest residential point,31.9882176,-81.1039073
+neighborhoods,Halcyon Bluff,0,boundary fallback,31.9718798,-81.1069179
+neighborhoods,Whitfield Park,0,boundary fallback,31.9556026,-81.1052259
+neighborhoods,Brandlewood/Lamarville,0,boundary fallback,32.0460459,-81.156269
+neighborhoods,Garrard Ave,245,residential mean,32.0358796,-81.1591001
+neighborhoods,Azalea Plaza/Buckhalter Road,65,residential mean,32.024725,-81.1673816
+neighborhoods,Berwick,2282,residential mean,32.0375874,-81.2336939
+neighborhoods,Cottonvale Road,1311,residential mean,32.0202388,-81.2178324
+neighborhoods,Grove Hill,227,residential mean,31.9938652,-81.2304734
+neighborhoods,Sugar Mill,760,residential mean,31.9911204,-81.2067183
+neighborhoods,Georgetown,2105,residential mean,31.9765818,-81.2302344
+neighborhoods,Wild Heron/Southern Woods/Habersham Plantation,0,boundary fallback,31.9675176,-81.222854
+neighborhoods,Sweetwater Plantation,14,residential mean,31.9787629,-81.2479268
+neighborhoods,Chevis Road/Ogeechee Farms,440,residential mean,31.9880437,-81.2563893
+neighborhoods,Little Neck Road,0,boundary fallback,32.0398392,-81.298627
+neighborhoods,Quacco Road/Laurelwood,741,residential mean,32.0335813,-81.2480989
+neighborhoods,New Hampstead East,26,residential mean,32.060235,-81.3047244
+neighborhoods,Belford,31,residential mean,32.0329702,-81.3233322
+neighborhoods,Gateway West,25,residential mean,32.0101877,-81.29468
+neighborhoods,Gateway North,13,residential mean,32.0224546,-81.2668865
+neighborhoods,Henderson,562,residential mean,32.0072515,-81.2601669
+neighborhoods,Gateway South,33,nearest residential point,31.999121,-81.2752475
+neighborhoods,Bradley Point South,22,residential mean,31.9841559,-81.2633803
+neighborhoods,Fort Argyle,250,residential mean,32.0546295,-81.3506602
+neighborhoods,New Hampstead,89,residential mean,32.0561695,-81.3449697
+neighborhoods,Newton,35,residential mean,32.0928639,-81.3452481
+neighborhoods,Orendorff,21,residential mean,32.1151598,-81.3464633
+neighborhoods,Sandy Bluff,252,residential mean,32.0806934,-81.3714269
+neighborhoods,Savannah Gardens,0,boundary fallback,32.0593514,-81.0534938
+neighborhoods,Berwick Lakes,774,residential mean,32.0584902,-81.2621841
+neighborhoods,Southbridge,1542,nearest residential point,32.064878,-81.227975
+wards,NORTH OGLETHORPE WARD,0,boundary fallback,32.0846715,-81.0985869
+wards,MIDDLE OGLETHORPE WARD,0,boundary fallback,32.08122,-81.0994231
+wards,SOUTH OGLETHORPE WARD,0,boundary fallback,32.0790009,-81.100273
+wards,RAILROAD WARD,2,residential mean,32.0748421,-81.1008926
+wards,CHOCTAW WARD,0,boundary fallback,32.0739641,-81.1033761
+wards,TURNER WARD,0,boundary fallback,32.0718446,-81.1040914
+wards,ONEILL WARD,12,residential mean,32.0736104,-81.101074
+wards,ROBERTS WARD,0,boundary fallback,32.0701087,-81.1048333
+wards,WALTON WARD,28,residential mean,32.0734185,-81.1008819
+wards,MINIS WARD,0,boundary fallback,32.0714521,-81.1016171
+wards,GARDEN WARD,0,boundary fallback,32.0698936,-81.1024745
+wards,ELLIOT WARD,9,residential mean,32.0669027,-81.1015233
+wards,SCREVEN WARD,0,boundary fallback,32.0683472,-81.1041813
+wards,WYLLY WARD,4,residential mean,32.0648075,-81.1025589
+wards,MARSHALL WARD,0,boundary fallback,32.0660401,-81.1050282
+wards,MELDRIM WARD,4,residential mean,32.0624963,-81.1036719
+wards,DALE WARD,18,residential mean,32.0552737,-81.1059819
+wards,DUNCAN WARD,13,residential mean,32.059268,-81.1046329
+wards,MYERS WARD,4,residential mean,32.0542896,-81.1065921
+wards,WHARF LOTS - WEST OF BULL,10,residential mean,32.0823495,-81.0936215
+wards,WHARF LOTS - EAST OF BULL,9,residential mean,32.0810532,-81.089475
+wards,WHARF LOTS - EAST OF LINCOLN,1,residential mean,32.0801336,-81.0854295
+wards,BAY STREET - FACTORS WALK,0,boundary fallback,32.0806936,-81.0895322
+wards,FRANKLIN WARD,41,residential mean,32.0803177,-81.0959183
+wards,DECKER WARD,110,residential mean,32.0805345,-81.0931504
+wards,DERBY WARD,0,boundary fallback,32.0799231,-81.0915774
+wards,REYNOLDS WARD,0,boundary fallback,32.0793358,-81.089326
+wards,ANSON WARD,93,residential mean,32.0774314,-81.0895564
+wards,PERCIVAL WARD,61,residential mean,32.0780899,-81.0928416
+wards,HEATHCOTE WARD,42,residential mean,32.0792771,-81.0941553
+wards,LIBERTY WARD,18,residential mean,32.0796956,-81.0959917
+wards,ELBERT WARD,0,boundary fallback,32.0768512,-81.097489
+wards,JACKSON WARD,39,residential mean,32.0764825,-81.0945324
+wards,BROWN WARD,226,residential mean,32.0748493,-81.0921144
+wards,CURRIETOWN WARD,55,residential mean,32.0740585,-81.0978736
+wards,PULASKI WARD,77,residential mean,32.0738273,-81.0960514
+wards,JASPER WARD,62,residential mean,32.0735993,-81.0937189
+wards,LAFAYETTE WARD,77,residential mean,32.0728326,-81.0920664
+wards,WARREN WARD,29,residential mean,32.0788167,-81.0869317
+wards,WASHINGTON WARD,51,residential mean,32.0781928,-81.0855884
+wards,COLUMBIA WARD,64,residential mean,32.0766858,-81.0879979
+wards,GREENE WARD,79,residential mean,32.0765244,-81.0861835
+wards,CRAWFORD WARD,160,residential mean,32.0740483,-81.0879429
+wards,TROUP WARD,87,residential mean,32.0722842,-81.089613
+wards,BARTOW WARD,137,residential mean,32.0717283,-81.0878052
+wards,BERRIEN WARD,109,residential mean,32.0727303,-81.0985437
+wards,CHATHAM WARD,86,residential mean,32.0717445,-81.0969173
+wards,MONTEREY WARD,73,residential mean,32.0715435,-81.0945539
+wards,CALHOUN WARD,67,residential mean,32.0708956,-81.0924603
+wards,WESLEY WARD,72,residential mean,32.0701095,-81.0902053
+wards,DAVIS WARD,194,residential mean,32.0691901,-81.0888534
+wards,GASTON WARD,95,residential mean,32.0695181,-81.0994833
+wards,CHARLTON WARD,36,residential mean,32.06934,-81.0984867
+wards,FORSYTH WARD,115,residential mean,32.0689079,-81.0966964
+wards,STEPHENS WARD,113,residential mean,32.0677659,-81.0916521
+wards,MERCER WARD,60,residential mean,32.0667168,-81.0900164
+wards,LLOYD WARD,149,residential mean,32.0668072,-81.0994015
+wards,GUE WARD,70,residential mean,32.064643,-81.1009518
+wards,GALLIE WARD,57,residential mean,32.0644427,-81.0990106
+wards,CUTHBERT WARD,71,residential mean,32.0643287,-81.095658
+wards,WHITE WARD,164,residential mean,32.063943,-81.094032
+wards,LEE WARD,135,residential mean,32.0645104,-81.0910405
+wards,WARING WARD,90,residential mean,32.0621594,-81.0917983
+wards,LESTER WARD,88,residential mean,32.0618153,-81.1018915
+wards,FALLIGANT WARD,63,residential mean,32.0616129,-81.1003369
+wards,REPPARD WARD,33,residential mean,32.0606092,-81.0977523
+wards,CUMMING WARD,84,residential mean,32.0600303,-81.09521
+wards,BARRY WARD,177,residential mean,32.0596497,-81.0930754
+wards,ESTILL WARD,102,residential mean,32.0585523,-81.1010142
+wards,THOMAS WARD,58,residential mean,32.0571969,-81.0989211
+wards,DASHER WARD,40,residential mean,32.0563629,-81.0965721
+wards,GARTLAND WARD,69,residential mean,32.0572529,-81.0938163
+wards,LOVELL WARD,102,residential mean,32.055606,-81.1040051
+wards,SOLOMONS WARD,71,residential mean,32.0553141,-81.102173
+wards,WADLEY WARD,43,residential mean,32.0551759,-81.0996555
+wards,GRIFFIN WARD,42,residential mean,32.0544138,-81.0972646
+wards,TEYNAC WARD,145,residential mean,32.0543822,-81.0945942
+wards,SOUTHVILLE WARD,77,residential mean,32.0529555,-81.0983837
+wards,NORWOOD WARD,23,residential mean,32.0536174,-81.1046811
+wards,FLANNERY WARD,91,residential mean,32.0588298,-81.1029623
+wards,TRUSTEES GARDEN,10,residential mean,32.0772312,-81.0839909
+wards,LAMAR WARD,150,residential mean,32.0767278,-81.0761468
+districts,SAVANNAH DOWNTOWN HISTORIC DISTRICT,2600,residential mean,32.0733151,-81.0922869
+districts,VICTORIAN HISTORIC DISTRICT,799,residential mean,32.0643926,-81.0956158
+districts,STREETCAR HISTORIC DISTRICT,1297,residential mean,32.0573458,-81.0986791
+outside,0,176,residential mean,31.9592562,-81.2261011
+outside,4,97,residential mean,32.019487,-81.2631357
+outside,5,2092,residential mean,32.0713188,-81.3327578
+outside,7,41609,residential mean,32.0412388,-81.1203828
