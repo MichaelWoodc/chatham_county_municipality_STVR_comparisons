@@ -42,3 +42,17 @@
 .ranking-percent{font-size:16px;line-height:1.2;color:#174f49}
 
 .leaflet-control-zoom-home{font-size:24px!important;line-height:28px!important}
+
+.area-focus{padding:0;border:0;background:none;color:#176957;font:inherit;text-align:left;text-decoration:underline;cursor:pointer}
+
+.warning-icon{position:relative}.warning-count{position:absolute;right:-5px;top:-5px;min-width:14px;padding:0 2px;border-radius:8px;background:#a51d18;color:white;font:700 10px/14px system-ui}.warning-details{max-height:180px;overflow:auto}.warning-details hr{border:0;border-top:1px solid #ddd}
+
+
+.jurisdiction-table{table-layout:fixed}.jurisdiction-col{width:29%}.current-col{width:36%}.potential-col{width:35%}.jurisdiction-table>thead th,.jurisdiction-table>tbody>tr[data-region-row]>td{border:2px solid #111;padding:6px;vertical-align:top;overflow-wrap:anywhere}.jurisdiction-table>tbody>.area-breakdown-row>td{border:2px solid #111;padding:6px}.area-breakdown{margin-left:14px}.area-breakdown .neighborhood-table td,.area-breakdown .neighborhood-table th{border:1px solid #222;padding:4px}.jurisdiction-table details summary{cursor:pointer;font-size:11px;color:#176957;margin-top:4px}
+
+.area-rate-icon.ward-rate.ward-yellow-rate span{background:#f4d34f;color:#302600}
+.street-name-label{background:none;border:0;pointer-events:none}.street-name-label span{display:block;transform:translate(-50%,-50%);white-space:nowrap;color:#33414a;background:rgba(255,255,255,.8);border-radius:3px;padding:1px 3px;font:600 10px/1.2 system-ui;pointer-events:none}.street-centerline{cursor:pointer}
+
+.jurisdiction-table tr.selected-area>td,.area-breakdown tr.selected-area>td{background:#def5e7!important;box-shadow:inset 0 3px #159451,inset 0 -3px #159451}.jurisdiction-table tr.selected-area>td:first-child,.area-breakdown tr.selected-area>td:first-child{box-shadow:inset 4px 0 #159451,inset 0 3px #159451,inset 0 -3px #159451}.jurisdiction-table tr.selected-area>td:last-child,.area-breakdown tr.selected-area>td:last-child{box-shadow:inset -4px 0 #159451,inset 0 3px #159451,inset 0 -3px #159451}.selected-area button{font-weight:700!important}
+
+main:not(.side-collapsed){grid-template-columns:minmax(0,min(var(--side-width,390px),calc(100% - 160px))) 10px minmax(0,1fr)}#map{min-width:0}#side-resizer{background:#cbd8d9;cursor:col-resize;touch-action:none;position:relative}#side-resizer:after{content:"";position:absolute;inset:0 -4px}#side-resizer:hover,#side-resizer:focus{background:#198274;outline:none}main.side-collapsed #side-resizer{display:none}@media(max-width:780px){#map{height:auto;flex:1;min-height:0}aside{height:var(--side-height,40%);flex:none}#side-resizer{height:12px;flex:none;cursor:row-resize}#side-resizer:after{inset:-4px 0}main.side-collapsed #map{height:100%}}
